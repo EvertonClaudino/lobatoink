@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { QuoteButton } from "@/components/layout/quote-button";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { InkCursor } from "@/components/ink-cursor";
 import { MotionProvider } from "@/components/motion-provider";
 import { routing } from "@/i18n/routing";
 import { display, sans, serif } from "../fonts";
@@ -48,6 +49,7 @@ export default async function LocaleLayout({
             <main id="conteudo">{children}</main>
             <SiteFooter />
             <QuoteButton />
+            <InkCursor />
           </MotionProvider>
         </NextIntlClientProvider>
       </body>

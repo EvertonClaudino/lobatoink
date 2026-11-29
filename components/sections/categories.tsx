@@ -1,34 +1,12 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Reveal } from "@/components/reveal";
-import { cn } from "@/lib/utils";
 
 const cards = [
-  {
-    key: "tattoos",
-    href: "#portfolio",
-    image: "/exemplos/traca.svg",
-    tone: "musgo",
-  },
-  {
-    key: "flashes",
-    href: "#flashes",
-    image: "/exemplos/andorinha.svg",
-    tone: "carvao",
-  },
-  {
-    key: "portraits",
-    href: "#retratos",
-    image: "/exemplos/ramo.svg",
-    tone: "papel",
-  },
+  { key: "tattoos", href: "#portfolio", image: "/exemplos/traca.svg" },
+  { key: "flashes", href: "#flashes", image: "/exemplos/andorinha.svg" },
+  { key: "portraits", href: "#retratos", image: "/exemplos/ramo.svg" },
 ] as const;
-
-const tones = {
-  musgo: "bg-musgo text-papel",
-  carvao: "bg-carvao text-papel",
-  papel: "bg-papel text-tinta",
-};
 
 export function Categories() {
   const t = useTranslations("Categories");
@@ -42,42 +20,28 @@ export function Categories() {
       <ul className="grid gap-4 md:grid-cols-3">
         {cards.map((card, i) => (
           <Reveal as="li" key={card.key} delay={i * 0.1}>
+            {/* Ao passar o rato, o cartão enche-se de branco a partir do canto. */}
             <a
               href={card.href}
-              className={cn(
-                "group relative flex min-h-80 flex-col justify-between overflow-hidden border border-musgo p-6",
-                tones[card.tone],
-              )}
+              className="group ink-corner flex min-h-80 flex-col justify-between border border-linha p-6"
             >
               <Image
                 src={card.image}
                 alt=""
-                width={280}
-                height={350}
-                className="absolute -right-[10%] -bottom-[10%] h-[80%] w-[70%] object-cover opacity-75 transition-transform duration-700 ease-out group-hover:scale-105 group-hover:rotate-1"
+                fill
+                sizes="(min-width: 768px) 33vw, 100vw"
+                className="-z-20 object-cover opacity-25 bw transition-opacity duration-400 group-hover:opacity-0"
               />
-              <span className="relative">
-                <span
-                  className={cn(
-                    "block font-serif text-xl",
-                    card.tone === "carvao" && "text-folha",
-                    card.tone === "papel" && "text-musgo",
-                  )}
-                >
+              <span>
+                <span className="block text-sm tracking-widest text-cinza transition-colors group-hover:text-tinta/60">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="font-display text-4xl leading-none">
+                <span className="font-display text-4xl leading-tight">
                   {t(`${card.key}.title`)}
-                </span>{" "}
-                <span
-                  aria-hidden="true"
-                  className="inline-block transition-transform group-hover:translate-x-1.5"
-                >
-                  →
                 </span>
               </span>
-              <span className="relative max-w-[60%] text-sm">
-                {t(`${card.key}.text`)}
+              <span className="max-w-[75%] text-sm text-papel/80 transition-colors group-hover:text-tinta/75">
+                {t(`${card.key}.text`)} →
               </span>
             </a>
           </Reveal>

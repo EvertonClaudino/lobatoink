@@ -1,8 +1,10 @@
-import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Reveal } from "@/components/reveal";
+import { SharpenImage } from "@/components/sharpen-image";
+import { Wave } from "@/components/wave";
 import { aboutImage } from "@/lib/content";
 
+// Secção clara: entra com uma onda branca e sai com uma onda preta.
 export function About() {
   const t = useTranslations("About");
   const body = t.raw("body") as string[];
@@ -11,29 +13,27 @@ export function About() {
     <section
       id="sobre"
       aria-labelledby="sobre-title"
-      className="scroll-mt-16 bg-paper text-tinta"
+      className="relative scroll-mt-24 bg-papel text-tinta"
     >
-      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-12 px-4 py-24 sm:px-6">
-        <Reveal className="aspect-4/5 w-full max-w-sm flex-[1_1_300px] overflow-hidden border-[6px] border-tinta">
+      <Wave color="papel" position="top" />
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-14 px-4 pt-20 pb-36 sm:px-6 sm:pb-44">
+        <div className="aspect-4/5 w-full max-w-sm flex-[1_1_300px] overflow-hidden">
           {/* TODO(lobatoink): foto real da Nivea. */}
-          <Image
+          <SharpenImage
             src={aboutImage}
             alt={t("photoAlt")}
             width={400}
             height={500}
             className="size-full object-cover"
           />
-        </Reveal>
-        <Reveal
-          delay={0.1}
-          className="flex min-w-0 flex-[999_1_380px] flex-col gap-5"
-        >
-          <p className="text-sm font-semibold tracking-wide text-musgo">
+        </div>
+        <Reveal className="flex min-w-0 flex-[999_1_380px] flex-col gap-5">
+          <p className="text-xs font-semibold tracking-[0.14em] text-tinta/65 uppercase">
             {t("eyebrow")}
           </p>
           <h2
             id="sobre-title"
-            className="font-serif text-[clamp(2rem,4vw,3rem)] leading-tight font-medium"
+            className="font-serif text-[clamp(2.25rem,5vw,3.75rem)] leading-[1.02] font-medium"
           >
             {t("title")}
           </h2>
@@ -42,7 +42,7 @@ export function About() {
               {p}
             </p>
           ))}
-          <div className="mt-2 border-t border-tinta/20 pt-5">
+          <div className="mt-2 border-t border-tinta/15 pt-5">
             <h3 className="font-serif text-2xl font-medium">
               {t("studioTitle")}
             </h3>
@@ -50,6 +50,7 @@ export function About() {
           </div>
         </Reveal>
       </div>
+      <Wave color="tinta" position="bottom" />
     </section>
   );
 }

@@ -1,6 +1,7 @@
-import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { BrushUnderline } from "@/components/draw-path";
 import { Reveal } from "@/components/reveal";
+import { SharpenImage } from "@/components/sharpen-image";
 import { works } from "@/lib/content";
 import { SectionTitle } from "./section-title";
 
@@ -14,18 +15,19 @@ export function FeaturedWorks() {
     <section
       id="portfolio"
       aria-labelledby="portfolio-title"
-      className="mx-auto max-w-6xl scroll-mt-16 px-4 pb-20 sm:px-6 sm:pb-24"
+      className="mx-auto max-w-6xl scroll-mt-16 px-4 pb-32 sm:px-6 sm:pb-40"
     >
-      <Reveal className="mb-8 flex flex-wrap items-baseline justify-between gap-3">
+      <Reveal className="relative mb-12 inline-block">
         <SectionTitle id="portfolio-title">{t("title")}</SectionTitle>
+        <BrushUnderline className="absolute top-full left-0 h-5 w-full text-papel" />
         {/* O portfólio completo (filtros e 3D) chega na fase 4. */}
       </Reveal>
-      <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {featured.map((work, i) => (
-          <Reveal as="li" key={work.id} delay={(i % 3) * 0.08}>
-            <figure>
-              <div className="group aspect-4/5 overflow-hidden border border-musgo">
-                <Image
+      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {featured.map((work) => (
+          <li key={work.id}>
+            <figure className="group">
+              <div className="aspect-4/5 overflow-hidden">
+                <SharpenImage
                   src={work.image}
                   alt={alt(work.id)}
                   width={400}
@@ -34,12 +36,12 @@ export function FeaturedWorks() {
                   className="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />
               </div>
-              <figcaption className="mt-2 text-sm text-grafite">
+              <figcaption className="mt-2.5 text-sm text-cinza">
                 {style(work.style)}
                 {work.healed && ` · ${t("healed")}`}
               </figcaption>
             </figure>
-          </Reveal>
+          </li>
         ))}
       </ul>
     </section>

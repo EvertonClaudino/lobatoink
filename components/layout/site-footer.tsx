@@ -1,21 +1,24 @@
 import { useTranslations } from "next-intl";
+import { Wave } from "@/components/wave";
 import { site, whatsappUrl } from "@/lib/site";
 
+// Rodapé claro, a entrar com uma onda branca.
 export function SiteFooter() {
   const t = useTranslations("Footer");
 
   return (
-    <footer className="border-t border-musgo bg-carvao">
-      <div className="mx-auto grid max-w-6xl gap-8 px-4 pt-12 pb-24 text-sm text-grafite sm:grid-cols-3 sm:px-6">
+    <footer className="relative mt-24 bg-papel text-tinta">
+      <Wave color="papel" position="top" />
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 pt-14 pb-24 text-sm text-tinta/70 sm:grid-cols-3 sm:px-6">
         <div className="flex flex-col gap-1">
-          <span className="font-display text-3xl leading-none text-papel">
+          <span className="font-display text-3xl leading-none text-tinta">
             {site.name}
           </span>
           <span>{site.artist}</span>
         </div>
 
         <div className="flex flex-col gap-1">
-          <h2 className="font-medium text-papel">{t("studio")}</h2>
+          <h2 className="font-medium text-tinta">{t("studio")}</h2>
           <address className="not-italic">
             {site.address.street}
             <br />
@@ -27,22 +30,22 @@ export function SiteFooter() {
         </div>
 
         <div className="flex flex-col gap-1">
-          <h2 className="font-medium text-papel">{t("contact")}</h2>
+          <h2 className="font-medium text-tinta">{t("contact")}</h2>
           <a
             href={whatsappUrl()}
-            className="text-folha transition-colors hover:text-papel"
+            className="text-tinta underline-offset-4 hover:underline"
           >
             {t("whatsapp")} {site.whatsapp.display}
           </a>
           <a
             href={site.instagram.url}
-            className="text-folha transition-colors hover:text-papel"
+            className="text-tinta underline-offset-4 hover:underline"
           >
             {t("instagram")} {site.instagram.handle}
           </a>
         </div>
       </div>
-      <p className="border-t border-musgo/60 px-4 py-4 text-center text-xs text-grafite">
+      <p className="border-t border-tinta/15 px-4 py-4 text-center text-xs text-tinta/65">
         © {site.name} · {t("rights")}
       </p>
     </footer>
