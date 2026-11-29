@@ -58,8 +58,21 @@
   },
   "Featured": {
     "title": "Featured work",
-    "seeAll": "See the full portfolio",
-    "healed": "healed"
+    "healed": "healed",
+    "titles": {
+      "traca": "Moth",
+      "ramo": "Branch",
+      "rosa": "Rose",
+      "serpente": "Snake",
+      "adaga": "Dagger",
+      "andorinha": "Swallow"
+    },
+    "details": "[body placement] · [number of sessions]",
+    "cta": "I want something like this",
+    "whatsappMessage": "Hi Nivea! I saw the “{title}” piece on your website and I'd like something in this style.",
+    "choose": "Choose a piece",
+    "counter": "{current} of {total}",
+    "moreInstagram": "See more work on Instagram"
   },
   "Works": {
     "traca": "Example: blackwork moth",

@@ -201,3 +201,13 @@
     }
   }
 }
+
+/* Barra de progresso dos "Trabalhos em destaque" */
+@keyframes featured-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

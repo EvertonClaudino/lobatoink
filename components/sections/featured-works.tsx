@@ -1,15 +1,35 @@
 import { useTranslations } from "next-intl";
 import { BrushUnderline } from "@/components/draw-path";
+import {
+  FeaturedShowcase,
+  type ShowcaseItem,
+} from "@/components/featured-showcase";
 import { Reveal } from "@/components/reveal";
-import { SharpenImage } from "@/components/sharpen-image";
 import { works } from "@/lib/content";
+import { whatsappUrl } from "@/lib/site";
 import { SectionTitle } from "./section-title";
 
 export function FeaturedWorks() {
   const t = useTranslations("Featured");
   const style = useTranslations("Styles");
   const alt = useTranslations("Works");
-  const featured = works.filter((w) => w.featured).slice(0, 6);
+
+  const items: ShowcaseItem[] = works
+    .filter((w) => w.featured)
+    .slice(0, 6)
+    .map((w) => {
+      const title = t(`titles.${w.id}`);
+      return {
+        id: w.id,
+        image: w.image,
+        alt: alt(w.id),
+        title,
+        label: [style(w.style), w.healed && t("healed")]
+          .filter(Boolean)
+          .join(" · "),
+        ctaHref: whatsappUrl(t("whatsappMessage", { title })),
+      };
+    });
 
   return (
     <section
@@ -20,30 +40,19 @@ export function FeaturedWorks() {
       <Reveal className="relative mb-12 inline-block">
         <SectionTitle id="portfolio-title">{t("title")}</SectionTitle>
         <BrushUnderline className="absolute top-full left-0 h-5 w-full text-papel" />
-        {/* O portfólio completo (filtros e 3D) chega na fase 4. */}
       </Reveal>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {featured.map((work) => (
-          <li key={work.id}>
-            <figure className="group">
-              <div className="aspect-4/5 overflow-hidden">
-                <SharpenImage
-                  src={work.image}
-                  alt={alt(work.id)}
-                  width={400}
-                  height={500}
-                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                  className="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                />
-              </div>
-              <figcaption className="mt-2.5 text-sm text-cinza">
-                {style(work.style)}
-                {work.healed && ` · ${t("healed")}`}
-              </figcaption>
-            </figure>
-          </li>
-        ))}
-      </ul>
+      <Reveal delay={0.1}>
+        <FeaturedShowcase
+          items={items}
+          labels={{
+            details: t("details"),
+            cta: t("cta"),
+            choose: t("choose"),
+            counter: t.raw("counter") as string,
+            seeAll: t("moreInstagram"),
+          }}
+        />
+      </Reveal>
     </section>
   );
 }

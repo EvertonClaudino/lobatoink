@@ -58,8 +58,21 @@
   },
   "Featured": {
     "title": "Trabalhos em destaque",
-    "seeAll": "Ver o portfólio completo",
-    "healed": "cicatrizada"
+    "healed": "cicatrizada",
+    "titles": {
+      "traca": "Traça",
+      "ramo": "Ramo",
+      "rosa": "Rosa",
+      "serpente": "Serpente",
+      "adaga": "Adaga",
+      "andorinha": "Andorinha"
+    },
+    "details": "[local do corpo] · [n.º de sessões]",
+    "cta": "Quero algo assim",
+    "whatsappMessage": "Olá Nivea! Vi o trabalho «{title}» no teu site e queria algo neste estilo.",
+    "choose": "Escolher trabalho",
+    "counter": "{current} de {total}",
+    "moreInstagram": "Ver mais trabalhos no Instagram"
   },
   "Works": {
     "traca": "Exemplo: traça em blackwork",
