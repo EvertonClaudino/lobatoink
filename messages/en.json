@@ -31,5 +31,157 @@
     "tagline": "Art with emotion, made for your skin.",
     "cta": "Request a quote",
     "scroll": "scroll down"
+  },
+  "Categories": {
+    "label": "What I do",
+    "tattoos": {
+      "title": "Tattoos",
+      "text": "Blackwork, watercolour, black and grey and fineline."
+    },
+    "flashes": {
+      "title": "Flashes",
+      "text": "Ready-made designs, with size and an indicative price."
+    },
+    "portraits": {
+      "title": "Portraits",
+      "text": "Hand-painted in watercolour, made to order."
+    }
+  },
+  "Styles": {
+    "blackwork": "Blackwork",
+    "watercolor": "Watercolour",
+    "blackGrey": "Black and grey",
+    "fineline": "Fineline",
+    "oldSchool": "Old school",
+    "miniRealism": "Micro realism",
+    "coverUp": "Cover-ups and reworks"
+  },
+  "Featured": {
+    "title": "Featured work",
+    "seeAll": "See the full portfolio",
+    "healed": "healed"
+  },
+  "Works": {
+    "traca": "Example: blackwork moth",
+    "ramo": "Example: watercolour branch",
+    "rosa": "Example: fineline rose",
+    "serpente": "Example: black and grey snake",
+    "adaga": "Example: dagger, cover-up",
+    "andorinha": "Example: old school swallow"
+  },
+  "StylesSection": {
+    "title": "Styles",
+    "intro": "Hi, I'm Nivea. For 8 years I've been turning stories into tattoos: I listen to your idea, feel what it means to you and give it my final touch. Blackwork, watercolour, black and grey and fineline, at my studio in Pontinha.",
+    "mainLabel": "Main styles",
+    "secondaryLabel": "I also do",
+    "notDone": "I don't do realistic human portraits, colour realism or Japanese/oriental style."
+  },
+  "Flashes": {
+    "title": "Flashes",
+    "text": "Ready-to-tattoo designs, with size and an indicative price. Found one you love? Tap “I want this one” and your quote request comes pre-filled."
+  },
+  "Portraits": {
+    "title": "Watercolour portraits",
+    "text": "When I'm not tattooing, I'm painting. I make watercolour portraits to order.",
+    "howTitle": "How to order",
+    "steps": [
+      "Send me a reference photo and the size you'd like.",
+      "We agree on the price and the timeline.",
+      "I paint your portrait and we arrange delivery."
+    ],
+    "deadlineLabel": "Timeline",
+    "deadline": "[Delivery time to be defined]",
+    "cta": "Order a portrait"
+  },
+  "About": {
+    "eyebrow": "About me · 8 years tattooing",
+    "title": "I'm a little bit emo, I admit it.",
+    "body": [
+      "And that's exactly what I bring to every tattoo: the emotional side. Before I pick up the machine, I want to understand what your idea stands for, because a tattoo stays with you forever and deserves to mean something.",
+      "I mostly work on medium and large pieces, in blackwork, watercolour, black and grey and fineline, and I also do cover-ups and reworks. When I'm not tattooing, I'm painting watercolour portraits."
+    ],
+    "studioTitle": "The studio",
+    "studio": "I have my own studio at Rua Niassa, 01, in Pontinha, just outside Lisbon. I'm open Monday to Friday, 9am to 6pm.",
+    "photoAlt": "Example: placeholder for Nivea's photo"
+  },
+  "HowItWorks": {
+    "title": "How it works",
+    "steps": [
+      "You send your request with the idea, body placement, size and references.",
+      "I reply with a quote and available dates.",
+      "You confirm with a deposit.",
+      "I prepare the design and show it to you first.",
+      "Tattoo day. Large pieces are done over several sessions."
+    ],
+    "depositTitle": "Deposit and cancellation",
+    "deposit": "[Deposit amount and cancellation policy to be defined]",
+    "largeTitle": "Large pieces",
+    "large": "I really love medium and large pieces. The biggest ones are done over several sessions, so your skin can rest in between and the result turns out just right."
+  },
+  "Testimonials": {
+    "title": "Kind words",
+    "items": [
+      { "quote": "[Client testimonial, to be collected]", "author": "[Name]" },
+      { "quote": "[Client testimonial, to be collected]", "author": "[Name]" },
+      { "quote": "[Client testimonial, to be collected]", "author": "[Name]" }
+    ]
+  },
+  "Care": {
+    "title": "Aftercare",
+    "intro": "A well cared-for tattoo stays beautiful forever. Here's what matters most in the first few weeks.",
+    "firstTitle": "In the first few weeks",
+    "first": [
+      "Keep the wrap I put on for as long as I tell you.",
+      "Wash with lukewarm water and a mild, unscented soap, with clean hands, two to three times a day.",
+      "Pat dry with paper or a clean towel. No rubbing.",
+      "Apply a thin layer of the cream I recommend.",
+      "Peeling and itching are normal. Don't scratch or pick at it."
+    ],
+    "avoidTitle": "What to avoid",
+    "avoid": [
+      "Direct sun on the tattoo until it heals. After that, always sunscreen.",
+      "Beach, pool, sauna and baths.",
+      "Tight clothing or anything that rubs the area.",
+      "Scratching or picking scabs and flakes."
+    ],
+    "touchUpTitle": "Touch-ups",
+    "touchUp": "Once it's healed, if any area needs a touch-up, get in touch. [Touch-up terms to be defined]"
+  },
+  "Faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "How much does it cost?",
+        "a": "It depends on the size, placement and level of detail. Send me your idea and I'll reply with a quote, no strings attached."
+      },
+      {
+        "q": "Does it hurt?",
+        "a": "A little, yes, but it depends on the area and on each person. We go at your pace and take breaks whenever you need."
+      },
+      {
+        "q": "Can I bring my own idea?",
+        "a": "Of course, I love that! I listen to what you have in mind, understand what it means to you and add my touch. I always show you the design before the session."
+      },
+      {
+        "q": "Do you do cover-ups?",
+        "a": "Yes, and reworks too. Send me a photo of your current tattoo and we'll see what's possible."
+      },
+      {
+        "q": "How long does it take to heal?",
+        "a": "The skin closes in about two to three weeks, but full healing takes a bit longer. Follow the aftercare and, if you have any questions, get in touch."
+      }
+    ]
+  },
+  "Contact": {
+    "title": "Let's talk?",
+    "text": "Tell me your idea. I'll reply with a quote and available dates.",
+    "whatsapp": "Chat on WhatsApp",
+    "whatsappMessage": "Hi Nivea! I saw your website and I'd like to ask for a quote.",
+    "email": "Send an email",
+    "formSoon": "The quote form is coming soon. In the meantime, message me on WhatsApp.",
+    "hoursTitle": "Opening hours",
+    "addressTitle": "Address",
+    "mapTitle": "Map showing the LobatoINK studio location",
+    "openMap": "Open in Google Maps"
   }
 }

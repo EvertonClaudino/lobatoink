@@ -31,5 +31,157 @@
     "tagline": "Arte com emoção, feita para a tua pele.",
     "cta": "Pedir orçamento",
     "scroll": "faz scroll"
+  },
+  "Categories": {
+    "label": "O que faço",
+    "tattoos": {
+      "title": "Tatuagens",
+      "text": "Blackwork, aquarela, preto e cinza e fineline."
+    },
+    "flashes": {
+      "title": "Flashes",
+      "text": "Desenhos prontos, com tamanho e preço indicativo."
+    },
+    "portraits": {
+      "title": "Retratos",
+      "text": "Pintados à mão em aquarela, por encomenda."
+    }
+  },
+  "Styles": {
+    "blackwork": "Blackwork",
+    "watercolor": "Aquarela",
+    "blackGrey": "Preto e cinza",
+    "fineline": "Fineline",
+    "oldSchool": "Old school",
+    "miniRealism": "Mini realismo",
+    "coverUp": "Cover up e reforma"
+  },
+  "Featured": {
+    "title": "Trabalhos em destaque",
+    "seeAll": "Ver o portfólio completo",
+    "healed": "cicatrizada"
+  },
+  "Works": {
+    "traca": "Exemplo: traça em blackwork",
+    "ramo": "Exemplo: ramo em aquarela",
+    "rosa": "Exemplo: rosa em fineline",
+    "serpente": "Exemplo: serpente em preto e cinza",
+    "adaga": "Exemplo: adaga, cover up",
+    "andorinha": "Exemplo: andorinha old school"
+  },
+  "StylesSection": {
+    "title": "Estilos",
+    "intro": "Olá, sou a Nivea. Há 8 anos transformo histórias em tatuagens: ouço a tua ideia, sinto o que ela significa para ti e dou-lhe o meu toque final. Blackwork, aquarela, preto e cinza e fineline, no meu estúdio na Pontinha.",
+    "mainLabel": "Estilos principais",
+    "secondaryLabel": "Também faço",
+    "notDone": "Não faço realismo de retratos humanos, realismo colorido nem oriental."
+  },
+  "Flashes": {
+    "title": "Flashes",
+    "text": "Desenhos prontos a tatuar, com tamanho e preço indicativo. Gostaste de um? Carrega em «Quero este» e o pedido de orçamento já vai preenchido."
+  },
+  "Portraits": {
+    "title": "Retratos em aquarela",
+    "text": "Quando não estou a tatuar, estou a pintar. Faço retratos em aquarela por encomenda.",
+    "howTitle": "Como encomendar",
+    "steps": [
+      "Envias-me a foto de referência e o tamanho que queres.",
+      "Combinamos o orçamento e o prazo.",
+      "Pinto o teu retrato e combinamos a entrega."
+    ],
+    "deadlineLabel": "Prazos",
+    "deadline": "[Prazo de entrega a definir]",
+    "cta": "Encomendar um retrato"
+  },
+  "About": {
+    "eyebrow": "Sobre mim · 8 anos a tatuar",
+    "title": "Sou um bocadinho emo, admito.",
+    "body": [
+      "E é exatamente isso que levo para cada tatuagem: o lado emocional. Antes de pegar na máquina, quero perceber o que a tua ideia representa, porque uma tatuagem fica contigo para sempre e merece ter significado.",
+      "Trabalho sobretudo peças médias e grandes, em blackwork, aquarela, preto e cinza e fineline, e também faço cover ups e reformas. Quando não estou a tatuar, estou a pintar retratos em aquarela."
+    ],
+    "studioTitle": "O estúdio",
+    "studio": "Tenho o meu próprio estúdio na Rua Niassa, 01, na Pontinha, pertinho de Lisboa. Abro de segunda a sexta, das 9h às 18h.",
+    "photoAlt": "Exemplo: lugar para a foto da Nivea"
+  },
+  "HowItWorks": {
+    "title": "Como funciona",
+    "steps": [
+      "Envias o pedido com a ideia, o local do corpo, o tamanho e referências.",
+      "Respondo com o orçamento e as datas.",
+      "Confirmas com um sinal.",
+      "Preparo o desenho e mostro-to antes.",
+      "Dia da tatuagem. Peças grandes em várias sessões."
+    ],
+    "depositTitle": "Sinal e cancelamento",
+    "deposit": "[Valor do sinal e regra de cancelamento a definir]",
+    "largeTitle": "Peças grandes",
+    "large": "Gosto mesmo de peças médias e grandes. As maiores são feitas em várias sessões, para a pele descansar entre elas e o resultado ficar como deve ser."
+  },
+  "Testimonials": {
+    "title": "O que dizem",
+    "items": [
+      { "quote": "[Depoimento de cliente, a recolher]", "author": "[Nome]" },
+      { "quote": "[Depoimento de cliente, a recolher]", "author": "[Nome]" },
+      { "quote": "[Depoimento de cliente, a recolher]", "author": "[Nome]" }
+    ]
+  },
+  "Care": {
+    "title": "Cuidados",
+    "intro": "Uma tatuagem bem cuidada fica bonita para sempre. Aqui fica o essencial para as primeiras semanas.",
+    "firstTitle": "Nas primeiras semanas",
+    "first": [
+      "Mantém a proteção que te coloco durante o tempo que te indicar.",
+      "Lava com água morna e sabão neutro, com as mãos limpas, duas a três vezes por dia.",
+      "Seca com toques leves, com papel ou uma toalha limpa. Nada de esfregar.",
+      "Aplica uma camada fina do creme que te recomendar.",
+      "É normal a pele descamar e fazer comichão. Não coces nem tires as pelinhas."
+    ],
+    "avoidTitle": "O que evitar",
+    "avoid": [
+      "Sol direto na tatuagem até cicatrizar. Depois, protetor solar sempre.",
+      "Praia, piscina, sauna e banhos de imersão.",
+      "Roupa apertada ou que roce na zona.",
+      "Coçar, arrancar crostas ou pelinhas."
+    ],
+    "touchUpTitle": "Retoque",
+    "touchUp": "Depois de cicatrizar, se alguma zona precisar de um retoque, fala comigo. [Condições do retoque a definir]"
+  },
+  "Faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "Quanto custa?",
+        "a": "Depende do tamanho, do local do corpo e do detalhe do desenho. Envia-me a tua ideia e respondo com um orçamento, sem compromisso."
+      },
+      {
+        "q": "Dói?",
+        "a": "Um bocadinho, sim, mas depende da zona e de cada pessoa. Vamos ao teu ritmo e fazemos pausas sempre que precisares."
+      },
+      {
+        "q": "Posso trazer a minha ideia?",
+        "a": "Claro, adoro! Ouço o que imaginaste, percebo o que significa para ti e dou-lhe o meu toque. Mostro-te sempre o desenho antes da sessão."
+      },
+      {
+        "q": "Fazes cover up?",
+        "a": "Faço, sim, e também reformas. Envia-me uma foto da tatuagem atual e vemos o que é possível."
+      },
+      {
+        "q": "Quanto tempo demora a cicatrizar?",
+        "a": "A pele fecha em cerca de duas a três semanas, mas a cicatrização completa demora um pouco mais. Segue os cuidados e, se tiveres dúvidas, fala comigo."
+      }
+    ]
+  },
+  "Contact": {
+    "title": "Vamos falar?",
+    "text": "Conta-me a tua ideia. Respondo com o orçamento e as datas.",
+    "whatsapp": "Falar no WhatsApp",
+    "whatsappMessage": "Olá Nivea! Vi o teu site e gostava de pedir um orçamento.",
+    "email": "Enviar e-mail",
+    "formSoon": "O formulário de orçamento chega em breve. Até lá, fala comigo pelo WhatsApp.",
+    "hoursTitle": "Horário",
+    "addressTitle": "Morada",
+    "mapTitle": "Mapa com a localização do estúdio LobatoINK",
+    "openMap": "Abrir no Google Maps"
   }
 }
