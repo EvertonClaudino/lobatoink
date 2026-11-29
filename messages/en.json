@@ -32,21 +32,6 @@
     "cta": "Request a quote",
     "scroll": "scroll down"
   },
-  "Categories": {
-    "label": "What I do",
-    "tattoos": {
-      "title": "Tattoos",
-      "text": "Blackwork, watercolour, black and grey and fineline."
-    },
-    "flashes": {
-      "title": "Flashes",
-      "text": "Ready-made designs, with size and an indicative price."
-    },
-    "portraits": {
-      "title": "Portraits",
-      "text": "Hand-painted in watercolour, made to order."
-    }
-  },
   "Styles": {
     "blackwork": "Blackwork",
     "watercolor": "Watercolour",

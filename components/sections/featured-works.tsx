@@ -35,7 +35,7 @@ export function FeaturedWorks() {
     <section
       id="portfolio"
       aria-labelledby="portfolio-title"
-      className="mx-auto max-w-6xl scroll-mt-16 px-4 pb-32 sm:px-6 sm:pb-40"
+      className="mx-auto max-w-6xl scroll-mt-16 px-4 pt-16 pb-32 sm:px-6 sm:pt-24 sm:pb-40"
     >
       <Reveal className="relative mb-12 inline-block">
         <SectionTitle id="portfolio-title">{t("title")}</SectionTitle>

@@ -1,6 +1,5 @@
 import { About } from "@/components/sections/about";
 import { Care } from "@/components/sections/care";
-import { Categories } from "@/components/sections/categories";
 import { Contact } from "@/components/sections/contact";
 import { Faq } from "@/components/sections/faq";
 import { FeaturedWorks } from "@/components/sections/featured-works";
@@ -13,7 +12,6 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <Categories />
       <FeaturedWorks />
       <WhatIDo />
       <About />

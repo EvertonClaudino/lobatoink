@@ -32,21 +32,6 @@
     "cta": "Pedir orçamento",
     "scroll": "faz scroll"
   },
-  "Categories": {
-    "label": "O que faço",
-    "tattoos": {
-      "title": "Tatuagens",
-      "text": "Blackwork, aquarela, preto e cinza e fineline."
-    },
-    "flashes": {
-      "title": "Flashes",
-      "text": "Desenhos prontos, com tamanho e preço indicativo."
-    },
-    "portraits": {
-      "title": "Retratos",
-      "text": "Pintados à mão em aquarela, por encomenda."
-    }
-  },
   "Styles": {
     "blackwork": "Blackwork",
     "watercolor": "Aquarela",

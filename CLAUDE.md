@@ -49,7 +49,7 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - **Motion** (`motion/react`) para animações. `MotionProvider` com `reducedMotion="user"`.
 - **Página única (landing page)**: o "Mapa do site" abaixo passa a ser a lista de secções de uma só página, com âncoras.
 - **Design aprovado** (canvas "Escolha final": https://claude.ai/artifact/BXPd9gHodVz9sDgKRacQBR):
-  - Estrutura: hero da 2E sem notas manuscritas (imagem de fundo, "LobatoINK" ao centro, frase, botão, "faz scroll"), depois os 3 cartões (01 Tatuagens / 02 Flashes / 03 Retratos) e as restantes secções.
+  - Estrutura: hero da 2E sem notas manuscritas (imagem de fundo, "LobatoINK" ao centro, frase, botão, "faz scroll"), depois Trabalhos em destaque, O que faço, Sobre, Como funciona, Depoimentos, Cuidados, FAQ e Contacto. Os 3 cartões a seguir ao hero foram retirados em 2026-11-29, porque repetiam a secção "O que faço".
   - **Estilo final (2026-11-29): "M4 Tinta com ondas"** (canvas, página "Escolha final"). É **preto e branco**: sai o verde. As fotos são a preto e branco. As secções claras (Sobre, rodapé) entram e saem com **ondas** animadas. Os escorridos de tinta foram testados e rejeitados.
   - Motion: o hero abre como uma gota de tinta, o título passa de desfocado a nítido, o cursor inverte as cores (só com rato), os cartões e botões enchem-se de "tinta" branca, as fotos ganham nitidez ao entrar, o traço de pincel e os círculos dos passos desenham-se, e as ondas ondulam. Tudo respeita `prefers-reduced-motion`.
 - Imagens de exemplo (SVG originais, sem banco de imagens) em `public/exemplos/`, para substituir pelas fotos reais.

@@ -44,7 +44,7 @@ export function Hero() {
       </div>
 
       <a
-        href="#categorias"
+        href="#portfolio"
         className="relative z-20 mb-16 flex flex-col items-center gap-1.5 self-center font-serif text-xl text-papel italic motion-safe:animate-blur-in motion-safe:[animation-delay:1.6s] sm:mb-20"
       >
         {t("scroll")}
