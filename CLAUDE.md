@@ -35,7 +35,8 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - `app/globals.css` tem os tokens (preto e branco): `tinta`, `carvao`, `linha`, `cinza` e `papel` (ex.: `bg-papel text-tinta`). Os nomes do shadcn (`primary`, `border`, …) apontam para eles. Cantos retos (`--radius: 0`).
   - Utilitários: `bw` (foto a preto e branco), `ink-corner` (o elemento enche-se de branco a partir do canto, para os cartões) e `ink-center` (enche-se a partir do centro, para os botões de contorno).
   - Animações CSS, sempre com `motion-safe:`: `animate-ink-reveal`, `animate-blur-in`, `animate-hero-zoom`, `animate-drop`, `animate-wave` e `animate-wave-slow`.
-- `components/wave.tsx` (`<Wave color position />`) é o divisor de secções em onda. `components/ink-cursor.tsx` é o cursor que inverte as cores (só com rato). `components/sharpen-image.tsx` mostra uma foto que ganha nitidez ao aparecer. `components/draw-path.tsx` tem o traço de pincel e os círculos que se desenham. `components/reveal.tsx` faz a entrada suave.
+- `components/wave.tsx` (`<Wave color position />`) é o divisor de secções em onda. `components/ink-cursor.tsx` é o cursor que inverte as cores (só com rato). `components/sharpen-image.tsx` mostra uma foto que ganha nitidez ao aparecer. `components/draw-path.tsx` tem o traço de pincel e os círculos que se desenham. `components/reveal.tsx` faz a entrada suave. `components/tilt-card.tsx` é o cartão que inclina em 3D com reflexo (só com rato).
+- `components/sections/what-i-do.tsx` é a secção "O que faço" (escolha U2): três colunas 3D (Estilos, Flashes, Retratos) que substituem as antigas secções separadas. As âncoras `#estilos`, `#flashes` e `#retratos` apontam para cada coluna. Os flashes e o retrato abrem o WhatsApp com a mensagem já preenchida.
 
 ## Decisões (2026-11-29)
 
@@ -51,7 +52,7 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
   - **Estilo final (2026-11-29): "M4 Tinta com ondas"** (canvas, página "Escolha final"). É **preto e branco**: sai o verde. As fotos são a preto e branco. As secções claras (Sobre, rodapé) entram e saem com **ondas** animadas. Os escorridos de tinta foram testados e rejeitados.
   - Motion: o hero abre como uma gota de tinta, o título passa de desfocado a nítido, o cursor inverte as cores (só com rato), os cartões e botões enchem-se de "tinta" branca, as fotos ganham nitidez ao entrar, o traço de pincel e os círculos dos passos desenham-se, e as ondas ondulam. Tudo respeita `prefers-reduced-motion`.
 - Imagens de exemplo (SVG originais, sem banco de imagens) em `public/exemplos/`, para substituir pelas fotos reais.
-- Portfólio em 3D: por definir (proposta: CSS 3D + Motion, leve no telemóvel).
+- 3D: inclinação com reflexo (`TiltCard`) na secção "O que faço". Estilos, Flashes e Retratos ficam numa só secção (U2). O carrossel foi rejeitado.
 
 ## Cliente
 
