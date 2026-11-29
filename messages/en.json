@@ -3,6 +3,29 @@
     "title": "LobatoINK · Tattoos by Nivea Lobato in Pontinha",
     "description": "Art with emotion, made for your skin. Blackwork, watercolour, black and grey and fineline at Nivea Lobato's studio in Pontinha (Lisbon)."
   },
+  "Nav": {
+    "skip": "Skip to content",
+    "main": "Main navigation",
+    "language": "Language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "quote": "Request a quote",
+    "portfolio": "Portfolio",
+    "flashes": "Flashes",
+    "portraits": "Portraits",
+    "about": "About",
+    "howItWorks": "How it works",
+    "contact": "Contact"
+  },
+  "Footer": {
+    "studio": "Studio",
+    "hoursDays": "Monday to Friday",
+    "hoursTime": "9am to 6pm",
+    "contact": "Contact",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "rights": "All rights reserved"
+  },
   "Hero": {
     "title": "LobatoINK",
     "tagline": "Art with emotion, made for your skin.",

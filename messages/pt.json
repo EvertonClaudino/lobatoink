@@ -3,6 +3,29 @@
     "title": "LobatoINK · Tatuagens por Nivea Lobato na Pontinha",
     "description": "Arte com emoção, feita para a tua pele. Blackwork, aquarela, preto e cinza e fineline no estúdio da Nivea Lobato, na Pontinha (Lisboa)."
   },
+  "Nav": {
+    "skip": "Saltar para o conteúdo",
+    "main": "Navegação principal",
+    "language": "Idioma",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "quote": "Pedir orçamento",
+    "portfolio": "Portfólio",
+    "flashes": "Flashes",
+    "portraits": "Retratos",
+    "about": "Sobre",
+    "howItWorks": "Como funciona",
+    "contact": "Contacto"
+  },
+  "Footer": {
+    "studio": "Estúdio",
+    "hoursDays": "Segunda a sexta",
+    "hoursTime": "9h às 18h",
+    "contact": "Contacto",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "rights": "Todos os direitos reservados"
+  },
   "Hero": {
     "title": "LobatoINK",
     "tagline": "Arte com emoção, feita para a tua pele.",
