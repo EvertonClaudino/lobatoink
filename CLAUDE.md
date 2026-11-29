@@ -151,9 +151,12 @@ Tom: primeira pessoa, descontraído e acolhedor. O rascunho PT-PT aprovado está
 - [ ] Valor do sinal e regra de cancelamento
 - [ ] E-mail que recebe os orçamentos (`QUOTE_EMAIL_TO`)
 - [ ] Fotos reais (até lá: as ilustrações de `public/exemplos/`)
-- [ ] Serviço de armazenamento das fotos (Vercel Blob rejeitado)
-
+- [ ] Serviço de armazenamento das fotos (Vercel Blob rejeitado; sem admin, as fotos podem ir para `public/`)
 - [ ] Portfólio em 3D: que efeito
+- [ ] E-mail de contacto público (`NEXT_PUBLIC_CONTACT_EMAIL`; vazio = botão de e-mail escondido)
+- [ ] Prazo de entrega dos retratos e condições do retoque
+- [ ] Depoimentos reais (até lá: marcadores `[Depoimento…]`)
+- [ ] **Rascunhos escritos pelo Claude, a rever pela Nivea** (em `messages/*.json`): `Care` (cuidados), as respostas de `Faq`, os passos de `Portraits`, `About.studio` e `HowItWorks.large`.
 
 Os marcadores no código usam `TODO(lobatoink):` para serem fáceis de encontrar com grep.
 
