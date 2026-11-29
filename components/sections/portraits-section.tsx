@@ -12,13 +12,13 @@ export function PortraitsSection() {
     <section
       id="retratos"
       aria-labelledby="retratos-title"
-      className="scroll-mt-16 border-y border-musgo bg-carvao"
+      className="scroll-mt-16 border-y border-linha bg-carvao"
     >
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-20 sm:px-6 md:grid-cols-2">
         <Reveal className="flex flex-col gap-4">
           <SectionTitle id="retratos-title">{t("title")}</SectionTitle>
           <p className="text-papel/90">{t("text")}</p>
-          <p className="text-sm text-grafite">
+          <p className="text-sm text-cinza">
             <span className="font-medium text-papel">
               {t("deadlineLabel")}:
             </span>{" "}
@@ -30,7 +30,7 @@ export function PortraitsSection() {
           <ol className="flex flex-col gap-4">
             {steps.map((step, i) => (
               <li key={i} className="flex gap-4">
-                <span className="font-serif text-2xl leading-none text-folha">
+                <span className="font-serif text-2xl leading-none text-papel">
                   {i + 1}
                 </span>
                 <span>{step}</span>
@@ -39,7 +39,7 @@ export function PortraitsSection() {
           </ol>
           <a
             href={whatsappUrl()}
-            className="inline-flex min-h-12 items-center self-start border border-papel px-6 font-medium transition-colors hover:border-folha hover:text-folha"
+            className="ink-center inline-flex min-h-12 items-center self-start border border-papel px-6 font-medium"
           >
             {t("cta")}
           </a>

@@ -18,7 +18,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
       {routing.locales.map((locale, i) => (
         <span key={locale} className="flex items-center">
           {i > 0 && (
-            <span aria-hidden="true" className="text-grafite">
+            <span aria-hidden="true" className="text-cinza">
               /
             </span>
           )}
@@ -31,7 +31,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
               "inline-flex min-h-11 min-w-9 items-center justify-center text-sm uppercase transition-colors",
               locale === current
                 ? "font-semibold text-papel"
-                : "text-grafite hover:text-papel",
+                : "text-cinza hover:text-papel",
             )}
           >
             {locale}

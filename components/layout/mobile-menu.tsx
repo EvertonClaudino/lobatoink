@@ -15,20 +15,20 @@ export function MobileMenu() {
     <Dialog.Root open={open} onOpenChange={setOpen}>
       <Dialog.Trigger
         aria-label={t("openMenu")}
-        className="inline-flex size-11 items-center justify-center border border-musgo text-papel transition-colors hover:border-folha lg:hidden"
+        className="inline-flex size-11 items-center justify-center border border-linha text-papel transition-colors hover:border-papel lg:hidden"
       >
         <Menu className="size-5" aria-hidden="true" />
       </Dialog.Trigger>
       <Dialog.Portal>
         <Dialog.Backdrop className="fixed inset-0 z-50 bg-tinta/70 transition-opacity duration-300 data-[ending-style]:opacity-0 data-[starting-style]:opacity-0" />
-        <Dialog.Popup className="fixed inset-y-0 right-0 z-50 flex w-[min(86vw,360px)] flex-col gap-8 border-l border-musgo bg-carvao px-6 py-5 transition-transform duration-300 ease-out data-[ending-style]:translate-x-full data-[starting-style]:translate-x-full">
+        <Dialog.Popup className="fixed inset-y-0 right-0 z-50 flex w-[min(86vw,360px)] flex-col gap-8 border-l border-linha bg-carvao px-6 py-5 transition-transform duration-300 ease-out data-[ending-style]:translate-x-full data-[starting-style]:translate-x-full">
           <div className="flex items-center justify-between">
             <Dialog.Title className="font-display text-2xl">
               {site.name}
             </Dialog.Title>
             <Dialog.Close
               aria-label={t("closeMenu")}
-              className="inline-flex size-11 items-center justify-center border border-musgo text-papel transition-colors hover:border-folha"
+              className="inline-flex size-11 items-center justify-center border border-linha text-papel transition-colors hover:border-papel"
             >
               <X className="size-5" aria-hidden="true" />
             </Dialog.Close>
@@ -36,11 +36,11 @@ export function MobileMenu() {
           <nav aria-label={t("main")}>
             <ul className="flex flex-col">
               {sections.map((s) => (
-                <li key={s.id} className="border-b border-musgo">
+                <li key={s.id} className="border-b border-linha">
                   <a
                     href={`#${s.id}`}
                     onClick={() => setOpen(false)}
-                    className="flex min-h-14 items-center font-serif text-2xl text-papel transition-colors hover:text-folha"
+                    className="flex min-h-14 items-center font-serif text-2xl text-papel transition-colors hover:text-cinza"
                   >
                     {t(s.key)}
                   </a>
@@ -51,7 +51,7 @@ export function MobileMenu() {
           <a
             href="#contacto"
             onClick={() => setOpen(false)}
-            className="inline-flex min-h-12 items-center justify-center bg-folha px-6 font-semibold text-tinta transition-colors hover:bg-folha/85"
+            className="inline-flex min-h-12 items-center justify-center bg-papel px-6 font-semibold text-tinta transition-colors hover:bg-papel/85"
           >
             {t("quote")}
           </a>

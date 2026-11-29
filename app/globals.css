@@ -3,19 +3,17 @@
 @import "shadcn/tailwind.css";
 
 /* ---------------------------------------------------------------
-   LobatoINK — tokens
-   O site é só escuro: não há modo claro. A secção Sobre usa `papel`
-   como fundo pontual.
+   LobatoINK — tokens (preto e branco)
+   O site é escuro e monocromático. As secções claras (Sobre, rodapé)
+   usam `papel` como fundo e entram/saem com uma onda (<Wave />).
    --------------------------------------------------------------- */
 
 :root {
-  /* Paleta da marca */
-  --tinta: #0e0f0c; /* fundo principal */
-  --carvao: #1c1e1a; /* cartões, rodapé, secções alternadas */
-  --folha: #5e8c3e; /* botões, links, ícones */
-  --musgo: #2f4a2a; /* hover, divisórias */
-  --papel: #ede6d6; /* texto sobre escuro, secção Sobre */
-  --grafite: #8a8a80; /* legendas, texto secundário */
+  --tinta: #090909; /* fundo principal */
+  --carvao: #121212; /* cartões, secções alternadas */
+  --linha: #262626; /* divisórias, bordas */
+  --cinza: #8c8c8c; /* texto secundário sobre escuro (≈5,6:1) */
+  --papel: #f2f2f0; /* texto sobre escuro, fundo das secções claras */
 
   /* Mapeamento para os nomes semânticos do shadcn/ui */
   --background: var(--tinta);
@@ -24,28 +22,27 @@
   --card-foreground: var(--papel);
   --popover: var(--carvao);
   --popover-foreground: var(--papel);
-  --primary: var(--folha);
-  --primary-foreground: var(--tinta); /* AA: tinta sobre folha ≈ 4,8:1 */
+  --primary: var(--papel);
+  --primary-foreground: var(--tinta);
   --secondary: var(--carvao);
   --secondary-foreground: var(--papel);
   --muted: var(--carvao);
-  --muted-foreground: var(--grafite);
-  --accent: var(--musgo);
+  --muted-foreground: var(--cinza);
+  --accent: var(--carvao);
   --accent-foreground: var(--papel);
-  --destructive: #c2553f;
-  --border: var(--musgo);
-  --input: var(--musgo);
-  --ring: var(--folha);
-  --radius: 0rem; /* cantos retos, estilo vintage */
+  --destructive: #e5484d;
+  --border: var(--linha);
+  --input: var(--linha);
+  --ring: var(--papel);
+  --radius: 0rem; /* cantos retos */
 }
 
 @theme inline {
   --color-tinta: var(--tinta);
   --color-carvao: var(--carvao);
-  --color-folha: var(--folha);
-  --color-musgo: var(--musgo);
+  --color-linha: var(--linha);
+  --color-cinza: var(--cinza);
   --color-papel: var(--papel);
-  --color-grafite: var(--grafite);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -90,33 +87,117 @@
   }
 }
 
-/* Textura leve de papel (secção Sobre) */
-@utility bg-paper {
-  background-color: var(--papel);
-  background-image: radial-gradient(rgb(14 15 12 / 0.05) 1px, transparent 1px);
-  background-size: 5px 5px;
+/* Fotos sempre a preto e branco */
+@utility bw {
+  filter: grayscale(1) contrast(1.08);
+}
+
+/* "Tinta" que enche um elemento ao passar o rato.
+   ink-corner: a partir do canto inferior esquerdo (cartões);
+   ink-center: a partir do centro (botões). O texto inverte para tinta. */
+@utility ink-corner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  transition: color 0.5s;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--papel);
+    clip-path: circle(0% at 0% 100%);
+    transition: clip-path 0.7s cubic-bezier(0.7, 0, 0.2, 1);
+  }
+  &:hover,
+  &:focus-visible {
+    color: var(--tinta);
+  }
+  &:hover::before,
+  &:focus-visible::before {
+    clip-path: circle(150% at 0% 100%);
+  }
+}
+
+@utility ink-center {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  transition: color 0.45s;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--papel);
+    clip-path: circle(0% at 50% 50%);
+    transition: clip-path 0.55s cubic-bezier(0.7, 0, 0.2, 1);
+  }
+  &:hover,
+  &:focus-visible {
+    color: var(--tinta);
+  }
+  &:hover::before,
+  &:focus-visible::before {
+    clip-path: circle(75% at 50% 50%);
+  }
 }
 
 /* Animações (usar sempre com o prefixo motion-safe:) */
 @theme {
-  --animate-hero-zoom: hero-zoom 24s ease-in-out infinite alternate;
-  --animate-draw-loop: draw-loop 2.4s ease-in-out infinite;
+  --animate-hero-zoom: hero-zoom 26s ease-in-out 2s infinite alternate;
+  --animate-ink-reveal: ink-reveal 2s cubic-bezier(0.7, 0, 0.2, 1) both;
+  --animate-blur-in: blur-in 1.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-drop: drop 2.2s cubic-bezier(0.6, 0, 0.4, 1) infinite;
+  --animate-wave: wave 14s linear infinite;
+  --animate-wave-slow: wave 22s linear infinite reverse;
 
   @keyframes hero-zoom {
     from {
-      transform: scale(1.08);
-    }
-    to {
       transform: scale(1);
     }
-  }
-  @keyframes draw-loop {
-    0% {
-      stroke-dashoffset: 120;
+    to {
+      transform: scale(1.08);
     }
-    60%,
+  }
+  @keyframes ink-reveal {
+    from {
+      clip-path: circle(0% at 50% 50%);
+    }
+    to {
+      clip-path: circle(85% at 50% 50%);
+    }
+  }
+  @keyframes blur-in {
+    from {
+      opacity: 0;
+      filter: blur(16px);
+      letter-spacing: 0.25em;
+    }
+  }
+  @keyframes drop {
+    0% {
+      transform: translateY(-6px);
+      opacity: 0;
+    }
+    20% {
+      opacity: 1;
+    }
+    80% {
+      transform: translateY(40px);
+      opacity: 1;
+    }
     100% {
-      stroke-dashoffset: 0;
+      transform: translateY(48px) scaleY(0.4);
+      opacity: 0;
+    }
+  }
+  @keyframes wave {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
     }
   }
 }

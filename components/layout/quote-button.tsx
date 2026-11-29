@@ -29,7 +29,7 @@ export function QuoteButton() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 16 }}
           transition={{ duration: 0.3, ease: [0.2, 0.7, 0.2, 1] }}
-          className="fixed right-4 bottom-4 z-30 inline-flex min-h-12 items-center bg-folha px-5 text-sm font-semibold text-tinta shadow-[0_4px_16px_rgb(0_0_0/0.4)] transition-colors hover:bg-folha/85 sm:right-6 sm:bottom-6"
+          className="fixed right-4 bottom-4 z-30 inline-flex min-h-12 items-center bg-papel px-5 text-sm font-semibold text-tinta shadow-[0_4px_16px_rgb(0_0_0/0.4)] transition-colors hover:bg-papel/85 sm:right-6 sm:bottom-6"
         >
           {t("quote")}
         </motion.a>

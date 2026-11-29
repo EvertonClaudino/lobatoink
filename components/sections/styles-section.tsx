@@ -10,7 +10,7 @@ export function StylesSection() {
   return (
     <section
       aria-labelledby="estilos-title"
-      className="border-y border-musgo bg-carvao"
+      className="border-y border-linha bg-carvao"
     >
       <Reveal className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-20 sm:px-6">
         <SectionTitle id="estilos-title">{t("title")}</SectionTitle>
@@ -19,7 +19,7 @@ export function StylesSection() {
           <h3 className="sr-only">{t("mainLabel")}</h3>
           <ul className="flex flex-wrap gap-2.5">
             {mainStyles.map((s) => (
-              <li key={s} className="border border-folha px-4 py-2.5">
+              <li key={s} className="border border-papel px-4 py-2.5">
                 {style(s)}
               </li>
             ))}
@@ -29,14 +29,14 @@ export function StylesSection() {
             {secondaryStyles.map((s) => (
               <li
                 key={s}
-                className="border border-musgo px-4 py-2.5 text-grafite"
+                className="border border-linha px-4 py-2.5 text-cinza"
               >
                 {style(s)}
               </li>
             ))}
           </ul>
         </div>
-        <p className="text-sm text-grafite">{t("notDone")}</p>
+        <p className="text-sm text-cinza">{t("notDone")}</p>
       </Reveal>
     </section>
   );

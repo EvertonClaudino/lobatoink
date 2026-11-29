@@ -23,12 +23,12 @@ export function Testimonials() {
               as="blockquote"
               key={i}
               delay={i * 0.08}
-              className="flex flex-col gap-3 border border-musgo p-6"
+              className="flex flex-col gap-3 border border-linha p-6"
             >
               <p className="font-serif text-[1.375rem] leading-snug italic">
                 {item.quote}
               </p>
-              <footer className="text-sm text-grafite">{item.author}</footer>
+              <footer className="text-sm text-cinza">{item.author}</footer>
             </Reveal>
           ))}
         </div>

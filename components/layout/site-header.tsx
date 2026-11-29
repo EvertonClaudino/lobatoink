@@ -21,7 +21,7 @@ export function SiteHeader() {
       className={cn(
         "fixed inset-x-0 top-0 z-40 border-b transition-[background-color,border-color,backdrop-filter] duration-300",
         scrolled
-          ? "border-musgo bg-tinta/90 backdrop-blur-sm"
+          ? "border-linha bg-tinta/90 backdrop-blur-sm"
           : "border-transparent bg-transparent",
       )}
     >
@@ -39,7 +39,7 @@ export function SiteHeader() {
               <li key={s.id}>
                 <a
                   href={`#${s.id}`}
-                  className="inline-flex min-h-11 items-center text-papel transition-colors hover:text-folha"
+                  className="inline-flex min-h-11 items-center text-papel transition-colors hover:text-cinza"
                 >
                   {t(s.key)}
                 </a>

@@ -30,26 +30,26 @@ export function Contact() {
           <div className="flex flex-wrap gap-3">
             <a
               href={whatsappUrl(t("whatsappMessage"))}
-              className="inline-flex min-h-12 items-center bg-folha px-6 font-semibold text-tinta transition-colors hover:bg-folha/85"
+              className="inline-flex min-h-12 items-center bg-papel px-6 font-semibold text-tinta transition-colors hover:bg-papel/85"
             >
               {t("whatsapp")}
             </a>
             {email && (
               <a
                 href={`mailto:${email}`}
-                className="inline-flex min-h-12 items-center border border-papel px-6 font-medium transition-colors hover:border-folha hover:text-folha"
+                className="ink-center inline-flex min-h-12 items-center border border-papel px-6 font-medium"
               >
                 {t("email")}
               </a>
             )}
           </div>
           {/* O formulário de orçamento chega na fase 5. */}
-          <p className="text-sm text-grafite">{t("formSoon")}</p>
+          <p className="text-sm text-cinza">{t("formSoon")}</p>
 
           <dl className="mt-4 grid gap-6 text-sm sm:grid-cols-2">
             <div>
               <dt className="font-medium text-papel">{t("addressTitle")}</dt>
-              <dd className="mt-1 text-grafite">
+              <dd className="mt-1 text-cinza">
                 {site.address.street}
                 <br />
                 {site.address.locality}, {site.address.region}
@@ -57,7 +57,7 @@ export function Contact() {
             </div>
             <div>
               <dt className="font-medium text-papel">{t("hoursTitle")}</dt>
-              <dd className="mt-1 text-grafite">
+              <dd className="mt-1 text-cinza">
                 {footer("hoursDays")}
                 <br />
                 {footer("hoursTime")}
@@ -67,7 +67,7 @@ export function Contact() {
         </Reveal>
 
         <Reveal delay={0.1} className="flex flex-col gap-3">
-          <div className="aspect-4/3 overflow-hidden border border-musgo bg-carvao">
+          <div className="aspect-4/3 overflow-hidden border border-linha bg-carvao">
             <iframe
               title={t("mapTitle")}
               src={`https://www.google.com/maps?q=${mapQuery}&output=embed`}
@@ -78,7 +78,7 @@ export function Contact() {
           </div>
           <a
             href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`}
-            className="self-start text-sm text-folha transition-colors hover:text-papel"
+            className="self-start text-sm text-papel underline-offset-4 hover:underline"
           >
             {t("openMap")} →
           </a>

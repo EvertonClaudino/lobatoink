@@ -14,19 +14,19 @@ export function Faq() {
     <section
       id="faq"
       aria-labelledby="faq-title"
-      className="scroll-mt-16 border-y border-musgo bg-carvao"
+      className="scroll-mt-16 border-y border-linha bg-carvao"
     >
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-24 sm:px-6 md:grid-cols-[1fr_2fr]">
         <Reveal>
           <SectionTitle id="faq-title">{t("title")}</SectionTitle>
         </Reveal>
-        <Reveal delay={0.1} className="border-t border-musgo">
+        <Reveal delay={0.1} className="border-t border-linha">
           {items.map((item, i) => (
-            <details key={i} className="group border-b border-musgo">
+            <details key={i} className="group border-b border-linha">
               <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 py-4 font-serif text-2xl [&::-webkit-details-marker]:hidden">
                 {item.q}
                 <Plus
-                  className="size-5 shrink-0 text-folha transition-transform duration-300 group-open:rotate-45"
+                  className="size-5 shrink-0 text-papel transition-transform duration-300 group-open:rotate-45"
                   aria-hidden="true"
                 />
               </summary>

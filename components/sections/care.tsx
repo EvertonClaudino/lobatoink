@@ -19,23 +19,23 @@ export function Care() {
         <p className="text-papel/90">{t("intro")}</p>
       </Reveal>
       <div className="grid gap-6 md:grid-cols-3">
-        <Reveal className="border border-musgo p-6">
+        <Reveal className="border border-linha p-6">
           <h3 className="font-serif text-2xl font-medium">{t("firstTitle")}</h3>
-          <ul className="mt-4 flex list-disc flex-col gap-2 pl-5 marker:text-folha">
+          <ul className="mt-4 flex list-disc flex-col gap-2 pl-5 marker:text-cinza">
             {first.map((item, i) => (
               <li key={i}>{item}</li>
             ))}
           </ul>
         </Reveal>
-        <Reveal delay={0.08} className="border border-musgo p-6">
+        <Reveal delay={0.08} className="border border-linha p-6">
           <h3 className="font-serif text-2xl font-medium">{t("avoidTitle")}</h3>
-          <ul className="mt-4 flex list-disc flex-col gap-2 pl-5 marker:text-folha">
+          <ul className="mt-4 flex list-disc flex-col gap-2 pl-5 marker:text-cinza">
             {avoid.map((item, i) => (
               <li key={i}>{item}</li>
             ))}
           </ul>
         </Reveal>
-        <Reveal delay={0.16} className="border border-musgo p-6">
+        <Reveal delay={0.16} className="border border-linha p-6">
           <h3 className="font-serif text-2xl font-medium">
             {t("touchUpTitle")}
           </h3>
