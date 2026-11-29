@@ -30,13 +30,18 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - `proxy.ts` (o antigo middleware, no Next 16) redireciona `/` para a língua do browser.
 - `messages/{pt,en}.json` guardam todos os textos.
 - `app/fonts.ts` tem as fontes: `font-display` (Unifraktur), `font-serif` (Cormorant), `font-sans` (Inter).
+- `components/layout/` tem o cabeçalho (transparente sobre o hero, com fundo depois do scroll), o menu móvel (Dialog do Base UI), o seletor de idioma, o botão fixo de orçamento (aparece depois do hero) e o rodapé.
+- `lib/site.ts` guarda os dados fixos (morada, WhatsApp, Instagram), a função `whatsappUrl()` e a lista `sections` (as âncoras da página única).
 - `app/globals.css` tem os tokens. As cores da marca são `tinta`, `carvao`, `folha`, `musgo`, `papel` e `grafite` (ex.: `bg-folha text-tinta`). Os nomes do shadcn (`primary`, `border`, …) apontam para elas. Há o utilitário `bg-paper` para a textura. Cantos retos (`--radius: 0`).
 
 ## Decisões (2026-11-29)
 
 - npm em vez de pnpm.
 - Armazenamento das fotos: não usar Vercel Blob; escolha adiada.
-- "Será uma landing page, não precisa de login." Não há autenticação. Falta clarificar se há área de administração e base de dados.
+- "Será uma landing page, não precisa de login." Não há autenticação nem área de administração. Trabalhos, flashes e retratos ficam em ficheiros de dados no código.
+- **Neon** fica, só para guardar os pedidos de orçamento (`quote_requests`).
+- **Língua automática**: o proxy envia `/` para `/pt` ou `/en` conforme o browser (os turistas caem em EN). Há seletor PT/EN no topo.
+- **Motion** (`motion/react`) para animações. `MotionProvider` com `reducedMotion="user"`.
 - Contraste: botões `folha` com texto `tinta`; na secção Sobre, links em `musgo` e sem `grafite`.
 - **Página única (landing page)**: o "Mapa do site" abaixo passa a ser a lista de secções de uma só página, com âncoras.
 - **Design aprovado** (canvas "Escolha final": https://claude.ai/artifact/BXPd9gHodVz9sDgKRacQBR):
@@ -147,7 +152,7 @@ Tom: primeira pessoa, descontraído e acolhedor. O rascunho PT-PT aprovado está
 - [ ] E-mail que recebe os orçamentos (`QUOTE_EMAIL_TO`)
 - [ ] Fotos reais (até lá: as ilustrações de `public/exemplos/`)
 - [ ] Serviço de armazenamento das fotos (Vercel Blob rejeitado)
-- [ ] Base de dados (Neon): ainda faz sentido sem admin? Talvez só para guardar os pedidos de orçamento
+
 - [ ] Portfólio em 3D: que efeito
 
 Os marcadores no código usam `TODO(lobatoink):` para serem fáceis de encontrar com grep.
