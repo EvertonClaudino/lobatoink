@@ -14,8 +14,23 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - **Nunca** fazer commit de segredos. `.env.local` fica fora do git; `.env.example` vai para o git, sem valores.
 - **Nenhum texto escrito diretamente nos componentes.** Todos os textos ficam em `messages/pt.json` e `messages/en.json` (next-intl).
 - Não usar fotos de banco de imagens. Até chegarem as fotos reais, usar placeholders neutros.
-- Gestor de pacotes: **pnpm**.
+- Gestor de pacotes: **npm** (decisão da equipa; não usar pnpm).
 - Next.js 16 traz mudanças que quebram APIs antigas: ler `node_modules/next/dist/docs/` antes de usar uma API (ver AGENTS.md). Este projeto tem `cacheComponents: true`.
+
+## Decisões (2026-11-29)
+
+- npm em vez de pnpm.
+- Armazenamento das fotos: não usar Vercel Blob; escolha adiada.
+- "Será uma landing page, não precisa de login." Não há autenticação. Falta clarificar se há área de administração e base de dados.
+- Contraste: botões `folha` com texto `tinta`; na secção Sobre, links em `musgo` e sem `grafite`.
+- **Página única (landing page)**: o "Mapa do site" abaixo passa a ser a lista de secções de uma só página, com âncoras.
+- **Design aprovado** (canvas "Escolha final": https://claude.ai/artifact/BXPd9gHodVz9sDgKRacQBR):
+  - Hero = 2E **sem as notas manuscritas**: imagem de fundo a toda a largura, "LobatoINK" ao centro, a frase, o botão "Pedir orçamento" e o indicador "faz scroll" (seta curva verde animada).
+  - Logo a seguir, os 3 cartões da 2E: 01 Tatuagens / 02 Flashes / 03 Retratos.
+  - Restantes secções no estilo do exemplo 1: destaques, estilos, sobre (papel), como funciona, depoimentos, contacto, rodapé.
+  - Motion discreto: fade-up ao fazer scroll, zoom lento no fundo do hero, hover nas fotos. Respeitar `prefers-reduced-motion`.
+- Imagens de exemplo (SVG originais, sem banco de imagens) em `public/exemplos/`, para substituir pelas fotos reais.
+- Portfólio em 3D: por definir (proposta: CSS 3D + Motion, leve no telemóvel).
 
 ## Cliente
 
@@ -43,7 +58,7 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - next-intl (PT-PT / EN)
 - Zod + React Hook Form
 - Resend para os e-mails dos pedidos de orçamento
-- next/image; armazenamento das fotos: proposta Vercel Blob (por confirmar)
+- next/image; armazenamento das fotos: **por decidir** (Vercel Blob rejeitado)
 - Deploy na Vercel. ESLint + Prettier.
 
 ## Identidade visual
@@ -98,7 +113,7 @@ O botão fixo **"Pedir orçamento"** aparece em todas as páginas. O seletor de 
 ## Funcionalidades
 
 - **Orçamento:** grava em `quote_requests`, envia e-mail à Nivea e, no fim, mostra um botão para continuar no WhatsApp com a mensagem já preenchida.
-- **Admin protegido:** adicionar e ordenar trabalhos, flashes e retratos; ver os pedidos.
+- ~~Admin protegido~~ **Sem login** (decisão de 2026-11-29). Falta definir como se atualizam os conteúdos.
 - **SEO local:** metadados por página e idioma, Open Graph, `sitemap.xml`, JSON-LD `TattooParlor`/`LocalBusiness` com morada e horário.
 - **Acessibilidade:** contraste AA, texto alternativo nas imagens, navegação por teclado.
 - **Desempenho:** imagens otimizadas, lazy loading na galeria, Lighthouse mobile acima de 90.
@@ -113,17 +128,20 @@ Tom: primeira pessoa, descontraído e acolhedor. O rascunho PT-PT aprovado está
 - [ ] Domínio: lobatoink.pt ou lobatoink.com (até lá: `NEXT_PUBLIC_SITE_URL`)
 - [ ] Valor do sinal e regra de cancelamento
 - [ ] E-mail que recebe os orçamentos (`QUOTE_EMAIL_TO`)
-- [ ] Fotos reais (até lá: placeholders neutros)
+- [ ] Fotos reais (até lá: as ilustrações de `public/exemplos/`)
+- [ ] Serviço de armazenamento das fotos (Vercel Blob rejeitado)
+- [ ] Base de dados (Neon): ainda faz sentido sem admin? Talvez só para guardar os pedidos de orçamento
+- [ ] Portfólio em 3D: que efeito
 
 Os marcadores no código usam `TODO(lobatoink):` para serem fáceis de encontrar com grep.
 
 ## Fases
 
+(Revistas para página única e sem login.)
+
 1. Setup: Next.js, Tailwind, shadcn/ui, fontes, tokens de cor, next-intl, ESLint/Prettier, CLAUDE.md
 2. Layout base: cabeçalho, rodapé, botão fixo de orçamento, seletor de idioma
-3. Páginas estáticas com os textos: Início, Sobre, Como funciona, Cuidados, FAQ e Contacto
-4. Base de dados: esquema Drizzle, migrações no Neon, seed de exemplo
-5. Portfólio, Flashes e Retratos ligados à base de dados
-6. Formulário de orçamento com e-mail e atalho para o WhatsApp
-7. Área de administração
-8. SEO, acessibilidade, desempenho e preparação do deploy na Vercel
+3. Secções da página com os textos: hero, cartões, destaques, estilos, sobre, como funciona, cuidados, FAQ, contacto (com motion)
+4. Portfólio (com filtros e 3D), Flashes e Retratos (conteúdo em ficheiros de dados; base de dados por decidir)
+5. Formulário de orçamento com e-mail e atalho para o WhatsApp
+6. SEO, acessibilidade, desempenho e preparação do deploy na Vercel

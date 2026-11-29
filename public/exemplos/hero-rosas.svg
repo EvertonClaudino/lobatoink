@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<defs>
+<radialGradient id="v" cx="50%" cy="48%" r="62%">
+<stop offset="0" stop-color="#0E0F0C" stop-opacity=".82"/>
+<stop offset=".5" stop-color="#0E0F0C" stop-opacity=".35"/>
+<stop offset="1" stop-color="#0E0F0C" stop-opacity=".92"/>
+</radialGradient>
+<g id="rosa" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M200 196c9-7 21 0 17 11-4 13-25 15-32 2-9-17 8-35 28-31 24 4 31 31 16 48-17 20-52 16-61-8-11-28 10-55 39-57"/>
+<path d="M146 186c-18 30-4 72 38 81 37 8 70-11 79-46"/>
+<path d="M154 148c-29 19-35 57-19 81"/>
+<path d="M258 156c25 19 29 57 13 80"/>
+<path d="M181 122c22-12 52-10 74 6"/>
+<path d="M131 226c10 48 57 69 95 59 32-8 49-29 53-59"/>
+<path d="M204 290c-6 58 6 106-10 176"/>
+<path d="M202 358c-30-20-70-14-84 8 30 12 64 10 84-8z"/>
+<path d="M118 366c28-4 56-6 84-8"/>
+<path d="M199 410c28-14 62-8 76 12-28 10-58 8-76-12z"/>
+<path d="M275 422c-26-6-50-10-76-12"/>
+</g>
+</defs>
+<rect width="1600" height="1000" fill="#121310"/>
+<use href="#rosa" transform="translate(-120 80) scale(2.5)" stroke="#8A8A80" stroke-width="1.1" opacity=".7"/>
+<use href="#rosa" transform="translate(1720 -160) scale(-2.3 2.3)" stroke="#8A8A80" stroke-width="1.1" opacity=".6"/>
+<use href="#rosa" transform="translate(620 640) scale(1.1) rotate(-18)" stroke="#5E8C3E" stroke-width="1.4" opacity=".45"/>
+<g fill="#EDE6D6" opacity=".35"><circle cx="560" cy="180" r="2"/><circle cx="1040" cy="140" r="2.5"/><circle cx="1180" cy="820" r="2"/><circle cx="420" cy="860" r="1.6"/><circle cx="980" cy="900" r="1.6"/><circle cx="700" cy="120" r="1.4"/></g>
+<rect width="1600" height="1000" fill="url(#v)"/>
+<text x="1580" y="985" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#8A8A80">IMAGEM DE FUNDO · SUBSTITUIR POR FOTO</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="800" height="1000">
+<rect width="400" height="500" fill="#1C1E1A"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110 440c0-70 180-70 180-140S110 230 110 160c0-56 80-86 136-70" stroke="#EDE6D6" stroke-width="34"/>
+<path d="M110 440c0-70 180-70 180-140S110 230 110 160c0-56 80-86 136-70" stroke="#1C1E1A" stroke-width="26"/>
+<path d="M110 440c0-70 180-70 180-140S110 230 110 160c0-56 80-86 136-70" stroke="#8A8A80" stroke-width="14" stroke-dasharray="3 9"/>
+<path d="M110 440c0-70 180-70 180-140S110 230 110 160c0-56 80-86 136-70" stroke="#EDE6D6" stroke-width="2" stroke-dasharray="14 10" opacity=".5"/>
+</g>
+<path d="M240 72c26-10 56 0 62 18 4 14-14 26-40 22-18-2-30-14-22-40z" fill="#EDE6D6"/>
+<circle cx="276" cy="86" r="4" fill="#0E0F0C"/>
+<path d="M300 96l24 4m-24-4l22 12" stroke="#5E8C3E" stroke-width="2.2" stroke-linecap="round"/>
+<text x="200" y="488" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" letter-spacing="2" fill="#8A8A80">EXEMPLO · PRETO E CINZA</text>
+</svg>

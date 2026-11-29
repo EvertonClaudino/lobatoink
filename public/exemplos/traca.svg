@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="800" height="1000">
+<rect width="400" height="500" fill="#1C1E1A"/>
+<path d="M170 88a34 34 0 1 0 60 0a28 28 0 1 1-60 0z" fill="#EDE6D6"/>
+<g id="asa">
+<path d="M204 200C244 140 322 112 350 142c20 30-18 88-140 98z" fill="#EDE6D6"/>
+<path d="M208 246c54 4 112 44 92 92-20 30-60-8-88-66z" fill="#EDE6D6"/>
+<g fill="none" stroke="#0E0F0C" stroke-width="2">
+<path d="M212 236c30-30 70-56 118-78"/><path d="M216 238c40-10 80-30 108-58"/>
+<path d="M214 256c28 18 54 42 70 72"/>
+</g>
+<circle cx="292" cy="170" r="14" fill="#0E0F0C"/><circle cx="292" cy="170" r="6" fill="#EDE6D6"/>
+<circle cx="268" cy="300" r="8" fill="#0E0F0C"/>
+</g>
+<use href="#asa" transform="translate(400 0) scale(-1 1)"/>
+<ellipse cx="200" cy="252" rx="11" ry="58" fill="#EDE6D6"/>
+<g fill="none" stroke="#0E0F0C" stroke-width="2"><path d="M190 230h20M190 250h20M191 270h18M193 290h14"/></g>
+<g fill="none" stroke="#EDE6D6" stroke-width="2" stroke-linecap="round"><path d="M196 196c-8-26-22-40-38-46M204 196c8-26 22-40 38-46"/></g>
+<g fill="#EDE6D6" opacity=".6"><circle cx="120" cy="400" r="2"/><circle cx="280" cy="410" r="2"/><circle cx="200" cy="420" r="2.5"/><circle cx="150" cy="440" r="1.5"/><circle cx="250" cy="446" r="1.5"/></g>
+<text x="200" y="488" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" letter-spacing="2" fill="#8A8A80">EXEMPLO · BLACKWORK</text>
+</svg>
