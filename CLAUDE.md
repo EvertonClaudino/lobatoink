@@ -32,7 +32,10 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - `app/fonts.ts` tem as fontes: `font-display` (Unifraktur), `font-serif` (Cormorant), `font-sans` (Inter).
 - `components/layout/` tem o cabeçalho (transparente sobre o hero, com fundo depois do scroll), o menu móvel (Dialog do Base UI), o seletor de idioma, o botão fixo de orçamento (aparece depois do hero) e o rodapé.
 - `lib/site.ts` guarda os dados fixos (morada, WhatsApp, Instagram), a função `whatsappUrl()` e a lista `sections` (as âncoras da página única).
-- `app/globals.css` tem os tokens. As cores da marca são `tinta`, `carvao`, `folha`, `musgo`, `papel` e `grafite` (ex.: `bg-folha text-tinta`). Os nomes do shadcn (`primary`, `border`, …) apontam para elas. Há o utilitário `bg-paper` para a textura. Cantos retos (`--radius: 0`).
+- `app/globals.css` tem os tokens (preto e branco): `tinta`, `carvao`, `linha`, `cinza` e `papel` (ex.: `bg-papel text-tinta`). Os nomes do shadcn (`primary`, `border`, …) apontam para eles. Cantos retos (`--radius: 0`).
+  - Utilitários: `bw` (foto a preto e branco), `ink-corner` (o elemento enche-se de branco a partir do canto, para os cartões) e `ink-center` (enche-se a partir do centro, para os botões de contorno).
+  - Animações CSS, sempre com `motion-safe:`: `animate-ink-reveal`, `animate-blur-in`, `animate-hero-zoom`, `animate-drop`, `animate-wave` e `animate-wave-slow`.
+- `components/wave.tsx` (`<Wave color position />`) é o divisor de secções em onda. `components/ink-cursor.tsx` é o cursor que inverte as cores (só com rato). `components/sharpen-image.tsx` mostra uma foto que ganha nitidez ao aparecer. `components/draw-path.tsx` tem o traço de pincel e os círculos que se desenham. `components/reveal.tsx` faz a entrada suave.
 
 ## Decisões (2026-11-29)
 
@@ -42,13 +45,11 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - **Neon** fica, só para guardar os pedidos de orçamento (`quote_requests`).
 - **Língua automática**: o proxy envia `/` para `/pt` ou `/en` conforme o browser (os turistas caem em EN). Há seletor PT/EN no topo.
 - **Motion** (`motion/react`) para animações. `MotionProvider` com `reducedMotion="user"`.
-- Contraste: botões `folha` com texto `tinta`; na secção Sobre, links em `musgo` e sem `grafite`.
 - **Página única (landing page)**: o "Mapa do site" abaixo passa a ser a lista de secções de uma só página, com âncoras.
 - **Design aprovado** (canvas "Escolha final": https://claude.ai/artifact/BXPd9gHodVz9sDgKRacQBR):
-  - Hero = 2E **sem as notas manuscritas**: imagem de fundo a toda a largura, "LobatoINK" ao centro, a frase, o botão "Pedir orçamento" e o indicador "faz scroll" (seta curva verde animada).
-  - Logo a seguir, os 3 cartões da 2E: 01 Tatuagens / 02 Flashes / 03 Retratos.
-  - Restantes secções no estilo do exemplo 1: destaques, estilos, sobre (papel), como funciona, depoimentos, contacto, rodapé.
-  - Motion discreto: fade-up ao fazer scroll, zoom lento no fundo do hero, hover nas fotos. Respeitar `prefers-reduced-motion`.
+  - Estrutura: hero da 2E sem notas manuscritas (imagem de fundo, "LobatoINK" ao centro, frase, botão, "faz scroll"), depois os 3 cartões (01 Tatuagens / 02 Flashes / 03 Retratos) e as restantes secções.
+  - **Estilo final (2026-11-29): "M4 Tinta com ondas"** (canvas, página "Escolha final"). É **preto e branco**: sai o verde. As fotos são a preto e branco. As secções claras (Sobre, rodapé) entram e saem com **ondas** animadas. Os escorridos de tinta foram testados e rejeitados.
+  - Motion: o hero abre como uma gota de tinta, o título passa de desfocado a nítido, o cursor inverte as cores (só com rato), os cartões e botões enchem-se de "tinta" branca, as fotos ganham nitidez ao entrar, o traço de pincel e os círculos dos passos desenham-se, e as ondas ondulam. Tudo respeita `prefers-reduced-motion`.
 - Imagens de exemplo (SVG originais, sem banco de imagens) em `public/exemplos/`, para substituir pelas fotos reais.
 - Portfólio em 3D: por definir (proposta: CSS 3D + Motion, leve no telemóvel).
 
@@ -67,14 +68,14 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - **Diferencial:** trabalha o lado emocional das pessoas. Capta a ideia do cliente e dá-lhe o seu toque final ("sou emo 🖤").
 - **Público:** 20–40 anos, sobretudo mulheres. Tanto quem faz a primeira tatuagem como quem já tem várias. Chegam pelo Instagram e por indicação; inclui turistas.
 - **Idiomas:** PT-PT (principal, por defeito) e EN, com as rotas `/pt` e `/en`.
-- **Atualização de conteúdo:** a equipa trata das fotos numa área de administração simples.
+- **Atualização de conteúdo:** sem área de administração; as fotos e os trabalhos editam-se em `lib/content.ts` e `public/`.
 
 ## Stack
 
 - Next.js (App Router, TypeScript, Server Components por defeito)
 - Neon Postgres + Drizzle ORM + `@neondatabase/serverless`, com `DATABASE_URL` em `.env.local`
 - Tailwind CSS v4 + shadcn/ui
-- Framer Motion (animações suaves e discretas)
+- Motion (`motion/react`, o antigo Framer Motion): animações vivas mas profissionais
 - next-intl (PT-PT / EN)
 - Zod + React Hook Form
 - Resend para os e-mails dos pedidos de orçamento
@@ -83,22 +84,17 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 
 ## Identidade visual
 
-Clima vintage e artístico, de caderno de esboços. **As fotos das tatuagens são as protagonistas**; o resto fica discreto.
+Escuro, **preto e branco**, artístico e profissional. **As fotos das tatuagens (a preto e branco) são as protagonistas**; o resto fica discreto. Substitui a paleta verde/vintage do briefing (decisão de 2026-11-29).
 
-| Token   | Hex       | Uso                                    |
-| ------- | --------- | -------------------------------------- |
-| tinta   | `#0E0F0C` | Fundo principal                        |
-| carvao  | `#1C1E1A` | Cartões, rodapé, secções alternadas    |
-| folha   | `#5E8C3E` | Botões, links, ícones                  |
-| musgo   | `#2F4A2A` | Hover, divisórias                      |
-| papel   | `#EDE6D6` | Texto sobre fundo escuro, secção Sobre |
-| grafite | `#8A8A80` | Legendas e textos secundários          |
+| Token  | Hex       | Uso                                                |
+| ------ | --------- | -------------------------------------------------- |
+| tinta  | `#090909` | Fundo principal; texto nas secções claras          |
+| carvao | `#121212` | Cartões, secções alternadas                        |
+| linha  | `#262626` | Bordas e divisórias                                |
+| cinza  | `#8C8C8C` | Texto secundário **só sobre escuro** (≈5,6:1)      |
+| papel  | `#F2F2F0` | Texto sobre escuro; fundo da secção Sobre e rodapé |
 
-Notas de contraste (AA):
-
-- Sobre `folha`, o texto dos botões deve ser `tinta` (≈4,8:1). `papel` sobre `folha` dá ≈3,2:1, o que só chega para texto grande.
-- Na secção Sobre (fundo `papel`), os links vão em `musgo` (≈7,8:1) e não em `folha` (≈3,2:1). Os textos secundários também não podem ser `grafite` (≈2,8:1).
-- `grafite` sobre `tinta`/`carvao` passa (≈5,5 / ≈4,9).
+Contraste (AA): sobre `papel`, os textos secundários usam `text-tinta/65` ou mais, nunca `cinza` (≈2,8:1). Os botões principais são `bg-papel text-tinta`; os secundários levam contorno `papel` com `ink-center`.
 
 Tipografia (next/font/google):
 
@@ -106,8 +102,8 @@ Tipografia (next/font/google):
 - **Cormorant Garamond**: subtítulos
 - **Inter**: texto corrido e botões
 
-Elementos: detalhes desenhados à mão (folhas, traços finos, molduras ornamentais) em verde ou papel, e uma textura leve de papel na secção Sobre.
-Evitar: néon, gradientes fortes, fotos de banco de imagens, excesso de texto.
+Elementos: ondas entre secções, traços finos de pincel e a gota de tinta no "faz scroll".
+Evitar: cor (fora o preto, o branco e os cinzentos), néon, gradientes fortes, fotos de banco de imagens, excesso de texto.
 
 ## Mapa do site
 
