@@ -17,6 +17,21 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - Gestor de pacotes: **npm** (decisão da equipa; não usar pnpm).
 - Next.js 16 traz mudanças que quebram APIs antigas: ler `node_modules/next/dist/docs/` antes de usar uma API (ver AGENTS.md). Este projeto tem `cacheComponents: true`.
 
+## Comandos
+
+- `npm run dev` · `npm run build` · `npm start`
+- `npm run lint` · `npm run typecheck` · `npm run format` / `npm run format:check`
+- Componentes shadcn: `npx shadcn@latest add <nome>` (estilo `base-nova`, Base UI). Confirmar antes de adicionar.
+
+## Estrutura
+
+- `app/[locale]/` é o layout raiz (html/body), uma rota por língua (`/pt`, `/en`). Não há `app/layout.tsx`.
+- `i18n/routing.ts` define as línguas (`pt` por defeito). `i18n/request.ts` lê o locale com `next/root-params` (compatível com `cacheComponents`). `i18n/navigation.ts` tem `Link`/`useRouter` com locale.
+- `proxy.ts` (o antigo middleware, no Next 16) redireciona `/` para a língua do browser.
+- `messages/{pt,en}.json` guardam todos os textos.
+- `app/fonts.ts` tem as fontes: `font-display` (Unifraktur), `font-serif` (Cormorant), `font-sans` (Inter).
+- `app/globals.css` tem os tokens. As cores da marca são `tinta`, `carvao`, `folha`, `musgo`, `papel` e `grafite` (ex.: `bg-folha text-tinta`). Os nomes do shadcn (`primary`, `border`, …) apontam para elas. Há o utilitário `bg-paper` para a textura. Cantos retos (`--radius: 0`).
+
 ## Decisões (2026-11-29)
 
 - npm em vez de pnpm.
@@ -65,21 +80,23 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 
 Clima vintage e artístico, de caderno de esboços. **As fotos das tatuagens são as protagonistas**; o resto fica discreto.
 
-| Token   | Hex       | Uso                                         |
-| ------- | --------- | ------------------------------------------- |
-| tinta   | `#0E0F0C` | Fundo principal                             |
-| carvao  | `#1C1E1A` | Cartões, rodapé, secções alternadas         |
-| folha   | `#5E8C3E` | Botões, links, ícones                       |
-| musgo   | `#2F4A2A` | Hover, divisórias                           |
-| papel   | `#EDE6D6` | Texto sobre fundo escuro, secção Sobre      |
-| grafite | `#8A8A80` | Legendas e textos secundários               |
+| Token   | Hex       | Uso                                    |
+| ------- | --------- | -------------------------------------- |
+| tinta   | `#0E0F0C` | Fundo principal                        |
+| carvao  | `#1C1E1A` | Cartões, rodapé, secções alternadas    |
+| folha   | `#5E8C3E` | Botões, links, ícones                  |
+| musgo   | `#2F4A2A` | Hover, divisórias                      |
+| papel   | `#EDE6D6` | Texto sobre fundo escuro, secção Sobre |
+| grafite | `#8A8A80` | Legendas e textos secundários          |
 
 Notas de contraste (AA):
+
 - Sobre `folha`, o texto dos botões deve ser `tinta` (≈4,8:1). `papel` sobre `folha` dá ≈3,2:1, o que só chega para texto grande.
 - Na secção Sobre (fundo `papel`), os links vão em `musgo` (≈7,8:1) e não em `folha` (≈3,2:1). Os textos secundários também não podem ser `grafite` (≈2,8:1).
 - `grafite` sobre `tinta`/`carvao` passa (≈5,5 / ≈4,9).
 
 Tipografia (next/font/google):
+
 - **UnifrakturMaguntia** (alternativa: Pirata One): logo e títulos de destaque, **só títulos curtos**
 - **Cormorant Garamond**: subtítulos
 - **Inter**: texto corrido e botões
@@ -91,16 +108,16 @@ Evitar: néon, gradientes fortes, fotos de banco de imagens, excesso de texto.
 
 O botão fixo **"Pedir orçamento"** aparece em todas as páginas. O seletor de idioma fica no topo.
 
-| Página               | Objetivo                                       | Secções |
-| -------------------- | ---------------------------------------------- | ------- |
-| Início               | Mostrar quem ela é em 5 s e levar ao orçamento | Capa com logo e frase; 6 trabalhos em destaque; estilos; depoimentos; botão de orçamento |
+| Página               | Objetivo                                       | Secções                                                                                                          |
+| -------------------- | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Início               | Mostrar quem ela é em 5 s e levar ao orçamento | Capa com logo e frase; 6 trabalhos em destaque; estilos; depoimentos; botão de orçamento                         |
 | Portfólio            | Mostrar o trabalho organizado                  | Galeria com filtros: Blackwork, Aquarela, Preto e cinza, Fineline, Old school, Mini realismo, Cover up e reforma |
-| Flashes              | Vender desenhos prontos                        | Grelha com tamanho e preço indicativo; "Quero este" abre o pedido já preenchido |
-| Retratos em aquarela | Vender pinturas por encomenda                  | Galeria; como encomendar; prazos |
-| Sobre                | Criar ligação e confiança                      | Foto; história; 8 anos de experiência; o estúdio |
-| Como funciona        | Tirar dúvidas antes do contacto                | 5 etapas; sinal e cancelamento; peças grandes por sessões |
-| Cuidados             | Apoiar o cliente depois da sessão              | Primeiras semanas; o que evitar; retoque |
-| FAQ e Contacto       | Responder e converter                          | FAQ; formulário de orçamento; WhatsApp; e-mail; mapa; horário |
+| Flashes              | Vender desenhos prontos                        | Grelha com tamanho e preço indicativo; "Quero este" abre o pedido já preenchido                                  |
+| Retratos em aquarela | Vender pinturas por encomenda                  | Galeria; como encomendar; prazos                                                                                 |
+| Sobre                | Criar ligação e confiança                      | Foto; história; 8 anos de experiência; o estúdio                                                                 |
+| Como funciona        | Tirar dúvidas antes do contacto                | 5 etapas; sinal e cancelamento; peças grandes por sessões                                                        |
+| Cuidados             | Apoiar o cliente depois da sessão              | Primeiras semanas; o que evitar; retoque                                                                         |
+| FAQ e Contacto       | Responder e converter                          | FAQ; formulário de orçamento; WhatsApp; e-mail; mapa; horário                                                    |
 
 ## Base de dados (ponto de partida; o esquema final é aprovado antes das migrações)
 
