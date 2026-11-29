@@ -96,3 +96,27 @@
   background-image: radial-gradient(rgb(14 15 12 / 0.05) 1px, transparent 1px);
   background-size: 5px 5px;
 }
+
+/* Animações (usar sempre com o prefixo motion-safe:) */
+@theme {
+  --animate-hero-zoom: hero-zoom 24s ease-in-out infinite alternate;
+  --animate-draw-loop: draw-loop 2.4s ease-in-out infinite;
+
+  @keyframes hero-zoom {
+    from {
+      transform: scale(1.08);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+  @keyframes draw-loop {
+    0% {
+      stroke-dashoffset: 120;
+    }
+    60%,
+    100% {
+      stroke-dashoffset: 0;
+    }
+  }
+}
