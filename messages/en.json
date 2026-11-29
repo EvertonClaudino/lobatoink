@@ -69,29 +69,43 @@
     "adaga": "Example: dagger, cover-up",
     "andorinha": "Example: old school swallow"
   },
-  "StylesSection": {
-    "title": "Styles",
-    "intro": "Hi, I'm Nivea. For 8 years I've been turning stories into tattoos: I listen to your idea, feel what it means to you and give it my final touch. Blackwork, watercolour, black and grey and fineline, at my studio in Pontinha.",
-    "mainLabel": "Main styles",
-    "secondaryLabel": "I also do",
-    "notDone": "I don't do realistic human portraits, colour realism or Japanese/oriental style."
-  },
-  "Flashes": {
-    "title": "Flashes",
-    "text": "Ready-to-tattoo designs, with size and an indicative price. Found one you love? Tap “I want this one” and your quote request comes pre-filled."
-  },
-  "Portraits": {
-    "title": "Watercolour portraits",
-    "text": "When I'm not tattooing, I'm painting. I make watercolour portraits to order.",
-    "howTitle": "How to order",
-    "steps": [
-      "Send me a reference photo and the size you'd like.",
-      "We agree on the price and the timeline.",
-      "I paint your portrait and we arrange delivery."
-    ],
-    "deadlineLabel": "Timeline",
-    "deadline": "[Delivery time to be defined]",
-    "cta": "Order a portrait"
+  "WhatIDo": {
+    "label": "What I do",
+    "title": "Styles, flashes and portraits",
+    "styles": {
+      "kicker": "01 · Styles",
+      "also": "Also old school, micro realism, cover-ups and reworks.",
+      "cta": "See my work",
+      "notDone": "I don't do realistic human portraits, colour realism or Japanese/oriental style."
+    },
+    "flashes": {
+      "kicker": "02 · Flashes",
+      "title": "Ready-to-tattoo designs",
+      "text": "With size and an indicative price. Message me and I'll tell you which ones are available.",
+      "cta": "See available flashes",
+      "whatsappMessage": "Hi Nivea! I'd like to see the available flashes.",
+      "alt": {
+        "andorinha": "Example flash: swallow",
+        "adaga": "Example flash: dagger",
+        "rosa": "Example flash: rose",
+        "serpente": "Example flash: snake"
+      }
+    },
+    "portraits": {
+      "kicker": "03 · Watercolour portraits",
+      "cta": "Order a portrait",
+      "whatsappMessage": "Hi Nivea! I'd like to order a watercolour portrait.",
+      "imageAlt": "Example: watercolour portrait",
+      "text": "When I'm not tattooing, I'm painting. I make watercolour portraits to order.",
+      "steps": [
+        "Send me a reference photo and the size you'd like.",
+        "We agree on the price and the timeline.",
+        "I paint your portrait and we arrange delivery."
+      ],
+      "deadlineLabel": "Timeline",
+      "deadline": "[Delivery time to be defined]"
+    },
+    "intro": "Hi, I'm Nivea. For 8 years I've been turning stories into tattoos: I listen to your idea, feel what it means to you and give it my final touch. Blackwork, watercolour, black and grey and fineline, at my studio in Pontinha."
   },
   "About": {
     "eyebrow": "About me · 8 years tattooing",
@@ -121,9 +135,18 @@
   "Testimonials": {
     "title": "Kind words",
     "items": [
-      { "quote": "[Client testimonial, to be collected]", "author": "[Name]" },
-      { "quote": "[Client testimonial, to be collected]", "author": "[Name]" },
-      { "quote": "[Client testimonial, to be collected]", "author": "[Name]" }
+      {
+        "quote": "[Client testimonial, to be collected]",
+        "author": "[Name]"
+      },
+      {
+        "quote": "[Client testimonial, to be collected]",
+        "author": "[Name]"
+      },
+      {
+        "quote": "[Client testimonial, to be collected]",
+        "author": "[Name]"
+      }
     ]
   },
   "Care": {

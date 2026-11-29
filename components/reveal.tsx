@@ -4,6 +4,7 @@ import { motion } from "motion/react";
 
 type RevealProps = {
   children: React.ReactNode;
+  id?: string;
   className?: string;
   delay?: number;
   as?: "div" | "li" | "figure" | "blockquote";
@@ -13,6 +14,7 @@ type RevealProps = {
 // ativo, o MotionProvider desliga a translação.
 export function Reveal({
   children,
+  id,
   className,
   delay = 0,
   as = "div",
@@ -20,6 +22,7 @@ export function Reveal({
   const Component = motion[as];
   return (
     <Component
+      id={id}
       className={className}
       initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}

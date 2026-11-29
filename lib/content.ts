@@ -18,11 +18,6 @@ export const mainStyles: StyleKey[] = [
   "blackGrey",
   "fineline",
 ];
-export const secondaryStyles: StyleKey[] = [
-  "oldSchool",
-  "miniRealism",
-  "coverUp",
-];
 
 export type Work = {
   id: string; // também é a chave do texto alternativo em messages → Works
@@ -79,3 +74,16 @@ export const works: Work[] = [
 
 export const heroImage = "/exemplos/hero-traca.svg";
 export const aboutImage = "/exemplos/nivea.svg";
+
+// Secção "O que faço": imagem de fundo da coluna Estilos, 4 flashes de
+// pré-visualização (o id é a chave do texto alternativo em
+// messages → WhatIDo.flashes.alt) e o retrato em aquarela de exemplo.
+// TODO(lobatoink): flashes e retrato reais.
+export const stylesImage = "/exemplos/traca.svg";
+export const flashPreview = [
+  { id: "andorinha", image: "/exemplos/andorinha.svg" },
+  { id: "adaga", image: "/exemplos/adaga.svg" },
+  { id: "rosa", image: "/exemplos/rosa.svg" },
+  { id: "serpente", image: "/exemplos/serpente.svg" },
+] as const;
+export const portraitImage = "/exemplos/ramo.svg";

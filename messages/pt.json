@@ -69,29 +69,43 @@
     "adaga": "Exemplo: adaga, cover up",
     "andorinha": "Exemplo: andorinha old school"
   },
-  "StylesSection": {
-    "title": "Estilos",
-    "intro": "Olá, sou a Nivea. Há 8 anos transformo histórias em tatuagens: ouço a tua ideia, sinto o que ela significa para ti e dou-lhe o meu toque final. Blackwork, aquarela, preto e cinza e fineline, no meu estúdio na Pontinha.",
-    "mainLabel": "Estilos principais",
-    "secondaryLabel": "Também faço",
-    "notDone": "Não faço realismo de retratos humanos, realismo colorido nem oriental."
-  },
-  "Flashes": {
-    "title": "Flashes",
-    "text": "Desenhos prontos a tatuar, com tamanho e preço indicativo. Gostaste de um? Carrega em «Quero este» e o pedido de orçamento já vai preenchido."
-  },
-  "Portraits": {
-    "title": "Retratos em aquarela",
-    "text": "Quando não estou a tatuar, estou a pintar. Faço retratos em aquarela por encomenda.",
-    "howTitle": "Como encomendar",
-    "steps": [
-      "Envias-me a foto de referência e o tamanho que queres.",
-      "Combinamos o orçamento e o prazo.",
-      "Pinto o teu retrato e combinamos a entrega."
-    ],
-    "deadlineLabel": "Prazos",
-    "deadline": "[Prazo de entrega a definir]",
-    "cta": "Encomendar um retrato"
+  "WhatIDo": {
+    "label": "O que faço",
+    "title": "Estilos, flashes e retratos",
+    "styles": {
+      "kicker": "01 · Estilos",
+      "also": "Também old school, mini realismo, cover up e reforma.",
+      "cta": "Ver trabalhos",
+      "notDone": "Não faço realismo de retratos humanos, realismo colorido nem oriental."
+    },
+    "flashes": {
+      "kicker": "02 · Flashes",
+      "title": "Desenhos prontos a tatuar",
+      "text": "Com tamanho e preço indicativo. Fala comigo e digo-te quais estão disponíveis.",
+      "cta": "Ver flashes disponíveis",
+      "whatsappMessage": "Olá Nivea! Gostava de ver os flashes disponíveis.",
+      "alt": {
+        "andorinha": "Flash de exemplo: andorinha",
+        "adaga": "Flash de exemplo: adaga",
+        "rosa": "Flash de exemplo: rosa",
+        "serpente": "Flash de exemplo: serpente"
+      }
+    },
+    "portraits": {
+      "kicker": "03 · Retratos em aquarela",
+      "cta": "Encomendar um retrato",
+      "whatsappMessage": "Olá Nivea! Gostava de encomendar um retrato em aquarela.",
+      "imageAlt": "Exemplo: retrato em aquarela",
+      "text": "Quando não estou a tatuar, estou a pintar. Faço retratos em aquarela por encomenda.",
+      "steps": [
+        "Envias-me a foto de referência e o tamanho que queres.",
+        "Combinamos o orçamento e o prazo.",
+        "Pinto o teu retrato e combinamos a entrega."
+      ],
+      "deadlineLabel": "Prazos",
+      "deadline": "[Prazo de entrega a definir]"
+    },
+    "intro": "Olá, sou a Nivea. Há 8 anos transformo histórias em tatuagens: ouço a tua ideia, sinto o que ela significa para ti e dou-lhe o meu toque final. Blackwork, aquarela, preto e cinza e fineline, no meu estúdio na Pontinha."
   },
   "About": {
     "eyebrow": "Sobre mim · 8 anos a tatuar",
@@ -121,9 +135,18 @@
   "Testimonials": {
     "title": "O que dizem",
     "items": [
-      { "quote": "[Depoimento de cliente, a recolher]", "author": "[Nome]" },
-      { "quote": "[Depoimento de cliente, a recolher]", "author": "[Nome]" },
-      { "quote": "[Depoimento de cliente, a recolher]", "author": "[Nome]" }
+      {
+        "quote": "[Depoimento de cliente, a recolher]",
+        "author": "[Nome]"
+      },
+      {
+        "quote": "[Depoimento de cliente, a recolher]",
+        "author": "[Nome]"
+      },
+      {
+        "quote": "[Depoimento de cliente, a recolher]",
+        "author": "[Nome]"
+      }
     ]
   },
   "Care": {
