@@ -71,13 +71,6 @@ export const works: Work[] = [
     healed: false,
     featured: true,
   },
-  {
-    id: "squirtle",
-    image: "/trabalhos/aquarela-squirtle.webp",
-    style: "watercolor",
-    healed: false,
-    featured: false,
-  },
 ];
 
 export const heroImage = "/exemplos/hero-traca.svg";

@@ -50,8 +50,7 @@
       "gato": "Cheshire Cat",
       "espantaEspiritos": "Dreamcatcher",
       "rosa": "Rose",
-      "coracao": "Rainbow heart",
-      "squirtle": "Squirtle"
+      "coracao": "Rainbow heart"
     },
     "details": "[body placement] · [number of sessions]",
     "cta": "I want something like this",
@@ -66,8 +65,7 @@
     "gato": "Watercolour tattoo of the grinning Cheshire Cat, with blue and pink washes",
     "espantaEspiritos": "Watercolour tattoo of a dreamcatcher with blue butterflies and feathers in blue and purple",
     "rosa": "Watercolour tattoo of a rose on the collarbone, in blue and burgundy",
-    "coracao": "Small watercolour tattoo of an outlined heart with rainbow-coloured splashes",
-    "squirtle": "Watercolour tattoo of Squirtle waving, with blue splashes"
+    "coracao": "Small watercolour tattoo of an outlined heart with rainbow-coloured splashes"
   },
   "WhatIDo": {
     "label": "What I do",
@@ -121,16 +119,40 @@
   "HowItWorks": {
     "title": "How it works",
     "steps": [
-      "You send your request with the idea, body placement, size and references.",
-      "I reply with a quote and available dates.",
-      "You confirm with a deposit.",
-      "I prepare the design and show it to you first.",
-      "Tattoo day. Large pieces are done over several sessions."
+      {
+        "label": "Request",
+        "title": "You send your request",
+        "text": "With the idea, body placement, size and references."
+      },
+      {
+        "label": "Quote",
+        "title": "I reply with a quote",
+        "text": "And the available dates."
+      },
+      {
+        "label": "Deposit",
+        "title": "You confirm with a deposit",
+        "text": "And the date is booked for you."
+      },
+      {
+        "label": "Design",
+        "title": "I prepare the design",
+        "text": "And show it to you before the session."
+      },
+      {
+        "label": "Session",
+        "title": "Tattoo day",
+        "text": "Large pieces are done over several sessions."
+      }
     ],
     "depositTitle": "Deposit and cancellation",
     "deposit": "[Deposit amount and cancellation policy to be defined]",
     "largeTitle": "Large pieces",
-    "large": "I really love medium and large pieces. The biggest ones are done over several sessions, so your skin can rest in between and the result turns out just right."
+    "large": "I really love medium and large pieces. The biggest ones are done over several sessions, so your skin can rest in between and the result turns out just right.",
+    "titleLead": "How it",
+    "titleEmphasis": "works",
+    "kicker": "From your idea to the final line",
+    "cta": "Request a quote"
   },
   "Testimonials": {
     "title": "Kind words",

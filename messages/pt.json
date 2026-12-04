@@ -50,8 +50,7 @@
       "gato": "Gato de Cheshire",
       "espantaEspiritos": "Espanta-espíritos",
       "rosa": "Rosa",
-      "coracao": "Coração arco-íris",
-      "squirtle": "Squirtle"
+      "coracao": "Coração arco-íris"
     },
     "details": "[local do corpo] · [n.º de sessões]",
     "cta": "Quero algo assim",
@@ -66,8 +65,7 @@
     "gato": "Tatuagem em aquarela do gato de Cheshire a sorrir, com manchas azuis e rosa",
     "espantaEspiritos": "Tatuagem em aquarela de um espanta-espíritos com borboletas azuis e penas em tons de azul e roxo",
     "rosa": "Tatuagem em aquarela de uma rosa na clavícula, em tons de azul e vinho",
-    "coracao": "Pequena tatuagem em aquarela de um coração em contorno com manchas nas cores do arco-íris",
-    "squirtle": "Tatuagem em aquarela do Squirtle a acenar, com manchas azuis"
+    "coracao": "Pequena tatuagem em aquarela de um coração em contorno com manchas nas cores do arco-íris"
   },
   "WhatIDo": {
     "label": "O que faço",
@@ -121,16 +119,40 @@
   "HowItWorks": {
     "title": "Como funciona",
     "steps": [
-      "Envias o pedido com a ideia, o local do corpo, o tamanho e referências.",
-      "Respondo com o orçamento e as datas.",
-      "Confirmas com um sinal.",
-      "Preparo o desenho e mostro-to antes.",
-      "Dia da tatuagem. Peças grandes em várias sessões."
+      {
+        "label": "Pedido",
+        "title": "Envias o pedido",
+        "text": "Com a ideia, o local do corpo, o tamanho e referências."
+      },
+      {
+        "label": "Orçamento",
+        "title": "Respondo com o orçamento",
+        "text": "E com as datas disponíveis."
+      },
+      {
+        "label": "Sinal",
+        "title": "Confirmas com um sinal",
+        "text": "E a data fica reservada para ti."
+      },
+      {
+        "label": "Desenho",
+        "title": "Preparo o desenho",
+        "text": "E mostro-to antes da sessão."
+      },
+      {
+        "label": "Sessão",
+        "title": "Dia da tatuagem",
+        "text": "Peças grandes em várias sessões."
+      }
     ],
     "depositTitle": "Sinal e cancelamento",
     "deposit": "[Valor do sinal e regra de cancelamento a definir]",
     "largeTitle": "Peças grandes",
-    "large": "Gosto mesmo de peças médias e grandes. As maiores são feitas em várias sessões, para a pele descansar entre elas e o resultado ficar como deve ser."
+    "large": "Gosto mesmo de peças médias e grandes. As maiores são feitas em várias sessões, para a pele descansar entre elas e o resultado ficar como deve ser.",
+    "titleLead": "Como",
+    "titleEmphasis": "funciona",
+    "kicker": "Da tua ideia ao traço final",
+    "cta": "Pedir orçamento"
   },
   "Testimonials": {
     "title": "O que dizem",

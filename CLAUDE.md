@@ -37,6 +37,7 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
   - Animações CSS, sempre com `motion-safe:`: `animate-ink-reveal`, `animate-blur-in`, `animate-hero-zoom`, `animate-drop`, `animate-wave` e `animate-wave-slow`.
 - `components/wave.tsx` (`<Wave color position />`) é o divisor de secções em onda. `components/ink-cursor.tsx` é o cursor que inverte as cores (só com rato). `components/sharpen-image.tsx` mostra uma foto que ganha nitidez ao aparecer. `components/draw-path.tsx` tem o traço de pincel e os círculos que se desenham. `components/reveal.tsx` faz a entrada suave. `components/tilt-card.tsx` é o cartão que inclina em 3D com reflexo (só com rato).
 - `components/sections/featured-works.tsx` + `components/featured-showcase.tsx` são os "Trabalhos em destaque" (escolha D1): foto grande com transição suave e lista de miniaturas. Trocam sozinhos a cada 5 s com barra de progresso, pausam com rato ou foco e não rodam com "reduzir movimento". "Quero algo assim" abre o WhatsApp com o nome do trabalho. "Ver mais trabalhos" leva ao Instagram.
+- `components/sections/how-it-works.tsx` + `components/vine.tsx` formam o "Como funciona" (escolha: vinha em fineline). A vinha desenha-se com o scroll, um par de folhas brota em cada passo, os números são romanos em itálico e os cartões parecem um stencil (contorno tracejado e marcas de alinhamento).
 - `components/sections/what-i-do.tsx` é a secção "O que faço" (escolha U2): três colunas 3D (Estilos, Flashes, Retratos) que substituem as antigas secções separadas. As âncoras `#estilos`, `#flashes` e `#retratos` apontam para cada coluna. Os flashes e o retrato abrem o WhatsApp com a mensagem já preenchida.
 
 ## Decisões (2026-11-29)
@@ -150,14 +151,14 @@ Tom: primeira pessoa, descontraído e acolhedor. O rascunho PT-PT aprovado está
 - [ ] E-mail que recebe os orçamentos (`QUOTE_EMAIL_TO`)
 - [x] Primeiras fotos reais: 7 aquarelas em `public/trabalhos/` (os originais ficam em `images/`, fora do git, porque trazem EXIF)
 - [ ] Fotos de blackwork, preto e cinza e fineline (até lá, as ilustrações de `public/exemplos/` nas outras secções)
-- [ ] Onde usar as 4 fotos que não são aquarela (duende, ramo de flores, Mario, "Amor"), já convertidas em `public/trabalhos/`
-- [ ] Autorização das pessoas tatuadas para publicar as fotos
+- [x] As fotos que não são aquarela (duende, ramo de flores, Mario, "Amor") e o Squirtle não entram no site (decisão de 2026-12-04)
+- [x] Autorização das pessoas tatuadas para publicar as fotos (confirmada em 2026-12-04)
 - [ ] Serviço de armazenamento das fotos (Vercel Blob rejeitado; sem admin, as fotos podem ir para `public/`)
 - [ ] Portfólio em 3D: que efeito
 - [ ] E-mail de contacto público (`NEXT_PUBLIC_CONTACT_EMAIL`; vazio = botão de e-mail escondido)
 - [ ] Prazo de entrega dos retratos e condições do retoque
 - [ ] Depoimentos reais (até lá: marcadores `[Depoimento…]`)
-- [ ] **Rascunhos escritos pelo Claude, a rever pela Nivea** (em `messages/*.json`): `Care` (cuidados), as respostas de `Faq`, os passos de `Portraits`, `About.studio` e `HowItWorks.large`.
+- [ ] **Rascunhos escritos pelo Claude, a rever pela Nivea** (em `messages/*.json`): `Care` (cuidados), as respostas de `Faq`, os passos de `Portraits`, `About.studio`, `HowItWorks.large` e os textos curtos dos passos em `HowItWorks.steps` (por exemplo "E a data fica reservada para ti").
 
 Os marcadores no código usam `TODO(lobatoink):` para serem fáceis de encontrar com grep.
 

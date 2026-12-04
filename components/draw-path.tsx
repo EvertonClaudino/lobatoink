@@ -25,27 +25,3 @@ export function BrushUnderline({ className }: { className?: string }) {
     </svg>
   );
 }
-
-// Círculo que se desenha à volta do número de cada passo.
-export function DrawCircle({ delay = 0 }: { delay?: number }) {
-  return (
-    <svg
-      viewBox="0 0 64 64"
-      fill="none"
-      aria-hidden="true"
-      className="absolute inset-0 -rotate-[80deg]"
-    >
-      <motion.circle
-        cx={32}
-        cy={32}
-        r={28}
-        stroke="currentColor"
-        strokeWidth={1.2}
-        initial={{ pathLength: 0 }}
-        whileInView={{ pathLength: 1 }}
-        viewport={{ once: true }}
-        transition={{ duration: 1.2, delay, ease: [0.2, 0.7, 0.2, 1] }}
-      />
-    </svg>
-  );
-}
