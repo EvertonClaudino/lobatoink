@@ -114,7 +114,9 @@
     ],
     "studioTitle": "The studio",
     "studio": "I have my own studio at Rua Niassa, 01, in Pontinha, just outside Lisbon. I'm open Monday to Friday, 9am to 6pm.",
-    "photoAlt": "Example: placeholder for Nivea's photo"
+    "videoLabel": "Silent video: Nivea tattooing an arm in her studio",
+    "videoPlay": "Play video",
+    "videoPause": "Pause video"
   },
   "HowItWorks": {
     "title": "How it works",

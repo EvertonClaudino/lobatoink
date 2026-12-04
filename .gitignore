@@ -46,3 +46,6 @@ next-env.d.ts
 
 # fotos originais (com EXIF); as versões otimizadas estão em public/trabalhos/
 /images/
+
+# vídeo original (300 MB, com metadados); o excerto otimizado está em public/video/
+/videos/

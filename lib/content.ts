@@ -74,7 +74,6 @@ export const works: Work[] = [
 ];
 
 export const heroImage = "/exemplos/hero-traca.svg";
-export const aboutImage = "/exemplos/nivea.svg";
 
 // Secção "O que faço": imagem de fundo da coluna Estilos, 4 flashes de
 // pré-visualização (o id é a chave do texto alternativo em

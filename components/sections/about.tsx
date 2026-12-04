@@ -1,8 +1,7 @@
 import { useTranslations } from "next-intl";
+import { AboutVideo } from "@/components/about-video";
 import { Reveal } from "@/components/reveal";
-import { SharpenImage } from "@/components/sharpen-image";
 import { Wave } from "@/components/wave";
-import { aboutImage } from "@/lib/content";
 
 // Secção clara: entra com uma onda branca e sai com uma onda preta.
 export function About() {
@@ -17,16 +16,13 @@ export function About() {
     >
       <Wave color="papel" position="top" />
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-14 px-4 pt-20 pb-36 sm:px-6 sm:pb-44">
-        <div className="aspect-4/5 w-full max-w-sm flex-[1_1_300px] overflow-hidden">
-          {/* TODO(lobatoink): foto real da Nivea. */}
-          <SharpenImage
-            src={aboutImage}
-            alt={t("photoAlt")}
-            width={400}
-            height={500}
-            className="size-full object-cover"
+        <Reveal className="mx-auto aspect-4/5 w-full max-w-sm flex-[1_1_300px] overflow-hidden shadow-[0_24px_60px_rgb(9_9_9/0.25)]">
+          <AboutVideo
+            label={t("videoLabel")}
+            playLabel={t("videoPlay")}
+            pauseLabel={t("videoPause")}
           />
-        </div>
+        </Reveal>
         <Reveal className="flex min-w-0 flex-[999_1_380px] flex-col gap-5">
           <p className="text-xs font-semibold tracking-[0.14em] text-tinta/65 uppercase">
             {t("eyebrow")}

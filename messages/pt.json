@@ -114,7 +114,9 @@
     ],
     "studioTitle": "O estúdio",
     "studio": "Tenho o meu próprio estúdio na Rua Niassa, 01, na Pontinha, pertinho de Lisboa. Abro de segunda a sexta, das 9h às 18h.",
-    "photoAlt": "Exemplo: lugar para a foto da Nivea"
+    "videoLabel": "Vídeo sem som: a Nivea a tatuar um braço no estúdio",
+    "videoPlay": "Reproduzir vídeo",
+    "videoPause": "Pausar vídeo"
   },
   "HowItWorks": {
     "title": "Como funciona",
