@@ -43,3 +43,6 @@ next-env.d.ts
 
 # design references (third-party screenshots)
 /referencias/
+
+# fotos originais (com EXIF); as versões otimizadas estão em public/trabalhos/
+/images/

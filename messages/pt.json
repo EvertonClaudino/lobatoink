@@ -45,12 +45,13 @@
     "title": "Trabalhos em destaque",
     "healed": "cicatrizada",
     "titles": {
-      "traca": "Traça",
-      "ramo": "Ramo",
+      "fenix": "Fénix",
+      "arara": "Arara",
+      "gato": "Gato de Cheshire",
+      "espantaEspiritos": "Espanta-espíritos",
       "rosa": "Rosa",
-      "serpente": "Serpente",
-      "adaga": "Adaga",
-      "andorinha": "Andorinha"
+      "coracao": "Coração arco-íris",
+      "squirtle": "Squirtle"
     },
     "details": "[local do corpo] · [n.º de sessões]",
     "cta": "Quero algo assim",
@@ -60,12 +61,13 @@
     "moreInstagram": "Ver mais trabalhos no Instagram"
   },
   "Works": {
-    "traca": "Exemplo: traça em blackwork",
-    "ramo": "Exemplo: ramo em aquarela",
-    "rosa": "Exemplo: rosa em fineline",
-    "serpente": "Exemplo: serpente em preto e cinza",
-    "adaga": "Exemplo: adaga, cover up",
-    "andorinha": "Exemplo: andorinha old school"
+    "fenix": "Tatuagem em aquarela de uma fénix em tons de laranja, vermelho e amarelo",
+    "arara": "Tatuagem em aquarela de uma arara entre folhas tropicais, com manchas verdes, laranja e azuis",
+    "gato": "Tatuagem em aquarela do gato de Cheshire a sorrir, com manchas azuis e rosa",
+    "espantaEspiritos": "Tatuagem em aquarela de um espanta-espíritos com borboletas azuis e penas em tons de azul e roxo",
+    "rosa": "Tatuagem em aquarela de uma rosa na clavícula, em tons de azul e vinho",
+    "coracao": "Pequena tatuagem em aquarela de um coração em contorno com manchas nas cores do arco-íris",
+    "squirtle": "Tatuagem em aquarela do Squirtle a acenar, com manchas azuis"
   },
   "WhatIDo": {
     "label": "O que faço",

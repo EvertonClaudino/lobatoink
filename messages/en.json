@@ -45,12 +45,13 @@
     "title": "Featured work",
     "healed": "healed",
     "titles": {
-      "traca": "Moth",
-      "ramo": "Branch",
+      "fenix": "Phoenix",
+      "arara": "Macaw",
+      "gato": "Cheshire Cat",
+      "espantaEspiritos": "Dreamcatcher",
       "rosa": "Rose",
-      "serpente": "Snake",
-      "adaga": "Dagger",
-      "andorinha": "Swallow"
+      "coracao": "Rainbow heart",
+      "squirtle": "Squirtle"
     },
     "details": "[body placement] · [number of sessions]",
     "cta": "I want something like this",
@@ -60,12 +61,13 @@
     "moreInstagram": "See more work on Instagram"
   },
   "Works": {
-    "traca": "Example: blackwork moth",
-    "ramo": "Example: watercolour branch",
-    "rosa": "Example: fineline rose",
-    "serpente": "Example: black and grey snake",
-    "adaga": "Example: dagger, cover-up",
-    "andorinha": "Example: old school swallow"
+    "fenix": "Watercolour tattoo of a phoenix in orange, red and yellow",
+    "arara": "Watercolour tattoo of a macaw among tropical leaves, with green, orange and blue washes",
+    "gato": "Watercolour tattoo of the grinning Cheshire Cat, with blue and pink washes",
+    "espantaEspiritos": "Watercolour tattoo of a dreamcatcher with blue butterflies and feathers in blue and purple",
+    "rosa": "Watercolour tattoo of a rose on the collarbone, in blue and burgundy",
+    "coracao": "Small watercolour tattoo of an outlined heart with rainbow-coloured splashes",
+    "squirtle": "Watercolour tattoo of Squirtle waving, with blue splashes"
   },
   "WhatIDo": {
     "label": "What I do",

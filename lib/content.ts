@@ -1,7 +1,7 @@
 // Conteúdo editável (sem área de administração): para trocar fotos ou trabalhos,
 // edita esta lista e põe as imagens em public/. Os textos alternativos ficam
-// em messages/*.json → "Works".
-// TODO(lobatoink): substituir as ilustrações de exemplo pelas fotos reais.
+// em messages/*.json → "Works" e os títulos em "Featured.titles".
+// As fotos reais ficam em public/trabalhos/ (WebP, 1600px no lado maior, sem EXIF).
 
 export type StyleKey =
   | "blackwork"
@@ -27,48 +27,56 @@ export type Work = {
   featured: boolean;
 };
 
+// TODO(lobatoink): confirmar quais estão cicatrizadas (healed) e o local do corpo.
 export const works: Work[] = [
   {
-    id: "traca",
-    image: "/exemplos/traca.svg",
-    style: "blackwork",
-    healed: true,
+    id: "fenix",
+    image: "/trabalhos/aquarela-fenix.webp",
+    style: "watercolor",
+    healed: false,
     featured: true,
   },
   {
-    id: "ramo",
-    image: "/exemplos/ramo.svg",
+    id: "arara",
+    image: "/trabalhos/aquarela-arara.webp",
+    style: "watercolor",
+    healed: false,
+    featured: true,
+  },
+  {
+    id: "gato",
+    image: "/trabalhos/aquarela-gato.webp",
+    style: "watercolor",
+    healed: false,
+    featured: true,
+  },
+  {
+    id: "espantaEspiritos",
+    image: "/trabalhos/aquarela-espanta-espiritos.webp",
     style: "watercolor",
     healed: false,
     featured: true,
   },
   {
     id: "rosa",
-    image: "/exemplos/rosa.svg",
-    style: "fineline",
+    image: "/trabalhos/aquarela-rosa.webp",
+    style: "watercolor",
     healed: false,
     featured: true,
   },
   {
-    id: "serpente",
-    image: "/exemplos/serpente.svg",
-    style: "blackGrey",
-    healed: true,
-    featured: true,
-  },
-  {
-    id: "adaga",
-    image: "/exemplos/adaga.svg",
-    style: "coverUp",
+    id: "coracao",
+    image: "/trabalhos/aquarela-coracao.webp",
+    style: "watercolor",
     healed: false,
     featured: true,
   },
   {
-    id: "andorinha",
-    image: "/exemplos/andorinha.svg",
-    style: "oldSchool",
+    id: "squirtle",
+    image: "/trabalhos/aquarela-squirtle.webp",
+    style: "watercolor",
     healed: false,
-    featured: true,
+    featured: false,
   },
 ];
 
@@ -79,7 +87,7 @@ export const aboutImage = "/exemplos/nivea.svg";
 // pré-visualização (o id é a chave do texto alternativo em
 // messages → WhatIDo.flashes.alt) e o retrato em aquarela de exemplo.
 // TODO(lobatoink): flashes e retrato reais.
-export const stylesImage = "/exemplos/traca.svg";
+export const stylesImage = "/trabalhos/aquarela-fenix.webp";
 export const flashPreview = [
   { id: "andorinha", image: "/exemplos/andorinha.svg" },
   { id: "adaga", image: "/exemplos/adaga.svg" },

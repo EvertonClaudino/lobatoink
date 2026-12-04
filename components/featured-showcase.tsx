@@ -65,7 +65,7 @@ export function FeaturedShowcase({ items, labels }: Props) {
               fill
               sizes="(min-width: 1024px) 66vw, 100vw"
               className={cn(
-                "object-cover bw transition-[opacity,transform] duration-[800ms,1400ms] ease-out",
+                "object-cover transition-[opacity,transform] duration-[800ms,1400ms] ease-out",
                 i === index
                   ? "scale-100 opacity-100"
                   : "scale-[1.04] opacity-0",
@@ -149,7 +149,7 @@ export function FeaturedShowcase({ items, labels }: Props) {
                     fill
                     sizes="72px"
                     className={cn(
-                      "object-cover bw transition-opacity",
+                      "object-cover transition-opacity",
                       i === index
                         ? "opacity-100"
                         : "opacity-50 group-hover:opacity-100",

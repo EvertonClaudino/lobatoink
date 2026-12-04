@@ -50,7 +50,7 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - **Página única (landing page)**: o "Mapa do site" abaixo passa a ser a lista de secções de uma só página, com âncoras.
 - **Design aprovado** (canvas "Escolha final": https://claude.ai/artifact/BXPd9gHodVz9sDgKRacQBR):
   - Estrutura: hero da 2E sem notas manuscritas (imagem de fundo, "LobatoINK" ao centro, frase, botão, "faz scroll"), depois Trabalhos em destaque, O que faço, Sobre, Como funciona, Depoimentos, Cuidados, FAQ e Contacto. Os 3 cartões a seguir ao hero foram retirados em 2026-11-29, porque repetiam a secção "O que faço".
-  - **Estilo final (2026-11-29): "M4 Tinta com ondas"** (canvas, página "Escolha final"). É **preto e branco**: sai o verde. As fotos são a preto e branco. As secções claras (Sobre, rodapé) entram e saem com **ondas** animadas. Os escorridos de tinta foram testados e rejeitados.
+  - **Estilo final (2026-11-29): "M4 Tinta com ondas"** (canvas, página "Escolha final"). É **preto e branco**: sai o verde. As fotos reais das tatuagens aparecem **a cores** (decisão de 2026-12-04, para as aquarelas), e só as imagens decorativas ficam a preto e branco (`bw`). As secções claras (Sobre, rodapé) entram e saem com **ondas** animadas. Os escorridos de tinta foram testados e rejeitados.
   - Motion: o hero abre como uma gota de tinta, o título passa de desfocado a nítido, o cursor inverte as cores (só com rato), os cartões e botões enchem-se de "tinta" branca, as fotos ganham nitidez ao entrar, o traço de pincel e os círculos dos passos desenham-se, e as ondas ondulam. Tudo respeita `prefers-reduced-motion`.
 - Imagens de exemplo (SVG originais, sem banco de imagens) em `public/exemplos/`, para substituir pelas fotos reais.
 - 3D: inclinação com reflexo (`TiltCard`) na secção "O que faço". Estilos, Flashes e Retratos ficam numa só secção (U2). O carrossel foi rejeitado.
@@ -86,7 +86,7 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 
 ## Identidade visual
 
-Escuro, **preto e branco**, artístico e profissional. **As fotos das tatuagens (a preto e branco) são as protagonistas**; o resto fica discreto. Substitui a paleta verde/vintage do briefing (decisão de 2026-11-29).
+Escuro, **preto e branco**, artístico e profissional. **As fotos das tatuagens (a cores) são as protagonistas** sobre a interface preto e branco; o resto fica discreto. Substitui a paleta verde/vintage do briefing (decisão de 2026-11-29).
 
 | Token  | Hex       | Uso                                                |
 | ------ | --------- | -------------------------------------------------- |
@@ -148,7 +148,10 @@ Tom: primeira pessoa, descontraído e acolhedor. O rascunho PT-PT aprovado está
 - [ ] Domínio: lobatoink.pt ou lobatoink.com (até lá: `NEXT_PUBLIC_SITE_URL`)
 - [ ] Valor do sinal e regra de cancelamento
 - [ ] E-mail que recebe os orçamentos (`QUOTE_EMAIL_TO`)
-- [ ] Fotos reais (até lá: as ilustrações de `public/exemplos/`)
+- [x] Primeiras fotos reais: 7 aquarelas em `public/trabalhos/` (os originais ficam em `images/`, fora do git, porque trazem EXIF)
+- [ ] Fotos de blackwork, preto e cinza e fineline (até lá, as ilustrações de `public/exemplos/` nas outras secções)
+- [ ] Onde usar as 4 fotos que não são aquarela (duende, ramo de flores, Mario, "Amor"), já convertidas em `public/trabalhos/`
+- [ ] Autorização das pessoas tatuadas para publicar as fotos
 - [ ] Serviço de armazenamento das fotos (Vercel Blob rejeitado; sem admin, as fotos podem ir para `public/`)
 - [ ] Portfólio em 3D: que efeito
 - [ ] E-mail de contacto público (`NEXT_PUBLIC_CONTACT_EMAIL`; vazio = botão de e-mail escondido)
