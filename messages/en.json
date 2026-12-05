@@ -58,7 +58,17 @@
       "gato": "Cheshire Cat",
       "espantaEspiritos": "Dreamcatcher",
       "rosa": "Rose",
-      "coracao": "Rainbow heart"
+      "coracao": "Rainbow heart",
+      "trepadeira": "Flowering vine",
+      "floresEstrelas": "Flowers and stars",
+      "borboleta": "Butterfly",
+      "lirios": "Lilies",
+      "bussola": "Compass and arrow",
+      "noiva": "Bride of Frankenstein",
+      "patinhas": "Scrooge McDuck",
+      "jesus": "Jesus",
+      "anubis": "Anubis",
+      "olho": "Eye and rose"
     },
     "choose": "Choose a piece",
     "counter": "{current} of {total}",
@@ -76,7 +86,17 @@
     "gato": "Watercolour tattoo of the grinning Cheshire Cat, with blue and pink washes",
     "espantaEspiritos": "Watercolour tattoo of a dreamcatcher with blue butterflies and feathers in blue and purple",
     "rosa": "Watercolour tattoo of a rose on the collarbone, in blue and burgundy",
-    "coracao": "Small watercolour tattoo of an outlined heart with rainbow-coloured splashes"
+    "coracao": "Small watercolour tattoo of an outlined heart with rainbow-coloured splashes",
+    "trepadeira": "Fineline shoulder and arm tattoo: a flowering vine with leaves in fine lines",
+    "floresEstrelas": "Fineline leg tattoo: a sprig of delicate flowers with a dotted trail of stars",
+    "borboleta": "Small fineline hip tattoo: an outlined butterfly",
+    "lirios": "Fineline arm tattoo: lilies in fine lines with soft shading",
+    "bussola": "Fineline forearm tattoo: a compass rose crossed by an arrow, with moon phases",
+    "noiva": "Black and grey leg tattoo: the Bride of Frankenstein in profile, with lightning behind her",
+    "patinhas": "Black and grey arm tattoo: Scrooge McDuck with money bags, dice and graffiti-style lettering",
+    "jesus": "Black and grey forearm tattoo: the face of Jesus with the crown of thorns and three crosses below",
+    "anubis": "Black and grey leg tattoo: Anubis in front of a wall of hieroglyphs",
+    "olho": "Black and grey forearm tattoo: a realistic eye with a rose and numbers below"
   },
   "WhatIDo": {
     "label": "What I do",

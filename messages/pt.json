@@ -58,7 +58,17 @@
       "gato": "Gato de Cheshire",
       "espantaEspiritos": "Espanta-espíritos",
       "rosa": "Rosa",
-      "coracao": "Coração arco-íris"
+      "coracao": "Coração arco-íris",
+      "trepadeira": "Trepadeira em flor",
+      "floresEstrelas": "Flores e estrelas",
+      "borboleta": "Borboleta",
+      "lirios": "Lírios",
+      "bussola": "Bússola e flecha",
+      "noiva": "Noiva de Frankenstein",
+      "patinhas": "Tio Patinhas",
+      "jesus": "Jesus",
+      "anubis": "Anúbis",
+      "olho": "Olho e rosa"
     },
     "choose": "Escolher trabalho",
     "counter": "{current} de {total}",
@@ -76,7 +86,17 @@
     "gato": "Tatuagem em aquarela do gato de Cheshire a sorrir, com manchas azuis e rosa",
     "espantaEspiritos": "Tatuagem em aquarela de um espanta-espíritos com borboletas azuis e penas em tons de azul e roxo",
     "rosa": "Tatuagem em aquarela de uma rosa na clavícula, em tons de azul e vinho",
-    "coracao": "Pequena tatuagem em aquarela de um coração em contorno com manchas nas cores do arco-íris"
+    "coracao": "Pequena tatuagem em aquarela de um coração em contorno com manchas nas cores do arco-íris",
+    "trepadeira": "Tatuagem fineline no ombro e braço: uma trepadeira de flores e folhas em traço fino",
+    "floresEstrelas": "Tatuagem fineline na perna: um ramo de flores delicadas com um rasto pontilhado de estrelas",
+    "borboleta": "Pequena tatuagem fineline na anca: uma borboleta em contorno fino",
+    "lirios": "Tatuagem fineline no braço: lírios em traço fino com sombras suaves",
+    "bussola": "Tatuagem fineline no antebraço: uma rosa dos ventos atravessada por uma flecha, com fases da lua",
+    "noiva": "Tatuagem a preto e cinza na perna: a Noiva de Frankenstein de perfil, com raios atrás",
+    "patinhas": "Tatuagem a preto e cinza no braço: o Tio Patinhas com sacos de dinheiro, dados e letras ao estilo graffiti",
+    "jesus": "Tatuagem a preto e cinza no antebraço: o rosto de Jesus com a coroa de espinhos e três cruzes por baixo",
+    "anubis": "Tatuagem a preto e cinza na perna: Anúbis diante de uma parede de hieróglifos",
+    "olho": "Tatuagem a preto e cinza no antebraço: um olho realista com uma rosa e números por baixo"
   },
   "WhatIDo": {
     "label": "O que faço",
