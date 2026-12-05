@@ -45,6 +45,11 @@
     "title": "Trabalhos em destaque",
     "healed": "cicatrizada",
     "titles": {
+      "aranha": "Aranha na moldura",
+      "guerreira": "Guerreira leão",
+      "vaso": "Vaso com margaridas",
+      "icaro": "Ícaro",
+      "hannya": "Máscara hannya",
       "fenix": "Fénix",
       "arara": "Arara",
       "gato": "Gato de Cheshire",
@@ -57,9 +62,15 @@
     "whatsappMessage": "Olá Nivea! Vi o trabalho «{title}» no teu site e queria algo neste estilo.",
     "choose": "Escolher trabalho",
     "counter": "{current} de {total}",
-    "moreInstagram": "Ver mais trabalhos no Instagram"
+    "moreInstagram": "Ver mais trabalhos no Instagram",
+    "filterLabel": "Filtrar por estilo"
   },
   "Works": {
+    "aranha": "Tatuagem blackwork nas costas: uma aranha suspensa dentro de uma moldura barroca, com uma teia na nuca",
+    "guerreira": "Tatuagem blackwork na coxa: rosto de mulher com uma cabeça de leão como toucado",
+    "vaso": "Tatuagem blackwork em pontilhismo na perna: margaridas num vaso decorado com um querubim",
+    "icaro": "Tatuagem blackwork no braço: Ícaro a cair, com as penas das asas a soltarem-se",
+    "hannya": "Tatuagem blackwork nas costas da mão: máscara hannya rodeada de formas negras",
     "fenix": "Tatuagem em aquarela de uma fénix em tons de laranja, vermelho e amarelo",
     "arara": "Tatuagem em aquarela de uma arara entre folhas tropicais, com manchas verdes, laranja e azuis",
     "gato": "Tatuagem em aquarela do gato de Cheshire a sorrir, com manchas azuis e rosa",

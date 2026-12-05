@@ -45,6 +45,11 @@
     "title": "Featured work",
     "healed": "healed",
     "titles": {
+      "aranha": "Spider in a frame",
+      "guerreira": "Lion warrior",
+      "vaso": "Vase of daisies",
+      "icaro": "Icarus",
+      "hannya": "Hannya mask",
       "fenix": "Phoenix",
       "arara": "Macaw",
       "gato": "Cheshire Cat",
@@ -57,9 +62,15 @@
     "whatsappMessage": "Hi Nivea! I saw the “{title}” piece on your website and I'd like something in this style.",
     "choose": "Choose a piece",
     "counter": "{current} of {total}",
-    "moreInstagram": "See more work on Instagram"
+    "moreInstagram": "See more work on Instagram",
+    "filterLabel": "Filter by style"
   },
   "Works": {
+    "aranha": "Blackwork back tattoo: a spider hanging inside a baroque frame, with a web on the nape",
+    "guerreira": "Blackwork thigh tattoo: a woman's face wearing a lion's head as a headdress",
+    "vaso": "Blackwork dotwork leg tattoo: daisies in a vase decorated with a cherub",
+    "icaro": "Blackwork arm tattoo: Icarus falling, feathers coming loose from his wings",
+    "hannya": "Blackwork hand tattoo: a hannya mask surrounded by black shapes",
     "fenix": "Watercolour tattoo of a phoenix in orange, red and yellow",
     "arara": "Watercolour tattoo of a macaw among tropical leaves, with green, orange and blue washes",
     "gato": "Watercolour tattoo of the grinning Cheshire Cat, with blue and pink washes",

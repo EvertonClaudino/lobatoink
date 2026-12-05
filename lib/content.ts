@@ -30,6 +30,41 @@ export type Work = {
 // TODO(lobatoink): confirmar quais estão cicatrizadas (healed) e o local do corpo.
 export const works: Work[] = [
   {
+    id: "aranha",
+    image: "/trabalhos/blackwork-aranha-moldura.webp",
+    style: "blackwork",
+    healed: false,
+    featured: true,
+  },
+  {
+    id: "guerreira",
+    image: "/trabalhos/blackwork-guerreira-leao.webp",
+    style: "blackwork",
+    healed: false,
+    featured: true,
+  },
+  {
+    id: "vaso",
+    image: "/trabalhos/blackwork-vaso-margaridas.webp",
+    style: "blackwork",
+    healed: false,
+    featured: true,
+  },
+  {
+    id: "icaro",
+    image: "/trabalhos/blackwork-icaro.webp",
+    style: "blackwork",
+    healed: false,
+    featured: true,
+  },
+  {
+    id: "hannya",
+    image: "/trabalhos/blackwork-mascara-hannya.webp",
+    style: "blackwork",
+    healed: false,
+    featured: true,
+  },
+  {
     id: "fenix",
     image: "/trabalhos/aquarela-fenix.webp",
     style: "watercolor",

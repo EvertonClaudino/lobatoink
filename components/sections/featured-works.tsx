@@ -2,10 +2,11 @@ import { useTranslations } from "next-intl";
 import { BrushUnderline } from "@/components/draw-path";
 import {
   FeaturedShowcase,
+  type ShowcaseGroup,
   type ShowcaseItem,
 } from "@/components/featured-showcase";
 import { Reveal } from "@/components/reveal";
-import { works } from "@/lib/content";
+import { mainStyles, type StyleKey, works } from "@/lib/content";
 import { whatsappUrl } from "@/lib/site";
 import { SectionTitle } from "./section-title";
 
@@ -14,22 +15,37 @@ export function FeaturedWorks() {
   const style = useTranslations("Styles");
   const alt = useTranslations("Works");
 
-  const items: ShowcaseItem[] = works
-    .filter((w) => w.featured)
-    .slice(0, 6)
-    .map((w) => {
-      const title = t(`titles.${w.id}`);
-      return {
-        id: w.id,
-        image: w.image,
-        alt: alt(w.id),
-        title,
-        label: [style(w.style), w.healed && t("healed")]
-          .filter(Boolean)
-          .join(" · "),
-        ctaHref: whatsappUrl(t("whatsappMessage", { title })),
-      };
-    });
+  const toItem = (w: (typeof works)[number]): ShowcaseItem => {
+    const title = t(`titles.${w.id}`);
+    return {
+      id: w.id,
+      image: w.image,
+      alt: alt(w.id),
+      title,
+      label: [style(w.style), w.healed && t("healed")]
+        .filter(Boolean)
+        .join(" · "),
+      ctaHref: whatsappUrl(t("whatsappMessage", { title })),
+    };
+  };
+
+  // Um separador por estilo com trabalhos em destaque (máx. 6 cada),
+  // pela ordem dos estilos principais e depois os restantes.
+  const featured = works.filter((w) => w.featured);
+  const order: StyleKey[] = [
+    ...mainStyles,
+    ...featured.map((w) => w.style).filter((s) => !mainStyles.includes(s)),
+  ];
+  const groups: ShowcaseGroup[] = [...new Set(order)]
+    .map((s) => ({
+      key: s,
+      label: style(s),
+      items: featured
+        .filter((w) => w.style === s)
+        .slice(0, 6)
+        .map(toItem),
+    }))
+    .filter((g) => g.items.length > 0);
 
   return (
     <section
@@ -43,8 +59,9 @@ export function FeaturedWorks() {
       </Reveal>
       <Reveal delay={0.1}>
         <FeaturedShowcase
-          items={items}
+          groups={groups}
           labels={{
+            filter: t("filterLabel"),
             details: t("details"),
             cta: t("cta"),
             choose: t("choose"),
