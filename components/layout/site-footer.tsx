@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { Logo } from "@/components/logo";
 import { Wave } from "@/components/wave";
 import { site, whatsappUrl } from "@/lib/site";
 
@@ -11,9 +12,7 @@ export function SiteFooter() {
       <Wave color="papel" position="top" />
       <div className="mx-auto grid max-w-6xl gap-8 px-4 pt-14 pb-24 text-sm text-tinta/70 sm:grid-cols-3 sm:px-6">
         <div className="flex flex-col gap-1">
-          <span className="font-display text-3xl leading-none text-tinta">
-            {site.name}
-          </span>
+          <Logo className="text-xl leading-none text-tinta" />
           <span>{site.artist}</span>
         </div>
 

@@ -29,7 +29,7 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - `i18n/routing.ts` define as línguas (`pt` por defeito). `i18n/request.ts` lê o locale com `next/root-params` (compatível com `cacheComponents`). `i18n/navigation.ts` tem `Link`/`useRouter` com locale.
 - `proxy.ts` (o antigo middleware, no Next 16) redireciona `/` para a língua do browser.
 - `messages/{pt,en}.json` guardam todos os textos.
-- `app/fonts.ts` tem as fontes: `font-display` (Unifraktur), `font-serif` (Cormorant), `font-sans` (Inter).
+- `app/fonts.ts` tem as fontes: `font-display` (Cinzel), `font-serif` (Cormorant), `font-sans` (Inter).
 - `components/layout/` tem o cabeçalho (transparente sobre o hero, com fundo depois do scroll), o menu móvel (Dialog do Base UI), o seletor de idioma, o botão fixo de orçamento (aparece depois do hero) e o rodapé.
 - `lib/site.ts` guarda os dados fixos (morada, WhatsApp, Instagram), a função `whatsappUrl()` e a lista `sections` (as âncoras da página única).
 - `app/globals.css` tem os tokens (preto e branco): `tinta`, `carvao`, `linha`, `cinza` e `papel` (ex.: `bg-papel text-tinta`). Os nomes do shadcn (`primary`, `border`, …) apontam para eles. Cantos retos (`--radius: 0`).
@@ -38,7 +38,10 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - `components/wave.tsx` (`<Wave color position />`) é o divisor de secções em onda. `components/ink-cursor.tsx` é o cursor que inverte as cores (só com rato). `components/sharpen-image.tsx` mostra uma foto que ganha nitidez ao aparecer. `components/draw-path.tsx` tem o traço de pincel e os círculos que se desenham. `components/reveal.tsx` faz a entrada suave. `components/tilt-card.tsx` é o cartão que inclina em 3D com reflexo (só com rato).
 - `components/sections/featured-works.tsx` + `components/featured-showcase.tsx` são os "Trabalhos em destaque" (escolha D1): foto grande com transição suave e lista de miniaturas, com **separadores por estilo** (um por cada estilo que tenha trabalhos em `lib/content.ts`, até 6 por separador; hoje Blackwork e Aquarela). Trocam sozinhos a cada 5 s com barra de progresso, pausam com rato ou foco e não rodam com "reduzir movimento". "Quero algo assim" abre o WhatsApp com o nome do trabalho. "Ver mais trabalhos" leva ao Instagram.
 - `components/sections/how-it-works.tsx` + `components/vine.tsx` formam o "Como funciona" (escolha: vinha em fineline). A vinha desenha-se com o scroll, um par de folhas brota em cada passo, os números são romanos em itálico e os cartões parecem um stencil (contorno tracejado e marcas de alinhamento).
-- `components/about-video.tsx` é o vídeo da secção Sobre, no lugar da foto: excerto de 12 s (1:15–1:27 do original) da Nivea a tatuar, em 4:5, sem som e em loop. Ficheiros em `public/video/` (WebM VP9 ~440 KB, MP4 H.264 ~570 KB, capa JPEG). Só toca quando está no ecrã, tem botão de pausa e não arranca sozinho com "reduzir movimento". O original de 300 MB fica em `videos/`, fora do git. Para gerar outro excerto usa-se o `ffmpeg-static` (devDependency).
+- `components/loop-video.tsx` (`<LoopVideo>`) é o vídeo curto em loop e sem som, usado em dois sítios. Só toca quando está no ecrã, tem botão de pausa e não arranca sozinho com "reduzir movimento". Os ficheiros estão em `lib/content.ts` (`heroVideo`, `aboutVideo`) e `public/video/`:
+  - **Hero**: excerto 2:00–2:12, quadrado 960×960, já a preto e branco (`hero-estudio.*`, ~0,6–0,75 MB). Substitui a borboleta (2026-12-05).
+  - **Sobre**: excerto 1:15–1:27, 4:5, a cores (`nivea-a-tatuar.*`, ~0,45–0,57 MB), no lugar da foto.
+- `components/logo.tsx` é o logótipo em texto ("LOBATO INK" em Cinzel), usado no menu, no menu móvel e no rodapé. O original de 300 MB fica em `videos/`, fora do git. Para gerar outro excerto usa-se o `ffmpeg-static` (devDependency).
 - `components/sections/what-i-do.tsx` é a secção "O que faço" (escolha U2): três colunas 3D (Estilos, Flashes, Retratos) que substituem as antigas secções separadas. As âncoras `#estilos`, `#flashes` e `#retratos` apontam para cada coluna. Os flashes e o retrato abrem o WhatsApp com a mensagem já preenchida.
 
 ## Decisões (2026-11-29)
@@ -102,7 +105,7 @@ Contraste (AA): sobre `papel`, os textos secundários usam `text-tinta/65` ou ma
 
 Tipografia (next/font/google):
 
-- **UnifrakturMaguntia** (alternativa: Pirata One): logo e títulos de destaque, **só títulos curtos**
+- **Cinzel** (maiúsculas romanas espaçadas): logótipo, título do hero ("LOBATO / INK") e títulos curtos de destaque. Substituiu a UnifrakturMaguntia em 2026-12-05 por ser mais legível (escolha: letra do H3 com o vídeo do H1).
 - **Cormorant Garamond**: subtítulos
 - **Inter**: texto corrido e botões
 
@@ -146,7 +149,7 @@ Tom: primeira pessoa, descontraído e acolhedor. O rascunho PT-PT aprovado está
 
 ## Por decidir (usar marcadores e avisar)
 
-- [ ] Ficheiro do logo (até lá: placeholder com "LobatoINK" em UnifrakturMaguntia)
+- [ ] Ficheiro do logo (até lá: "LOBATO INK" em texto, na Cinzel, em `components/logo.tsx`)
 - [ ] Domínio: lobatoink.pt ou lobatoink.com (até lá: `NEXT_PUBLIC_SITE_URL`)
 - [ ] Valor do sinal e regra de cancelamento
 - [ ] E-mail que recebe os orçamentos (`QUOTE_EMAIL_TO`)

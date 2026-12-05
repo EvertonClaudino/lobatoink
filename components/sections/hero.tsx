@@ -1,8 +1,10 @@
-import Image from "next/image";
 import { useTranslations } from "next-intl";
+import { LoopVideo } from "@/components/loop-video";
 import { Wave } from "@/components/wave";
-import { heroImage } from "@/lib/content";
+import { heroVideo } from "@/lib/content";
 
+// Hero: vídeo da Nivea a tatuar no estúdio (preto e branco, em loop, sem som)
+// e "LOBATO / INK" em Cinzel ao centro.
 export function Hero() {
   const t = useTranslations("Hero");
 
@@ -11,33 +13,47 @@ export function Hero() {
       id="inicio"
       className="relative flex h-[max(600px,min(100svh,900px))] flex-col overflow-hidden"
     >
-      {/* A imagem abre como uma gota de tinta a espalhar-se. */}
+      {/* O vídeo abre como uma gota de tinta a espalhar-se. */}
       <div className="absolute inset-0 overflow-hidden motion-safe:animate-ink-reveal">
-        {/* TODO(lobatoink): trocar por uma foto real a preto e branco. */}
-        <Image
-          src={heroImage}
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover opacity-85 bw motion-safe:animate-hero-zoom"
-        />
+        <LoopVideo
+          {...heroVideo}
+          playLabel={t("videoPlay")}
+          pauseLabel={t("videoPause")}
+          videoClassName="object-[60%_40%] opacity-60"
+          buttonClassName="right-4 bottom-24 z-30 sm:right-6 sm:bottom-28"
+        >
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgb(9_9_9/0.3),rgb(9_9_9/0.88))]"
+          />
+        </LoopVideo>
       </div>
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgb(9_9_9/0.3),rgb(9_9_9/0.9))]"
-      />
 
-      <div className="relative z-20 flex flex-1 flex-col items-center justify-center gap-4 px-6 pt-16 text-center">
-        <h1 className="font-display text-[clamp(4rem,13vw,10.5rem)] leading-none motion-safe:animate-blur-in motion-safe:[animation-delay:.9s]">
-          {t("title")}
+      <div className="pointer-events-none relative z-20 flex flex-1 flex-col items-center justify-center gap-5 px-6 pt-16 text-center">
+        <svg
+          width="160"
+          height="16"
+          viewBox="0 0 160 16"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1"
+          aria-hidden="true"
+          className="motion-safe:animate-blur-in motion-safe:[animation-delay:.6s]"
+        >
+          <path d="M2 8h60M98 8h60" />
+          <path d="M80 2l6 6-6 6-6-6z" />
+        </svg>
+        <h1 className="font-display text-[clamp(3.25rem,10vw,8.5rem)] leading-[0.95] font-semibold tracking-[0.08em] uppercase [text-shadow:0_4px_40px_rgb(0_0_0/0.75)] motion-safe:animate-track-in motion-safe:[animation-delay:.9s]">
+          {t("titleTop")}
+          <br />
+          {t("titleBottom")}
         </h1>
-        <p className="font-serif text-[clamp(1.375rem,3vw,2rem)] text-papel/85 italic motion-safe:animate-blur-in motion-safe:[animation-delay:1.3s]">
+        <p className="font-serif text-[clamp(1.375rem,3vw,2rem)] text-papel/90 italic motion-safe:animate-blur-in motion-safe:[animation-delay:1.3s]">
           {t("tagline")}
         </p>
         <a
           href="#contacto"
-          className="ink-center mt-2 inline-flex min-h-12 items-center border border-papel px-7 font-medium motion-safe:animate-blur-in motion-safe:[animation-delay:1.6s]"
+          className="pointer-events-auto ink-center mt-2 inline-flex min-h-12 items-center border border-papel px-7 font-medium motion-safe:animate-blur-in motion-safe:[animation-delay:1.6s]"
         >
           {t("cta")}
         </a>

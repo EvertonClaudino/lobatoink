@@ -27,10 +27,13 @@
     "rights": "All rights reserved"
   },
   "Hero": {
-    "title": "LobatoINK",
     "tagline": "Art with emotion, made for your skin.",
     "cta": "Request a quote",
-    "scroll": "scroll down"
+    "scroll": "scroll down",
+    "titleTop": "Lobato",
+    "titleBottom": "INK",
+    "videoPlay": "Play background video",
+    "videoPause": "Pause background video"
   },
   "Styles": {
     "blackwork": "Blackwork",

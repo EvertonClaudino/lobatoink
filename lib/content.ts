@@ -108,7 +108,17 @@ export const works: Work[] = [
   },
 ];
 
-export const heroImage = "/exemplos/hero-traca.svg";
+// Vídeos (excertos de 12 s do mesmo original, em public/video/).
+export const heroVideo = {
+  webm: "/video/hero-estudio.webm",
+  mp4: "/video/hero-estudio.mp4",
+  poster: "/video/hero-estudio-capa.jpg",
+};
+export const aboutVideo = {
+  webm: "/video/nivea-a-tatuar.webm",
+  mp4: "/video/nivea-a-tatuar.mp4",
+  poster: "/video/nivea-a-tatuar-capa.jpg",
+};
 
 // Secção "O que faço": imagem de fundo da coluna Estilos, 4 flashes de
 // pré-visualização (o id é a chave do texto alternativo em

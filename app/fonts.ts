@@ -1,14 +1,10 @@
-import {
-  Cormorant_Garamond,
-  Inter,
-  UnifrakturMaguntia,
-} from "next/font/google";
+import { Cinzel, Cormorant_Garamond, Inter } from "next/font/google";
 
-// Logo e títulos curtos de destaque.
-export const display = UnifrakturMaguntia({
-  weight: "400",
+// Logótipo e títulos curtos de destaque (maiúsculas romanas).
+export const display = Cinzel({
+  weight: ["500", "600", "700"],
   subsets: ["latin"],
-  variable: "--font-unifraktur",
+  variable: "--font-cinzel",
   display: "swap",
 });
 

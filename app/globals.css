@@ -65,7 +65,7 @@
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-cormorant), ui-serif, Georgia, serif;
-  --font-display: var(--font-unifraktur), var(--font-cormorant), serif;
+  --font-display: var(--font-cinzel), var(--font-cormorant), serif;
   --font-heading: var(--font-serif);
 
   --radius-sm: calc(var(--radius) * 0.6);
@@ -148,6 +148,7 @@
   --animate-hero-zoom: hero-zoom 26s ease-in-out 2s infinite alternate;
   --animate-ink-reveal: ink-reveal 2s cubic-bezier(0.7, 0, 0.2, 1) both;
   --animate-blur-in: blur-in 1.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-track-in: track-in 1.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   --animate-drop: drop 2.2s cubic-bezier(0.6, 0, 0.4, 1) infinite;
   --animate-wave: wave 14s linear infinite;
   --animate-wave-slow: wave 22s linear infinite reverse;
@@ -173,6 +174,12 @@
       opacity: 0;
       filter: blur(16px);
       letter-spacing: 0.25em;
+    }
+  }
+  @keyframes track-in {
+    from {
+      opacity: 0;
+      letter-spacing: 0.4em;
     }
   }
   @keyframes drop {

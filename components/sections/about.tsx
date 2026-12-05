@@ -1,7 +1,8 @@
 import { useTranslations } from "next-intl";
-import { AboutVideo } from "@/components/about-video";
+import { LoopVideo } from "@/components/loop-video";
 import { Reveal } from "@/components/reveal";
 import { Wave } from "@/components/wave";
+import { aboutVideo } from "@/lib/content";
 
 // Secção clara: entra com uma onda branca e sai com uma onda preta.
 export function About() {
@@ -17,7 +18,8 @@ export function About() {
       <Wave color="papel" position="top" />
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-14 px-4 pt-20 pb-36 sm:px-6 sm:pb-44">
         <Reveal className="mx-auto aspect-4/5 w-full max-w-sm flex-[1_1_300px] overflow-hidden shadow-[0_24px_60px_rgb(9_9_9/0.25)]">
-          <AboutVideo
+          <LoopVideo
+            {...aboutVideo}
             label={t("videoLabel")}
             playLabel={t("videoPlay")}
             pauseLabel={t("videoPause")}
