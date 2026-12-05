@@ -97,22 +97,33 @@ export function FeaturedShowcase({ groups, labels }: Props) {
       )}
       <div className="flex flex-wrap gap-6">
         <div className="flex min-w-0 flex-[999_1_32rem] flex-col gap-4">
-          <div className="relative aspect-4/3 overflow-hidden bg-carvao">
+          {/* A tatuagem aparece sempre inteira (object-contain) e centrada; o
+              espaço que sobra é preenchido pela mesma foto, desfocada. */}
+          <div className="relative aspect-4/5 overflow-hidden bg-carvao md:aspect-4/3">
             {items.map((item, i) => (
-              <Image
+              <div
                 key={`${groups[group].key}-${item.id}`}
-                src={item.image}
-                alt={i === index ? item.alt : ""}
                 aria-hidden={i !== index}
-                fill
-                sizes="(min-width: 1024px) 66vw, 100vw"
                 className={cn(
-                  "object-cover transition-[opacity,transform] duration-[800ms,1400ms] ease-out",
-                  i === index
-                    ? "scale-100 opacity-100"
-                    : "scale-[1.04] opacity-0",
+                  "absolute inset-0 transition-opacity duration-700 ease-out",
+                  i === index ? "opacity-100" : "opacity-0",
                 )}
-              />
+              >
+                <Image
+                  src={item.image}
+                  alt=""
+                  fill
+                  sizes="160px"
+                  className="scale-110 object-cover opacity-40 blur-2xl"
+                />
+                <Image
+                  src={item.image}
+                  alt={i === index ? item.alt : ""}
+                  fill
+                  sizes="(min-width: 1024px) 66vw, 100vw"
+                  className="object-contain"
+                />
+              </div>
             ))}
           </div>
 
