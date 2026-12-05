@@ -13,8 +13,6 @@ export type ShowcaseItem = {
   title: string;
   /** Ex.: "Blackwork · cicatrizada" */
   label: string;
-  /** Link "Quero algo assim" (WhatsApp com a mensagem já preenchida). */
-  ctaHref: string;
 };
 
 export type ShowcaseGroup = {
@@ -27,8 +25,6 @@ export type ShowcaseGroup = {
 type Props = {
   groups: ShowcaseGroup[];
   labels: {
-    details: string;
-    cta: string;
     choose: string;
     counter: string;
     seeAll: string;
@@ -148,24 +144,14 @@ export function FeaturedShowcase({ groups, labels }: Props) {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -6 }}
               transition={{ duration: 0.35, ease: [0.2, 0.7, 0.2, 1] }}
-              className="flex flex-wrap items-end justify-between gap-4"
+              className="flex flex-col gap-1"
             >
-              <div className="flex flex-col gap-1">
-                <span className="text-xs tracking-[0.14em] text-cinza uppercase">
-                  {current.label}
-                </span>
-                <span className="font-serif text-3xl leading-tight">
-                  {current.title}
-                </span>
-                {/* TODO(lobatoink): local do corpo e n.º de sessões de cada trabalho. */}
-                <span className="text-sm text-papel/70">{labels.details}</span>
-              </div>
-              <a
-                href={current.ctaHref}
-                className="ink-center inline-flex min-h-12 items-center border border-papel px-6 font-medium"
-              >
-                {labels.cta}
-              </a>
+              <span className="text-xs tracking-[0.14em] text-cinza uppercase">
+                {current.label}
+              </span>
+              <span className="font-serif text-3xl leading-tight">
+                {current.title}
+              </span>
             </motion.div>
           </AnimatePresence>
         </div>

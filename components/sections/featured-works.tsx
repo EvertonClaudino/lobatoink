@@ -7,7 +7,6 @@ import {
 } from "@/components/featured-showcase";
 import { Reveal } from "@/components/reveal";
 import { mainStyles, type StyleKey, works } from "@/lib/content";
-import { whatsappUrl } from "@/lib/site";
 import { SectionTitle } from "./section-title";
 
 export function FeaturedWorks() {
@@ -15,19 +14,15 @@ export function FeaturedWorks() {
   const style = useTranslations("Styles");
   const alt = useTranslations("Works");
 
-  const toItem = (w: (typeof works)[number]): ShowcaseItem => {
-    const title = t(`titles.${w.id}`);
-    return {
-      id: w.id,
-      image: w.image,
-      alt: alt(w.id),
-      title,
-      label: [style(w.style), w.healed && t("healed")]
-        .filter(Boolean)
-        .join(" · "),
-      ctaHref: whatsappUrl(t("whatsappMessage", { title })),
-    };
-  };
+  const toItem = (w: (typeof works)[number]): ShowcaseItem => ({
+    id: w.id,
+    image: w.image,
+    alt: alt(w.id),
+    title: t(`titles.${w.id}`),
+    label: [style(w.style), w.healed && t("healed")]
+      .filter(Boolean)
+      .join(" · "),
+  });
 
   // Um separador por estilo com trabalhos em destaque (máx. 6 cada),
   // pela ordem dos estilos principais e depois os restantes.
@@ -62,8 +57,6 @@ export function FeaturedWorks() {
           groups={groups}
           labels={{
             filter: t("filterLabel"),
-            details: t("details"),
-            cta: t("cta"),
             choose: t("choose"),
             counter: t.raw("counter") as string,
             seeAll: t("moreInstagram"),
