@@ -178,17 +178,17 @@ export const works: Work[] = [
   },
 ];
 
-// Vídeos em public/video/: a capa vem de videos/IMG_1466.mp4 (9 s, inteiro)
-// e o "Sobre" é um excerto de 12 s de videos/nivea-fazendo-tatto.MOV.
+// Vídeos em public/video/: a capa é um excerto de 12 s de
+// videos/nivea-fazendo-tatto.MOV e o "Sobre" é videos/IMG_1466.mp4 (9 s, inteiro).
 export const heroVideo = {
-  webm: "/video/hero-capa.webm",
-  mp4: "/video/hero-capa.mp4",
-  poster: "/video/hero-capa-capa.jpg",
+  webm: "/video/hero-estudio.webm",
+  mp4: "/video/hero-estudio.mp4",
+  poster: "/video/hero-estudio-capa.jpg",
 };
 export const aboutVideo = {
-  webm: "/video/nivea-a-tatuar.webm",
-  mp4: "/video/nivea-a-tatuar.mp4",
-  poster: "/video/nivea-a-tatuar-capa.jpg",
+  webm: "/video/sobre-nivea.webm",
+  mp4: "/video/sobre-nivea.mp4",
+  poster: "/video/sobre-nivea-capa.jpg",
 };
 
 // Secção "O que faço": imagem de fundo da coluna Estilos, 4 flashes de
