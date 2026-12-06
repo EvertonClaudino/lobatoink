@@ -3,6 +3,7 @@ import { cn } from "@/lib/utils";
 
 // Logótipo da referência da Nivea (escolha L6, 2026-12-06): "Lobato" em
 // assinatura fina sobre uma mancha e "INK" em pincel com salpicos.
+// A mancha começa numa borda que se desfaz em gotas (escolha M3).
 // Tirado da imagem que ela mandou, com fundo transparente, nas cores do site:
 // - "escuro": para fundos escuros (mancha clara, Lobato escuro, INK claro)
 // - "claro": para fundos claros (igual ao original)
