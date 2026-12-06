@@ -178,11 +178,12 @@ export const works: Work[] = [
   },
 ];
 
-// Vídeos (excertos de 12 s do mesmo original, em public/video/).
+// Vídeos em public/video/: a capa vem de videos/IMG_1466.mp4 (9 s, inteiro)
+// e o "Sobre" é um excerto de 12 s de videos/nivea-fazendo-tatto.MOV.
 export const heroVideo = {
-  webm: "/video/hero-estudio.webm",
-  mp4: "/video/hero-estudio.mp4",
-  poster: "/video/hero-estudio-capa.jpg",
+  webm: "/video/hero-capa.webm",
+  mp4: "/video/hero-capa.mp4",
+  poster: "/video/hero-capa-capa.jpg",
 };
 export const aboutVideo = {
   webm: "/video/nivea-a-tatuar.webm",

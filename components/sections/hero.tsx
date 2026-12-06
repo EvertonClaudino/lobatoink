@@ -20,7 +20,7 @@ export function Hero() {
           {...heroVideo}
           playLabel={t("videoPlay")}
           pauseLabel={t("videoPause")}
-          videoClassName="object-[60%_40%] opacity-60"
+          videoClassName="object-[56%_40%] opacity-60"
           buttonClassName="right-4 bottom-24 z-30 sm:right-6 sm:bottom-28"
         >
           <div
