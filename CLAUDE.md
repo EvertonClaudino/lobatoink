@@ -41,7 +41,8 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - `components/loop-video.tsx` (`<LoopVideo>`) é o vídeo curto em loop e sem som, usado em dois sítios. Só toca quando está no ecrã, tem botão de pausa e não arranca sozinho com "reduzir movimento". Os ficheiros estão em `lib/content.ts` (`heroVideo`, `aboutVideo`) e `public/video/`:
   - **Hero**: excerto 2:00–2:12, quadrado 960×960, já a preto e branco (`hero-estudio.*`, ~0,6–0,75 MB). Substitui a borboleta (2026-12-05).
   - **Sobre**: excerto 1:15–1:27, 4:5, a cores (`nivea-a-tatuar.*`, ~0,45–0,57 MB), no lugar da foto.
-- `components/logo.tsx` é o logótipo em texto ("LOBATO INK" em Cinzel), usado no menu, no menu móvel e no rodapé. O original de 300 MB fica em `videos/`, fora do git. Para gerar outro excerto usa-se o `ffmpeg-static` (devDependency).
+- `components/logo.tsx` é o logótipo (escolha L6, 2026-12-06): tirado da imagem de referência que a Nivea mandou ("Lobato" em assinatura fina sobre uma mancha, "INK" em pincel com salpicos), com fundo transparente, em `public/marca/`. `tone="escuro"` (mancha clara) para fundos escuros e `tone="claro"` (igual ao original) para fundos claros. Usado no hero (grande, entra com `animate-wipe-in`), no menu, no menu móvel, no rodapé e no cartão de cuidados. A imagem do WhatsApp só dá até ~900 px de largura.
+- O vídeo original de 300 MB fica em `videos/`, fora do git. Para gerar outro excerto usa-se o `ffmpeg-static` (devDependency).
 - `components/sections/care.tsx` é a secção "Cuidados" (escolha K6, 2026-12-06): secção clara com ondas e um "cartão de cuidados" branco com o logótipo. Dentro, a linha das 3 fases (Logo a seguir, Nas primeiras semanas, Depois de cicatrizar) desenha-se ao entrar (`components/care-track.tsx`), cada cuidado tem um ícone em traço fino (`components/care-icons.tsx`) e, depois do picotado, vêm os 4 ícones do "evita" e o botão do WhatsApp. Os ícones seguem a ordem dos textos em `Care.phases` e `Care.avoid`. O botão "Guardar o cartão" do canvas ficou de fora (por decidir).
 - `components/sections/what-i-do.tsx` é a secção "O que faço" (escolha U2): três colunas 3D (Estilos, Flashes, Retratos) que substituem as antigas secções separadas. As âncoras `#estilos`, `#flashes` e `#retratos` apontam para cada coluna. Os flashes e o retrato abrem o WhatsApp com a mensagem já preenchida.
 
@@ -106,7 +107,7 @@ Contraste (AA): sobre `papel`, os textos secundários usam `text-tinta/65` ou ma
 
 Tipografia (next/font/google):
 
-- **Cinzel** (maiúsculas romanas espaçadas): logótipo, título do hero ("LOBATO / INK") e títulos curtos de destaque. Substituiu a UnifrakturMaguntia em 2026-12-05 por ser mais legível (escolha: letra do H3 com o vídeo do H1).
+- **Cinzel** (maiúsculas romanas espaçadas): títulos curtos de destaque. Até 2026-12-06 também era o logótipo e o título do hero, agora substituídos pelo logótipo L6. Substituiu a UnifrakturMaguntia em 2026-12-05 por ser mais legível (escolha: letra do H3 com o vídeo do H1).
 - **Cormorant Garamond**: subtítulos
 - **Inter**: texto corrido e botões
 
@@ -150,7 +151,7 @@ Tom: primeira pessoa, descontraído e acolhedor. O rascunho PT-PT aprovado está
 
 ## Por decidir (usar marcadores e avisar)
 
-- [ ] Ficheiro do logo (até lá: "LOBATO INK" em texto, na Cinzel, em `components/logo.tsx`)
+- [ ] Ficheiro original do logo em vetor (SVG/PDF/AI). Até lá usa-se a versão tirada da imagem do WhatsApp (`public/marca/`), que perde nitidez acima de ~900 px e abaixo de ~40 px de altura
 - [ ] Domínio: lobatoink.pt ou lobatoink.com (até lá: `NEXT_PUBLIC_SITE_URL`)
 - [ ] Valor do sinal e regra de cancelamento
 - [ ] E-mail que recebe os orçamentos (`QUOTE_EMAIL_TO`)
