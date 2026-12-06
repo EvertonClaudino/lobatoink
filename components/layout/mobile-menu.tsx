@@ -25,7 +25,7 @@ export function MobileMenu() {
         <Dialog.Popup className="fixed inset-y-0 right-0 z-50 flex w-[min(86vw,360px)] flex-col gap-8 border-l border-linha bg-carvao px-6 py-5 transition-transform duration-300 ease-out data-[ending-style]:translate-x-full data-[starting-style]:translate-x-full">
           <div className="flex items-center justify-between">
             <Dialog.Title>
-              <Logo className="text-lg" />
+              <Logo className="h-9" />
             </Dialog.Title>
             <Dialog.Close
               aria-label={t("closeMenu")}

@@ -48,8 +48,8 @@ export function Care() {
           delay={0.1}
           className="bg-white shadow-[0_30px_60px_-30px_rgb(9_9_9/0.35)]"
         >
-          <div className="flex flex-wrap items-baseline justify-between gap-2 px-5 pt-7 pb-2 sm:px-9">
-            <Logo className="text-xl" />
+          <div className="flex flex-wrap items-center justify-between gap-2 px-5 pt-7 pb-2 sm:px-9">
+            <Logo tone="claro" className="h-10" />
             <span className="text-xs tracking-[0.14em] text-tinta/65 uppercase">
               {t("cardLabel")}
             </span>

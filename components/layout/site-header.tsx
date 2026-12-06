@@ -28,7 +28,7 @@ export function SiteHeader() {
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <a href="#inicio" className="text-papel">
-          <Logo className="text-lg leading-none sm:text-xl" />
+          <Logo className="h-9 sm:h-11" preload />
         </a>
 
         <nav aria-label={t("main")} className="hidden lg:block">

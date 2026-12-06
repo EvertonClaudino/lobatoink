@@ -1,16 +1,39 @@
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 
-// Logótipo em texto, na letra Cinzel (maiúsculas romanas espaçadas).
-// TODO(lobatoink): trocar pelo ficheiro do logótipo quando chegar.
-export function Logo({ className }: { className?: string }) {
+// Logótipo da referência da Nivea (escolha L6, 2026-12-06): "Lobato" em
+// assinatura fina sobre uma mancha e "INK" em pincel com salpicos.
+// Tirado da imagem que ela mandou, com fundo transparente, nas cores do site:
+// - "escuro": para fundos escuros (mancha clara, Lobato escuro, INK claro)
+// - "claro": para fundos claros (igual ao original)
+// A altura vem de className (ex.: "h-11"); a largura acompanha.
+// TODO(lobatoink): trocar pelo ficheiro original (SVG/PDF) quando chegar;
+// a imagem do WhatsApp só dá até ~900 px de largura.
+const files = {
+  escuro: "/marca/lobatoink-escuro.webp",
+  claro: "/marca/lobatoink-claro.webp",
+} as const;
+
+export function Logo({
+  tone = "escuro",
+  className,
+  preload = false,
+  sizes = "200px",
+}: {
+  tone?: keyof typeof files;
+  className?: string;
+  preload?: boolean;
+  sizes?: string;
+}) {
   return (
-    <span
-      className={cn(
-        "font-display font-semibold tracking-[0.12em] uppercase",
-        className,
-      )}
-    >
-      Lobato INK
-    </span>
+    <Image
+      src={files[tone]}
+      alt="Lobato INK"
+      width={1596}
+      height={648}
+      sizes={sizes}
+      preload={preload}
+      className={cn("block h-10 w-auto", className)}
+    />
   );
 }

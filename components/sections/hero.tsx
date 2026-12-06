@@ -1,10 +1,11 @@
 import { useTranslations } from "next-intl";
+import { Logo } from "@/components/logo";
 import { LoopVideo } from "@/components/loop-video";
 import { Wave } from "@/components/wave";
 import { heroVideo } from "@/lib/content";
 
 // Hero: vídeo da Nivea a tatuar no estúdio (preto e branco, em loop, sem som)
-// e "LOBATO / INK" em Cinzel ao centro.
+// e o logótipo da Nivea ao centro.
 export function Hero() {
   const t = useTranslations("Hero");
 
@@ -30,23 +31,13 @@ export function Hero() {
       </div>
 
       <div className="pointer-events-none relative z-20 flex flex-1 flex-col items-center justify-center gap-5 px-6 pt-16 text-center">
-        <svg
-          width="160"
-          height="16"
-          viewBox="0 0 160 16"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1"
-          aria-hidden="true"
-          className="motion-safe:animate-blur-in motion-safe:[animation-delay:.6s]"
-        >
-          <path d="M2 8h60M98 8h60" />
-          <path d="M80 2l6 6-6 6-6-6z" />
-        </svg>
-        <h1 className="font-display text-[clamp(3.25rem,10vw,8.5rem)] leading-[0.95] font-semibold tracking-[0.08em] uppercase [text-shadow:0_4px_40px_rgb(0_0_0/0.75)] motion-safe:animate-track-in motion-safe:[animation-delay:.9s]">
-          {t("titleTop")}
-          <br />
-          {t("titleBottom")}
+        {/* O logótipo entra da esquerda para a direita, como uma pincelada. */}
+        <h1 className="w-[min(860px,92vw)] motion-safe:animate-wipe-in motion-safe:[animation-delay:.9s]">
+          <Logo
+            preload
+            sizes="(min-width: 960px) 860px, 92vw"
+            className="h-auto w-full drop-shadow-[0_4px_40px_rgb(0_0_0/0.6)]"
+          />
         </h1>
         <p className="font-serif text-[clamp(1.375rem,3vw,2rem)] text-papel/90 italic motion-safe:animate-blur-in motion-safe:[animation-delay:1.3s]">
           {t("tagline")}

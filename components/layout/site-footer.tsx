@@ -12,7 +12,7 @@ export function SiteFooter() {
       <Wave color="papel" position="top" />
       <div className="mx-auto grid max-w-6xl gap-8 px-4 pt-14 pb-24 text-sm text-tinta/70 sm:grid-cols-3 sm:px-6">
         <div className="flex flex-col gap-1">
-          <Logo className="text-xl leading-none text-tinta" />
+          <Logo tone="claro" className="mb-2 h-12 self-start" />
           <span>{site.artist}</span>
         </div>
 
