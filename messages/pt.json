@@ -207,23 +207,40 @@
   "Care": {
     "title": "Cuidados",
     "intro": "Uma tatuagem bem cuidada fica bonita para sempre. Aqui fica o essencial para as primeiras semanas.",
-    "firstTitle": "Nas primeiras semanas",
-    "first": [
-      "Mantém a proteção que te coloco durante o tempo que te indicar.",
-      "Lava com água morna e sabão neutro, com as mãos limpas, duas a três vezes por dia.",
-      "Seca com toques leves, com papel ou uma toalha limpa. Nada de esfregar.",
-      "Aplica uma camada fina do creme que te recomendar.",
-      "É normal a pele descamar e fazer comichão. Não coces nem tires as pelinhas."
+    "cardLabel": "Cartão de cuidados",
+    "phases": [
+      {
+        "title": "Logo a seguir",
+        "items": [
+          "Mantém a proteção que te coloco durante o tempo que te indicar."
+        ]
+      },
+      {
+        "title": "Nas primeiras semanas",
+        "items": [
+          "Lava com água morna e sabão neutro, com as mãos limpas, duas a três vezes por dia.",
+          "Seca com toques leves, com papel ou uma toalha limpa. Nada de esfregar.",
+          "Aplica uma camada fina do creme que te recomendar.",
+          "É normal a pele descamar e fazer comichão. Não coces nem tires as pelinhas."
+        ]
+      },
+      {
+        "title": "Depois de cicatrizar",
+        "items": [
+          "Protetor solar sempre.",
+          "Se alguma zona precisar de um retoque, fala comigo. [Condições do retoque a definir]"
+        ]
+      }
     ],
-    "avoidTitle": "O que evitar",
+    "avoidTitle": "Até cicatrizar, evita",
     "avoid": [
-      "Sol direto na tatuagem até cicatrizar. Depois, protetor solar sempre.",
-      "Praia, piscina, sauna e banhos de imersão.",
-      "Roupa apertada ou que roce na zona.",
-      "Coçar, arrancar crostas ou pelinhas."
+      "Sol direto",
+      "Praia, piscina, sauna e banhos de imersão",
+      "Roupa que roce",
+      "Coçar ou arrancar pelinhas"
     ],
-    "touchUpTitle": "Retoque",
-    "touchUp": "Depois de cicatrizar, se alguma zona precisar de um retoque, fala comigo. [Condições do retoque a definir]"
+    "whatsapp": "Falar no WhatsApp",
+    "whatsappMessage": "Olá Nivea! Tenho uma dúvida sobre os cuidados da minha tatuagem."
   },
   "Faq": {
     "title": "Perguntas frequentes",

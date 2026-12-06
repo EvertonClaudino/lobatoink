@@ -207,23 +207,38 @@
   "Care": {
     "title": "Aftercare",
     "intro": "A well cared-for tattoo stays beautiful forever. Here's what matters most in the first few weeks.",
-    "firstTitle": "In the first few weeks",
-    "first": [
-      "Keep the wrap I put on for as long as I tell you.",
-      "Wash with lukewarm water and a mild, unscented soap, with clean hands, two to three times a day.",
-      "Pat dry with paper or a clean towel. No rubbing.",
-      "Apply a thin layer of the cream I recommend.",
-      "Peeling and itching are normal. Don't scratch or pick at it."
+    "cardLabel": "Aftercare card",
+    "phases": [
+      {
+        "title": "Right after",
+        "items": ["Keep the wrap I put on for as long as I tell you."]
+      },
+      {
+        "title": "In the first few weeks",
+        "items": [
+          "Wash with lukewarm water and a mild, unscented soap, with clean hands, two to three times a day.",
+          "Pat dry with paper or a clean towel. No rubbing.",
+          "Apply a thin layer of the cream I recommend.",
+          "Peeling and itching are normal. Don't scratch or pick at it."
+        ]
+      },
+      {
+        "title": "Once it has healed",
+        "items": [
+          "Always wear sunscreen.",
+          "If any area needs a touch-up, get in touch. [Touch-up terms to be defined]"
+        ]
+      }
     ],
-    "avoidTitle": "What to avoid",
+    "avoidTitle": "Until it heals, avoid",
     "avoid": [
-      "Direct sun on the tattoo until it heals. After that, always sunscreen.",
-      "Beach, pool, sauna and baths.",
-      "Tight clothing or anything that rubs the area.",
-      "Scratching or picking scabs and flakes."
+      "Direct sun",
+      "Beach, pool, sauna and baths",
+      "Clothes that rub",
+      "Scratching or picking"
     ],
-    "touchUpTitle": "Touch-ups",
-    "touchUp": "Once it's healed, if any area needs a touch-up, get in touch. [Touch-up terms to be defined]"
+    "whatsapp": "Message me on WhatsApp",
+    "whatsappMessage": "Hi Nivea! I have a question about caring for my tattoo."
   },
   "Faq": {
     "title": "Frequently asked questions",
