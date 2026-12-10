@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 
 type Step = { label: string; title: string; text: string };
 
-const ROMAN = ["i", "ii", "iii", "iv", "v"];
+const ROMAN = ["I", "II", "III", "IV", "V"];
 
 // Marcas de alinhamento em cruz nos cantos, como num stencil de tatuagem.
 function RegMarks() {

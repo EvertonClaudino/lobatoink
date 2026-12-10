@@ -16,7 +16,7 @@ const phaseIcons: CareIconName[][] = [
 ];
 // Pela mesma ordem de messages → Care.avoid.
 const avoidIcons: CareIconName[] = ["sun", "waves", "shirt", "scratch"];
-const roman = ["i.", "ii.", "iii."];
+const roman = ["I.", "II.", "III."];
 
 // Cuidados (escolha K6): secção clara com ondas e um "cartão de cuidados"
 // com a linha das 3 fases da cicatrização e, depois do picotado, o que evitar.
