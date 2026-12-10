@@ -6,7 +6,8 @@ type Testimonial = { quote: string; author: string };
 
 export function Testimonials() {
   const t = useTranslations("Testimonials");
-  // TODO(lobatoink): depoimentos reais (ainda a recolher).
+  // Depoimentos reais, tirados das mensagens que a Nivea recebeu (2026-12-10).
+  // Excertos sem os nomes; erros de escrita corrigidos. Originais em images/depoimentos/ (fora do git).
   const items = t.raw("items") as Testimonial[];
 
   return (
@@ -17,7 +18,7 @@ export function Testimonials() {
             {t("title")}
           </SectionTitle>
         </Reveal>
-        <div className="grid gap-5 md:grid-cols-3">
+        <div className="grid gap-5 md:grid-cols-2">
           {items.map((item, i) => (
             <Reveal
               as="blockquote"

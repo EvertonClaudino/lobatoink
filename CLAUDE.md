@@ -164,7 +164,7 @@ Tom: primeira pessoa, descontraído e acolhedor. O rascunho PT-PT aprovado está
 - [ ] Portfólio em 3D: que efeito
 - [ ] E-mail de contacto público (`NEXT_PUBLIC_CONTACT_EMAIL`; vazio = botão de e-mail escondido)
 - [ ] Prazo de entrega dos retratos e condições do retoque
-- [ ] Depoimentos reais (até lá: marcadores `[Depoimento…]`)
+- [x] Depoimentos reais: 4 excertos das mensagens que a Nivea recebeu (2026-12-10), sem nomes, com os erros de escrita corrigidos. Originais em `images/depoimentos/` (fora do git). A tradução em inglês é nossa.
 - [ ] **Rascunhos escritos pelo Claude, a rever pela Nivea** (em `messages/*.json`): `Care` (cuidados), as respostas de `Faq`, os passos de `Portraits`, `About.studio`, `HowItWorks.large` e os textos curtos dos passos em `HowItWorks.steps` (por exemplo "E a data fica reservada para ti").
 
 Os marcadores no código usam `TODO(lobatoink):` para serem fáceis de encontrar com grep.
