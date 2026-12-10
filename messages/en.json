@@ -187,6 +187,9 @@
   },
   "Testimonials": {
     "title": "Kind words",
+    "prev": "Previous testimonial",
+    "next": "Next testimonial",
+    "goTo": "Show testimonial {n}",
     "items": [
       {
         "quote": "You did my first tattoo and now these two, and believe me, I am really happy it was with you. Thank you for the care, the dedication, the patience and the attention you give to every detail. I loved the result and, above all, I loved the experience.",

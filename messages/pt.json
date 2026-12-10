@@ -187,6 +187,9 @@
   },
   "Testimonials": {
     "title": "O que dizem",
+    "prev": "Depoimento anterior",
+    "next": "Depoimento seguinte",
+    "goTo": "Ver depoimento {n}",
     "items": [
       {
         "quote": "Foste tu que fizeste a minha primeira tatuagem e agora estas duas, e acredita que fico mesmo feliz por ter sido contigo. Obrigada pelo carinho, pela dedicação, pela paciência e pelo cuidado que tens em cada detalhe. Adorei o resultado e, acima de tudo, adorei a experiência.",
