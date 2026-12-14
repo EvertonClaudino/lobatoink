@@ -42,7 +42,10 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - `components/loop-video.tsx` (`<LoopVideo>`) é o vídeo curto em loop e sem som, usado em dois sítios. Só toca quando está no ecrã, tem botão de pausa e não arranca sozinho com "reduzir movimento". Os ficheiros estão em `lib/content.ts` (`heroVideo`, `aboutVideo`) e `public/video/`:
   - **Hero**: excerto 2:00–2:12, quadrado 1080×1080 (a largura máxima do original, que é vertical), já a preto e branco (`hero-estudio.*`, ~1,9 MB webm / 3,7 MB mp4; refeito com mais qualidade em 2026-12-06 porque estava pixelado). Substitui a borboleta (2026-12-05).
   - **Sobre**: `videos/IMG_1466.mp4` inteiro (9 s), recortado em 4:5 (1080×1350) à volta da Nivea, a cores e sem som (`sobre-nivea.*`, ~2,7 MB webm / 3,4 MB mp4). A marca "CapCut AI" do canto fica fora do recorte. Substituiu o excerto do vídeo grande em 2026-12-06.
-- `components/logo.tsx` é o logótipo (escolha L6, 2026-12-06): tirado da imagem de referência que a Nivea mandou ("Lobato" em assinatura fina sobre uma mancha, "INK" em pincel com salpicos), com fundo transparente, em `public/marca/`. O início da mancha desfaz-se em gotas (escolha M3, 2026-12-06); onde a mancha acaba, o início do "Lobato" passa para a cor oposta. `tone="escuro"` (mancha clara) para fundos escuros e `tone="claro"` (igual ao original) para fundos claros. Usado no hero (grande, entra com `animate-wipe-in`), no menu, no menu móvel, no rodapé e no cartão de cuidados. A imagem do WhatsApp só dá até ~900 px de largura.
+- `components/logo.tsx` é o logótipo (escolha J3, 2026-12-14), tirado das imagens que a Nivea mandou (`images/Logo/`), com fundo transparente, em `public/marca/`. Substituiu o L6/M3.
+  - `Logo`: só o nome (escolha W4), com "Lobato" em assinatura de contorno e "INK" em pincel com o gradiente rosa→roxo. `tone="escuro"` (contorno branco) para fundos escuros e `tone="claro"` (contorno preto, letras brancas, como no WhatsApp) para fundos claros. Usado no cabeçalho, no menu móvel e no cartão de cuidados.
+  - `LogoEmblem`: a mão da Nivea com a máquina, o pincel e a aquarela (do flyer, sem o nome cursivo), com o nome W4 por cima da parte de baixo. Usado no hero (a mão entra com `animate-blur-in` e o nome com `animate-wipe-in`; o tamanho acompanha a altura do ecrã) e no rodapé.
+  - A cor (rosa→roxo) é a única exceção ao preto e branco da interface, decisão de 2026-12-11.
 - Os vídeos originais ficam em `videos/`, fora do git. Para gerar outro excerto usa-se o `ffmpeg-static` (devDependency).
 - `components/sections/care.tsx` é a secção "Cuidados" (escolha K6, 2026-12-06): secção clara com ondas e um "cartão de cuidados" branco com o logótipo. Dentro, a linha das 3 fases (Logo a seguir, Nas primeiras semanas, Depois de cicatrizar) desenha-se ao entrar (`components/care-track.tsx`), cada cuidado tem um ícone em traço fino (`components/care-icons.tsx`) e, depois do picotado, vêm os 4 ícones do "evita" e o botão do WhatsApp. Os ícones seguem a ordem dos textos em `Care.phases` e `Care.avoid`. O botão "Guardar o cartão" do canvas ficou de fora (por decidir).
 - `components/sections/testimonials.tsx` + `components/testimonial-carousel.tsx` são os depoimentos (escolha D3, 2026-12-10): um de cada vez, em letra direita e grande (Inter), com setas e pontos. Passa sozinho a cada 7 s, pausa com rato ou foco, para depois de um clique e não roda com "reduzir movimento".
@@ -109,12 +112,12 @@ Contraste (AA): sobre `papel`, os textos secundários usam `text-tinta/65` ou ma
 
 Tipografia (next/font/google):
 
-- **Cinzel** (maiúsculas romanas espaçadas): títulos curtos de destaque. Até 2026-12-06 também era o logótipo e o título do hero, agora substituídos pelo logótipo L6. Substituiu a UnifrakturMaguntia em 2026-12-05 por ser mais legível (escolha: letra do H3 com o vídeo do H1).
+- **Cinzel** (maiúsculas romanas espaçadas): títulos curtos de destaque. Até 2026-12-06 também era o logótipo e o título do hero, hoje substituídos pelo logótipo da Nivea. Substituiu a UnifrakturMaguntia em 2026-12-05 por ser mais legível (escolha: letra do H3 com o vídeo do H1).
 - **Cormorant Garamond**: subtítulos
 - **Inter**: texto corrido e botões
 
 Elementos: ondas entre secções, traços finos de pincel e a gota de tinta no "faz scroll".
-Evitar: cor (fora o preto, o branco e os cinzentos), néon, gradientes fortes, fotos de banco de imagens, excesso de texto.
+Evitar: cor (fora o preto, o branco e os cinzentos; a exceção é o logótipo da Nivea, a cores), néon, gradientes fortes, fotos de banco de imagens, excesso de texto.
 
 ## Mapa do site
 
@@ -153,7 +156,8 @@ Tom: primeira pessoa, descontraído e acolhedor. O rascunho PT-PT aprovado está
 
 ## Por decidir (usar marcadores e avisar)
 
-- [ ] Ficheiro original do logo em vetor (SVG/PDF/AI). Até lá usa-se a versão tirada da imagem do WhatsApp (`public/marca/`), que perde nitidez acima de ~900 px e abaixo de ~40 px de altura
+- [ ] Ficheiros originais do logótipo em vetor (SVG/PDF/AI). Até lá usam-se as versões tiradas das imagens (`public/marca/`): o nome vem de uma imagem com 1672 px de largura e a ilustração do flyer tem ~1000 px
+- [ ] Favicon: ainda usa o "INK" a preto e branco da versão anterior (decidir se passa a ter cor)
 - [ ] Domínio: lobatoink.pt ou lobatoink.com (até lá: `NEXT_PUBLIC_SITE_URL`)
 - [ ] Valor do sinal e regra de cancelamento. Já definido (2026-12-14): só há marcação depois de pago o sinal, que é descontado no preço da tatuagem; o resto paga-se no fim da sessão
 - [ ] Nomes, tamanho e preço indicativo de cada flash (os nomes atuais em `Flashes.items` são descrições provisórias)
