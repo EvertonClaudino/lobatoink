@@ -148,7 +148,8 @@
   --animate-hero-zoom: hero-zoom 26s ease-in-out 2s infinite alternate;
   --animate-ink-reveal: ink-reveal 2s cubic-bezier(0.7, 0, 0.2, 1) both;
   --animate-blur-in: blur-in 1.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-  --animate-wipe-in: wipe-in 1.8s cubic-bezier(0.6, 0, 0.2, 1) both;
+  --animate-wipe-in: wipe-in 1.4s cubic-bezier(0.6, 0, 0.2, 1) both;
+  --animate-rise-in: rise-in 1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   --animate-drop: drop 2.2s cubic-bezier(0.6, 0, 0.4, 1) infinite;
   --animate-wave: wave 14s linear infinite;
   --animate-wave-slow: wave 22s linear infinite reverse;
@@ -176,14 +177,20 @@
       letter-spacing: 0.25em;
     }
   }
+  /* Só clip-path, sem filter: o desfoque em imagens grandes travava no telemóvel. */
   @keyframes wipe-in {
     from {
       clip-path: inset(0 100% 0 0);
-      filter: blur(6px);
     }
     to {
       clip-path: inset(0 0 0 0);
-      filter: blur(0);
+    }
+  }
+  /* Entrada leve (só opacidade e transform, feitas pela GPU). */
+  @keyframes rise-in {
+    from {
+      opacity: 0;
+      transform: translateY(18px) scale(0.97);
     }
   }
   @keyframes drop {
