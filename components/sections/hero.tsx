@@ -40,16 +40,16 @@ export function Hero() {
             sizes="(min-width: 700px) 640px, 92vw"
             illustrationSizes="(min-width: 700px) 384px, 56vw"
             tone="sombra"
-            illustrationClassName="motion-safe:animate-rise-in motion-safe:[animation-delay:.35s]"
-            nameClassName="motion-safe:animate-wipe-in motion-safe:[animation-delay:.7s]"
+            illustrationClassName="motion-safe:animate-rise-in motion-safe:[animation-delay:.9s]"
+            nameClassName="motion-safe:animate-wipe-in motion-safe:[animation-delay:1.3s]"
           />
         </h1>
-        <p className="font-serif text-[clamp(1.375rem,3vw,2rem)] text-papel/90 italic motion-safe:animate-blur-in motion-safe:[animation-delay:1.2s]">
+        <p className="font-serif text-[clamp(1.375rem,3vw,2rem)] text-papel/90 italic motion-safe:animate-blur-in motion-safe:[animation-delay:1.7s]">
           {t("tagline")}
         </p>
         <a
           href="#contacto"
-          className="pointer-events-auto ink-center mt-2 inline-flex min-h-12 items-center border border-papel px-7 font-medium motion-safe:animate-blur-in motion-safe:[animation-delay:1.4s]"
+          className="pointer-events-auto ink-center mt-2 inline-flex min-h-12 items-center border border-papel px-7 font-medium motion-safe:animate-blur-in motion-safe:[animation-delay:1.9s]"
         >
           {t("cta")}
         </a>
@@ -57,7 +57,7 @@ export function Hero() {
 
       <a
         href="#portfolio"
-        className="relative z-20 mb-16 flex flex-col items-center gap-1.5 self-center font-serif text-xl text-papel italic motion-safe:animate-blur-in motion-safe:[animation-delay:1.4s] sm:mb-20"
+        className="relative z-20 mb-16 flex flex-col items-center gap-1.5 self-center font-serif text-xl text-papel italic motion-safe:animate-blur-in motion-safe:[animation-delay:1.6s] sm:mb-20"
       >
         {t("scroll")}
         <span className="relative h-14 w-px bg-papel/20">
