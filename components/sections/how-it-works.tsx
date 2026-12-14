@@ -125,6 +125,7 @@ export function HowItWorks() {
             {t("depositTitle")}
           </h3>
           {/* TODO(lobatoink): valor do sinal e regra de cancelamento. */}
+          {/* Regra do sinal confirmada pela Nivea em 2026-12-14. */}
           <p className="text-papel/75">{t("deposit")}</p>
         </Reveal>
       </div>

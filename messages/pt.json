@@ -203,7 +203,7 @@
       }
     ],
     "depositTitle": "Sinal e cancelamento",
-    "deposit": "[Valor do sinal e regra de cancelamento a definir]",
+    "deposit": "Só aceito marcações depois de feito o sinal. O valor do sinal é descontado no preço da tatuagem e, no fim da sessão, pagas o resto. [Regra de cancelamento a definir]",
     "largeTitle": "Peças grandes",
     "large": "Gosto mesmo de peças médias e grandes. As maiores são feitas em várias sessões, para a pele descansar entre elas e o resultado ficar como deve ser.",
     "titleLead": "Como",

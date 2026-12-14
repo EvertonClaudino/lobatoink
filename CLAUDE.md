@@ -155,7 +155,7 @@ Tom: primeira pessoa, descontraído e acolhedor. O rascunho PT-PT aprovado está
 
 - [ ] Ficheiro original do logo em vetor (SVG/PDF/AI). Até lá usa-se a versão tirada da imagem do WhatsApp (`public/marca/`), que perde nitidez acima de ~900 px e abaixo de ~40 px de altura
 - [ ] Domínio: lobatoink.pt ou lobatoink.com (até lá: `NEXT_PUBLIC_SITE_URL`)
-- [ ] Valor do sinal e regra de cancelamento
+- [ ] Valor do sinal e regra de cancelamento. Já definido (2026-12-14): só há marcação depois de pago o sinal, que é descontado no preço da tatuagem; o resto paga-se no fim da sessão
 - [ ] Nomes, tamanho e preço indicativo de cada flash (os nomes atuais em `Flashes.items` são descrições provisórias)
 - [ ] E-mail que recebe os orçamentos (`QUOTE_EMAIL_TO`)
 - [x] Primeiras fotos reais: 7 aquarelas em `public/trabalhos/` (os originais ficam em `images/`, fora do git, porque trazem EXIF)
