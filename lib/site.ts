@@ -7,8 +7,8 @@ export const site = {
     url: "https://instagram.com/lobato.ink",
   },
   whatsapp: {
-    display: "+351 961 144 188",
-    number: "351961144188",
+    display: "+351 967 285 360",
+    number: "351967285360",
   },
   address: {
     street: "Rua Niassa, 01",

@@ -72,7 +72,7 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - **Nome:** Nivea Lobato. **Marca:** LobatoINK. **Instagram:** @lobato.ink
 - **Estúdio:** Rua Niassa, 01, Pontinha (zona de Lisboa, Portugal)
 - **Horário:** segunda a sexta, 9h–18h
-- **Contacto:** WhatsApp +351 961 144 188. O e-mail vem da variável de ambiente `QUOTE_EMAIL_TO` (ainda por definir).
+- **Contacto:** WhatsApp +351 967 285 360 (do flyer, confirmado em 2026-12-11; antes era 961 144 188). O e-mail vem da variável de ambiente `QUOTE_EMAIL_TO` (ainda por definir).
 - **Experiência:** 8 anos
 - **Estilos principais:** blackwork, aquarela, preto e cinza, fineline
 - **Estilos secundários:** old school, mini realismo
