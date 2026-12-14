@@ -60,8 +60,6 @@ export function FeaturedWorks() {
         alt: flash(`items.${f.id}.alt`),
         title: name,
         label: flash("number", { n }),
-        // TODO(lobatoink): tamanho e preço indicativo de cada flash.
-        note: flash("sizePrice"),
         action: {
           href: whatsappUrl(flash("whatsappMessage", { name, n })),
           label: flash("cta"),

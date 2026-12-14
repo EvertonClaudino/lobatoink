@@ -13,8 +13,6 @@ export type ShowcaseItem = {
   title: string;
   /** Ex.: "Blackwork · cicatrizada" */
   label: string;
-  /** Linha extra por baixo do título (ex.: tamanho e preço de um flash). */
-  note?: string;
   /** Botão por baixo do título (ex.: "Quero este flash" no WhatsApp). */
   action?: { href: string; label: string };
 };
@@ -189,11 +187,6 @@ export function FeaturedShowcase({ groups, labels, anchor }: Props) {
               <span className="font-serif text-3xl leading-tight">
                 {current.title}
               </span>
-              {current.note && (
-                <span className="text-sm text-cinza italic">
-                  {current.note}
-                </span>
-              )}
               {current.action && (
                 <a
                   href={current.action.href}

@@ -194,7 +194,7 @@ export const aboutVideo = {
 // Flashes (desenhos prontos a tatuar), pela ordem da galeria. O id é a chave
 // do nome e do texto alternativo em messages → Flashes.items. As imagens ficam
 // em public/flashes/ (WebP, fundo branco, sem EXIF); os originais em images/.
-// TODO(lobatoink): nomes, tamanho e preço indicativo de cada flash (Nivea).
+// TODO(lobatoink): nomes dos flashes (Nivea).
 export const flashes = [
   { id: "mulherFlores", image: "/flashes/mulher-flores.webp" },
   { id: "jarraCravo", image: "/flashes/jarra-cravo.webp" },

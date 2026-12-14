@@ -130,7 +130,6 @@
   "Flashes": {
     "tab": "Flashes",
     "number": "Flash Nº {n}",
-    "sizePrice": "[Tamanho e preço indicativo a definir]",
     "cta": "Quero este flash",
     "whatsappMessage": "Olá Nivea! Gostava de fazer o flash \"{name}\" (Nº {n}).",
     "items": {
