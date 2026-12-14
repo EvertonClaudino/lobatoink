@@ -2,7 +2,7 @@
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
@@ -13,6 +13,10 @@ export type ShowcaseItem = {
   title: string;
   /** Ex.: "Blackwork · cicatrizada" */
   label: string;
+  /** Linha extra por baixo do título (ex.: tamanho e preço de um flash). */
+  note?: string;
+  /** Botão por baixo do título (ex.: "Quero este flash" no WhatsApp). */
+  action?: { href: string; label: string };
 };
 
 export type ShowcaseGroup = {
@@ -20,6 +24,8 @@ export type ShowcaseGroup = {
   /** Nome do estilo, ex.: "Blackwork". */
   label: string;
   items: ShowcaseItem[];
+  /** Desenhos em fundo branco (flashes): mostrados numa folha branca. */
+  paper?: boolean;
 };
 
 type Props = {
@@ -30,6 +36,8 @@ type Props = {
     seeAll: string;
     filter: string;
   };
+  /** Âncora (ex.: "flashes") que abre logo o separador com esta key. */
+  anchor?: { id: string; groupKey: string };
 };
 
 const AUTOPLAY_MS = 5000;
@@ -39,13 +47,14 @@ const pad = (n: number) => String(n).padStart(2, "0");
 // com separadores por estilo (um por estilo que tenha trabalhos).
 // Troca sozinha a cada 5 s, com barra de progresso, e pausa quando o rato
 // ou o foco do teclado estão na secção. Com "reduzir movimento" não roda.
-export function FeaturedShowcase({ groups, labels }: Props) {
+export function FeaturedShowcase({ groups, labels, anchor }: Props) {
   const reduce = useReducedMotion();
   const [group, setGroup] = useState(0);
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const [cycle, setCycle] = useState(0);
   const items = groups[group].items;
+  const paper = groups[group].paper ?? false;
   const current = items[index];
 
   function go(i: number) {
@@ -58,9 +67,30 @@ export function FeaturedShowcase({ groups, labels }: Props) {
     go(0);
   }
 
+  // Links para #flashes (menu e botão do cartão "Flashes") abrem o separador
+  // dos flashes. Também funciona quando a página abre já com #flashes.
+  useEffect(() => {
+    if (!anchor) return;
+    const target = groups.findIndex((g) => g.key === anchor.groupKey);
+    if (target < 0) return;
+    const open = () => {
+      setGroup(target);
+      setIndex(0);
+      setCycle((c) => c + 1);
+    };
+    if (window.location.hash === `#${anchor.id}`) open();
+    const onClick = (e: MouseEvent) => {
+      const link = (e.target as Element | null)?.closest?.("a[href]");
+      if (link?.getAttribute("href")?.endsWith(`#${anchor.id}`)) open();
+    };
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, [anchor, groups]);
+
   return (
     <div
-      className="flex flex-col gap-6"
+      id={anchor?.id}
+      className="flex scroll-mt-24 flex-col gap-6"
       onPointerEnter={() => setPaused(true)}
       onPointerLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -95,7 +125,12 @@ export function FeaturedShowcase({ groups, labels }: Props) {
         <div className="flex min-w-0 flex-[999_1_32rem] flex-col gap-4">
           {/* A tatuagem aparece sempre inteira (object-contain) e centrada; o
               espaço que sobra é preenchido pela mesma foto, desfocada. */}
-          <div className="relative aspect-4/5 overflow-hidden bg-carvao md:aspect-4/3">
+          <div
+            className={cn(
+              "relative aspect-4/5 overflow-hidden md:aspect-4/3",
+              paper ? "bg-white" : "bg-carvao",
+            )}
+          >
             {items.map((item, i) => (
               <div
                 key={`${groups[group].key}-${item.id}`}
@@ -105,19 +140,21 @@ export function FeaturedShowcase({ groups, labels }: Props) {
                   i === index ? "opacity-100" : "opacity-0",
                 )}
               >
-                <Image
-                  src={item.image}
-                  alt=""
-                  fill
-                  sizes="160px"
-                  className="scale-110 object-cover opacity-40 blur-2xl"
-                />
+                {!paper && (
+                  <Image
+                    src={item.image}
+                    alt=""
+                    fill
+                    sizes="160px"
+                    className="scale-110 object-cover opacity-40 blur-2xl"
+                  />
+                )}
                 <Image
                   src={item.image}
                   alt={i === index ? item.alt : ""}
                   fill
                   sizes="(min-width: 1024px) 66vw, 100vw"
-                  className="object-contain"
+                  className={cn("object-contain", paper && "p-6 sm:p-10")}
                 />
               </div>
             ))}
@@ -152,6 +189,19 @@ export function FeaturedShowcase({ groups, labels }: Props) {
               <span className="font-serif text-3xl leading-tight">
                 {current.title}
               </span>
+              {current.note && (
+                <span className="text-sm text-cinza italic">
+                  {current.note}
+                </span>
+              )}
+              {current.action && (
+                <a
+                  href={current.action.href}
+                  className="mt-3 inline-flex min-h-12 items-center justify-center self-start bg-papel px-6 font-medium text-tinta transition-opacity hover:opacity-85"
+                >
+                  {current.action.label}
+                </a>
+              )}
             </motion.div>
           </AnimatePresence>
         </div>
@@ -181,14 +231,20 @@ export function FeaturedShowcase({ groups, labels }: Props) {
                       : "text-cinza hover:bg-carvao hover:text-papel",
                   )}
                 >
-                  <span className="relative block size-[4.5rem] overflow-hidden">
+                  <span
+                    className={cn(
+                      "relative block size-[4.5rem] overflow-hidden",
+                      paper && "bg-white",
+                    )}
+                  >
                     <Image
                       src={item.image}
                       alt=""
                       fill
                       sizes="72px"
                       className={cn(
-                        "object-cover transition-opacity",
+                        "transition-opacity",
+                        paper ? "object-contain p-1" : "object-cover",
                         i === index
                           ? "opacity-100"
                           : "opacity-50 group-hover:opacity-100",

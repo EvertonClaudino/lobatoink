@@ -109,14 +109,7 @@
       "kicker": "02 · Flashes",
       "title": "Desenhos prontos a tatuar",
       "text": "Com tamanho e preço indicativo. Fala comigo e digo-te quais estão disponíveis.",
-      "cta": "Ver flashes disponíveis",
-      "whatsappMessage": "Olá Nivea! Gostava de ver os flashes disponíveis.",
-      "alt": {
-        "andorinha": "Flash de exemplo: andorinha",
-        "adaga": "Flash de exemplo: adaga",
-        "rosa": "Flash de exemplo: rosa",
-        "serpente": "Flash de exemplo: serpente"
-      }
+      "cta": "Ver flashes disponíveis"
     },
     "portraits": {
       "kicker": "03 · Retratos em aquarela",
@@ -133,6 +126,39 @@
       "deadline": "[Prazo de entrega a definir]"
     },
     "intro": "Olá, sou a Nivea. Há 8 anos transformo histórias em tatuagens: ouço a tua ideia, sinto o que ela significa para ti e dou-lhe o meu toque final. Blackwork, aquarela, preto e cinza e fineline, no meu estúdio na Pontinha."
+  },
+  "Flashes": {
+    "tab": "Flashes",
+    "number": "Flash Nº {n}",
+    "sizePrice": "[Tamanho e preço indicativo a definir]",
+    "cta": "Quero este flash",
+    "whatsappMessage": "Olá Nivea! Gostava de fazer o flash \"{name}\" (Nº {n}).",
+    "items": {
+      "mulherFlores": {
+        "name": "Mulher e flores",
+        "alt": "Flash a lápis: mulher sentada a abraçar os joelhos, com flores a nascer das costas"
+      },
+      "jarraCravo": {
+        "name": "Jarra com cravo",
+        "alt": "Flash: jarra antiga com um cravo e o retrato de uma mulher com um cesto de cravos"
+      },
+      "danca": {
+        "name": "Dança",
+        "alt": "Flash em traço fino: um par a dançar, com manchas de aquarela azul, vermelha e laranja"
+      },
+      "duasFaces": {
+        "name": "Duas faces",
+        "alt": "Flash a preto e cinza: duas metades de um rosto que se abrem para uma escada com um boneco de madeira"
+      },
+      "lirios": {
+        "name": "Lírios",
+        "alt": "Flash em fineline: dois lírios com fitas onduladas"
+      },
+      "jarraAves": {
+        "name": "Jarra e aves-do-paraíso",
+        "alt": "Flash pontilhado: jarra com aves-do-paraíso e o perfil de uma mulher indígena com uma arara"
+      }
+    }
   },
   "About": {
     "eyebrow": "Sobre mim · 8 anos a tatuar",

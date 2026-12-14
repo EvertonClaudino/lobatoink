@@ -109,14 +109,7 @@
       "kicker": "02 · Flashes",
       "title": "Ready-to-tattoo designs",
       "text": "With size and an indicative price. Message me and I'll tell you which ones are available.",
-      "cta": "See available flashes",
-      "whatsappMessage": "Hi Nivea! I'd like to see the available flashes.",
-      "alt": {
-        "andorinha": "Example flash: swallow",
-        "adaga": "Example flash: dagger",
-        "rosa": "Example flash: rose",
-        "serpente": "Example flash: snake"
-      }
+      "cta": "See available flashes"
     },
     "portraits": {
       "kicker": "03 · Watercolour portraits",
@@ -133,6 +126,39 @@
       "deadline": "[Delivery time to be defined]"
     },
     "intro": "Hi, I'm Nivea. For 8 years I've been turning stories into tattoos: I listen to your idea, feel what it means to you and give it my final touch. Blackwork, watercolour, black and grey and fineline, at my studio in Pontinha."
+  },
+  "Flashes": {
+    "tab": "Flashes",
+    "number": "Flash No. {n}",
+    "sizePrice": "[Size and guide price to be defined]",
+    "cta": "I want this flash",
+    "whatsappMessage": "Hi Nivea! I would like to get the \"{name}\" flash (No. {n}).",
+    "items": {
+      "mulherFlores": {
+        "name": "Woman and flowers",
+        "alt": "Pencil flash: a woman sitting and hugging her knees, with flowers growing from her back"
+      },
+      "jarraCravo": {
+        "name": "Vase with carnation",
+        "alt": "Flash: an antique vase with a carnation and the portrait of a woman holding a basket of carnations"
+      },
+      "danca": {
+        "name": "Dance",
+        "alt": "Fine line flash: a couple dancing, with blue, red and orange watercolour splashes"
+      },
+      "duasFaces": {
+        "name": "Two faces",
+        "alt": "Black and grey flash: two halves of a face opening onto a staircase with a wooden mannequin"
+      },
+      "lirios": {
+        "name": "Lilies",
+        "alt": "Fine line flash: two lilies with wavy ribbons"
+      },
+      "jarraAves": {
+        "name": "Vase and birds of paradise",
+        "alt": "Dotwork flash: a vase with birds of paradise and the profile of an Indigenous woman with a macaw"
+      }
+    }
   },
   "About": {
     "eyebrow": "About me · 8 years tattooing",

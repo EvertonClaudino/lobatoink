@@ -191,15 +191,23 @@ export const aboutVideo = {
   poster: "/video/sobre-nivea-capa.jpg",
 };
 
-// Secção "O que faço": imagem de fundo da coluna Estilos, 4 flashes de
-// pré-visualização (o id é a chave do texto alternativo em
-// messages → WhatIDo.flashes.alt) e o retrato em aquarela de exemplo.
-// TODO(lobatoink): flashes e retrato reais.
-export const stylesImage = "/trabalhos/aquarela-fenix.webp";
-export const flashPreview = [
-  { id: "andorinha", image: "/exemplos/andorinha.svg" },
-  { id: "adaga", image: "/exemplos/adaga.svg" },
-  { id: "rosa", image: "/exemplos/rosa.svg" },
-  { id: "serpente", image: "/exemplos/serpente.svg" },
+// Flashes (desenhos prontos a tatuar), pela ordem da galeria. O id é a chave
+// do nome e do texto alternativo em messages → Flashes.items. As imagens ficam
+// em public/flashes/ (WebP, fundo branco, sem EXIF); os originais em images/.
+// TODO(lobatoink): nomes, tamanho e preço indicativo de cada flash (Nivea).
+export const flashes = [
+  { id: "mulherFlores", image: "/flashes/mulher-flores.webp" },
+  { id: "jarraCravo", image: "/flashes/jarra-cravo.webp" },
+  { id: "danca", image: "/flashes/danca.webp" },
+  { id: "duasFaces", image: "/flashes/duas-faces.webp" },
+  { id: "lirios", image: "/flashes/lirios.webp" },
+  { id: "jarraAves", image: "/flashes/jarra-aves.webp" },
 ] as const;
+export type FlashId = (typeof flashes)[number]["id"];
+
+// Secção "O que faço": imagem de fundo da coluna Estilos, os 4 flashes de
+// pré-visualização (os primeiros da lista) e o retrato em aquarela de exemplo.
+// TODO(lobatoink): retrato real.
+export const stylesImage = "/trabalhos/aquarela-fenix.webp";
+export const flashPreview = flashes.slice(0, 4);
 export const portraitImage = "/exemplos/ramo.svg";

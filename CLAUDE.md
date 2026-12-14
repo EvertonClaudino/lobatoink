@@ -37,6 +37,7 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
   - Animações CSS, sempre com `motion-safe:`: `animate-ink-reveal`, `animate-blur-in`, `animate-hero-zoom`, `animate-drop`, `animate-wave` e `animate-wave-slow`.
 - `components/wave.tsx` (`<Wave color position />`) é o divisor de secções em onda. `components/ink-cursor.tsx` é o cursor que inverte as cores (só com rato). `components/sharpen-image.tsx` mostra uma foto que ganha nitidez ao aparecer. `components/draw-path.tsx` tem o traço de pincel e os círculos que se desenham. `components/reveal.tsx` faz a entrada suave. `components/tilt-card.tsx` é o cartão que inclina em 3D com reflexo (só com rato).
 - `components/sections/featured-works.tsx` + `components/featured-showcase.tsx` são os "Trabalhos em destaque" (escolha D1): foto grande com transição suave e lista de miniaturas, com **separadores por estilo** (um por cada estilo que tenha trabalhos em `lib/content.ts`, até 6 por separador; hoje Blackwork, Aquarela, Preto e cinza e Fineline). Trocam sozinhos a cada 5 s com barra de progresso, pausam com rato ou foco e não rodam com "reduzir movimento". Por baixo da foto aparecem só o estilo e o nome do trabalho (o local do corpo, as sessões e o botão "Quero algo assim" foram retirados em 2026-12-05). "Ver mais trabalhos" leva ao Instagram.
+  - **Separador Flashes** (2026-12-14): o último separador mostra os 6 flashes numa folha branca (`paper`), com o número, o tamanho e preço e o botão "Quero este flash" (WhatsApp com o nome e o número). A âncora `#flashes` (menu e botão do cartão Flashes) leva à galeria e abre este separador. Os flashes estão em `lib/content.ts` (`flashes`) e `public/flashes/`; os nomes e os textos alternativos em `messages → Flashes.items`. Os originais ficam em `images/Flashs tattoo/` (fora do git). A galeria separada G4 foi feita e retirada no mesmo dia.
 - `components/sections/how-it-works.tsx` + `components/vine.tsx` formam o "Como funciona" (escolha: vinha em fineline). A vinha desenha-se com o scroll, um par de folhas brota em cada passo, os números são romanos em itálico e os cartões parecem um stencil (contorno tracejado e marcas de alinhamento).
 - `components/loop-video.tsx` (`<LoopVideo>`) é o vídeo curto em loop e sem som, usado em dois sítios. Só toca quando está no ecrã, tem botão de pausa e não arranca sozinho com "reduzir movimento". Os ficheiros estão em `lib/content.ts` (`heroVideo`, `aboutVideo`) e `public/video/`:
   - **Hero**: excerto 2:00–2:12, quadrado 1080×1080 (a largura máxima do original, que é vertical), já a preto e branco (`hero-estudio.*`, ~1,9 MB webm / 3,7 MB mp4; refeito com mais qualidade em 2026-12-06 porque estava pixelado). Substitui a borboleta (2026-12-05).
@@ -45,7 +46,7 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
 - Os vídeos originais ficam em `videos/`, fora do git. Para gerar outro excerto usa-se o `ffmpeg-static` (devDependency).
 - `components/sections/care.tsx` é a secção "Cuidados" (escolha K6, 2026-12-06): secção clara com ondas e um "cartão de cuidados" branco com o logótipo. Dentro, a linha das 3 fases (Logo a seguir, Nas primeiras semanas, Depois de cicatrizar) desenha-se ao entrar (`components/care-track.tsx`), cada cuidado tem um ícone em traço fino (`components/care-icons.tsx`) e, depois do picotado, vêm os 4 ícones do "evita" e o botão do WhatsApp. Os ícones seguem a ordem dos textos em `Care.phases` e `Care.avoid`. O botão "Guardar o cartão" do canvas ficou de fora (por decidir).
 - `components/sections/testimonials.tsx` + `components/testimonial-carousel.tsx` são os depoimentos (escolha D3, 2026-12-10): um de cada vez, em letra direita e grande (Inter), com setas e pontos. Passa sozinho a cada 7 s, pausa com rato ou foco, para depois de um clique e não roda com "reduzir movimento".
-- `components/sections/what-i-do.tsx` é a secção "O que faço" (escolha U2): três colunas 3D (Estilos, Flashes, Retratos) que substituem as antigas secções separadas. As âncoras `#estilos`, `#flashes` e `#retratos` apontam para cada coluna. Os flashes e o retrato abrem o WhatsApp com a mensagem já preenchida.
+- `components/sections/what-i-do.tsx` é a secção "O que faço" (escolha U2): três colunas 3D (Estilos, Flashes, Retratos) que substituem as antigas secções separadas. As âncoras `#estilos` e `#retratos` apontam para as colunas. A coluna Flashes mostra os 4 primeiros flashes e o botão leva a `#flashes`, que abre o separador Flashes dos "Trabalhos em destaque". O retrato abre o WhatsApp com a mensagem já preenchida.
 
 ## Decisões (2026-11-29)
 
@@ -61,7 +62,7 @@ A maioria das visitas chega do Instagram, no telemóvel. Por isso: **mobile firs
   - **Estilo final (2026-11-29): "M4 Tinta com ondas"** (canvas, página "Escolha final"). É **preto e branco**: sai o verde. As fotos reais das tatuagens aparecem **a cores** (decisão de 2026-12-04, para as aquarelas), e só as imagens decorativas ficam a preto e branco (`bw`). As secções claras (Sobre, Cuidados, rodapé) entram e saem com **ondas** animadas. Os escorridos de tinta foram testados e rejeitados.
   - Motion: o hero abre como uma gota de tinta, o título passa de desfocado a nítido, o cursor inverte as cores (só com rato), os cartões e botões enchem-se de "tinta" branca, as fotos ganham nitidez ao entrar, o traço de pincel e os círculos dos passos desenham-se, e as ondas ondulam. Tudo respeita `prefers-reduced-motion`.
 - Imagens de exemplo (SVG originais, sem banco de imagens) em `public/exemplos/`, para substituir pelas fotos reais.
-- 3D: inclinação com reflexo (`TiltCard`) na secção "O que faço". Estilos, Flashes e Retratos ficam numa só secção (U2). O carrossel foi rejeitado.
+- 3D: inclinação com reflexo (`TiltCard`) na secção "O que faço". Estilos, Flashes e Retratos ficam numa só secção (U2); os flashes abrem-se como separador dos "Trabalhos em destaque". O carrossel foi rejeitado.
 
 ## Cliente
 
@@ -155,6 +156,7 @@ Tom: primeira pessoa, descontraído e acolhedor. O rascunho PT-PT aprovado está
 - [ ] Ficheiro original do logo em vetor (SVG/PDF/AI). Até lá usa-se a versão tirada da imagem do WhatsApp (`public/marca/`), que perde nitidez acima de ~900 px e abaixo de ~40 px de altura
 - [ ] Domínio: lobatoink.pt ou lobatoink.com (até lá: `NEXT_PUBLIC_SITE_URL`)
 - [ ] Valor do sinal e regra de cancelamento
+- [ ] Nomes, tamanho e preço indicativo de cada flash (os nomes atuais em `Flashes.items` são descrições provisórias)
 - [ ] E-mail que recebe os orçamentos (`QUOTE_EMAIL_TO`)
 - [x] Primeiras fotos reais: 7 aquarelas em `public/trabalhos/` (os originais ficam em `images/`, fora do git, porque trazem EXIF)
 - [x] Fotos de blackwork: 5 em `public/trabalhos/blackwork-*.webp` (2026-12-05)

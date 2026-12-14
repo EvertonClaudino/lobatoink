@@ -23,6 +23,7 @@ const kicker = "text-xs tracking-[0.14em] text-cinza uppercase";
 export function WhatIDo() {
   const t = useTranslations("WhatIDo");
   const style = useTranslations("Styles");
+  const flash = useTranslations("Flashes");
   const steps = t.raw("portraits.steps") as string[];
 
   return (
@@ -73,8 +74,9 @@ export function WhatIDo() {
           </TiltCard>
         </Reveal>
 
-        {/* 02 · Flashes */}
-        <Reveal id="flashes" delay={0.1} className="scroll-mt-24">
+        {/* 02 · Flashes: o botão abre o separador Flashes da galeria de trabalhos
+            em destaque (ver FeaturedShowcase, âncora #flashes). */}
+        <Reveal delay={0.1}>
           <TiltCard className={card}>
             <p className={`${kicker} ${near}`}>{t("flashes.kicker")}</p>
             <h3
@@ -84,13 +86,16 @@ export function WhatIDo() {
             </h3>
             <ul className={`grid grid-cols-2 gap-2.5 ${far}`}>
               {flashPreview.map((f) => (
-                <li key={f.id} className="aspect-square overflow-hidden">
+                <li
+                  key={f.id}
+                  className="relative aspect-square overflow-hidden bg-white"
+                >
                   <Image
                     src={f.image}
-                    alt={t(`flashes.alt.${f.id}`)}
-                    width={200}
-                    height={200}
-                    className="size-full object-cover bw"
+                    alt={flash(`items.${f.id}.alt`)}
+                    fill
+                    sizes="(min-width: 768px) 140px, 45vw"
+                    className="object-contain p-2"
                   />
                 </li>
               ))}
@@ -98,7 +103,7 @@ export function WhatIDo() {
             <p className={`text-sm text-papel/75 ${near}`}>
               {t("flashes.text")}
             </p>
-            <a href={whatsappUrl(t("flashes.whatsappMessage"))} className={cta}>
+            <a href="#flashes" className={cta}>
               {t("flashes.cta")}
             </a>
           </TiltCard>
