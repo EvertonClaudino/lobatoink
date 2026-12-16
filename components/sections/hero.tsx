@@ -39,7 +39,7 @@ export function Hero() {
             preload
             sizes="(min-width: 700px) 640px, 92vw"
             illustrationSizes="(min-width: 700px) 384px, 56vw"
-            tone="sombra"
+            tone="escuro"
             illustrationClassName="motion-safe:animate-rise-in motion-safe:[animation-delay:.9s]"
             nameClassName="motion-safe:animate-wipe-in motion-safe:[animation-delay:1.3s]"
           />

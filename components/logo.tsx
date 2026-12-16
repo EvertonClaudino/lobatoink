@@ -6,17 +6,15 @@ import { cn } from "@/lib/utils";
 // - Logo: só o nome (escolha W4). "Lobato" em assinatura de contorno e "INK" em
 //   pincel com o gradiente rosa→roxo do logótipo com a mão.
 //   "escuro" é para fundos escuros (contorno branco); "claro" para fundos
-//   claros (contorno preto, letras brancas, como no WhatsApp). "sombra" é o
-//   "escuro" com uma sombra suave já desenhada na imagem, para ler bem por
-//   cima da ilustração (no hero). A sombra vem no ficheiro e não em CSS
-//   (filter: drop-shadow), porque o filtro travava a animação no telemóvel.
+//   claros (contorno preto, letras brancas, como no WhatsApp). Sem sombra
+//   (retirada em 2026-12-16). Não usar filter: drop-shadow, porque travava a
+//   animação do hero no telemóvel.
 // - LogoEmblem: a mão com a máquina, o pincel e a aquarela, com o nome por
 //   cima da parte de baixo. Usado no hero e no rodapé.
 // TODO(lobatoink): trocar pelos ficheiros originais (SVG/PDF) quando chegarem.
 const names = {
   escuro: "/marca/lobatoink-nome-escuro.webp",
   claro: "/marca/lobatoink-nome-claro.webp",
-  sombra: "/marca/lobatoink-nome-escuro-sombra.webp",
 } as const;
 
 type Tone = keyof typeof names;
