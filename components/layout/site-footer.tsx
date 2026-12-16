@@ -67,9 +67,7 @@ export function SiteFooter() {
         />
 
         <div className="flex flex-col gap-5 text-[15px]">
-          <p className="font-medium text-tinta/70">
-            {site.artist} · {t("experience")}
-          </p>
+          <p className="font-medium text-tinta/70">{site.artist}</p>
 
           <div className="grid gap-5 sm:grid-cols-2">
             <p className="flex gap-2.5 text-tinta/70">
