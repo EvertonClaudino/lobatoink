@@ -21,10 +21,11 @@
     "studio": "Studio",
     "hoursDays": "Monday to Friday",
     "hoursTime": "9am to 6pm",
-    "contact": "Contact",
     "whatsapp": "WhatsApp",
     "instagram": "Instagram",
-    "rights": "All rights reserved"
+    "rights": "All rights reserved",
+    "experience": "tattoo artist for 8 years",
+    "cta": "Request a quote"
   },
   "Hero": {
     "tagline": "Art with emotion, made for your skin.",
