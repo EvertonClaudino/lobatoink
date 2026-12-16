@@ -211,3 +211,7 @@ export type FlashId = (typeof flashes)[number]["id"];
 export const stylesImage = "/trabalhos/aquarela-fenix.webp";
 export const flashPreview = flashes.slice(0, 4);
 export const portraitImage = "/exemplos/ramo.svg";
+
+// Os 5 trabalhos da faixa do Instagram no rodapé (um de cada estilo e mais uma
+// aquarela). No telemóvel aparecem só os 3 primeiros.
+export const footerWorks = ["fenix", "aranha", "olho", "lirios", "arara"];

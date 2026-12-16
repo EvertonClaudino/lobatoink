@@ -1,8 +1,10 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { LogoEmblem } from "@/components/logo";
 import { Wave } from "@/components/wave";
-import { site, whatsappUrl } from "@/lib/site";
+import { footerWorks, works } from "@/lib/content";
+import { sections, site, whatsappUrl } from "@/lib/site";
 
 // Ícones em traço fino, como os dos cuidados.
 function Icon({ children }: { children: ReactNode }) {
@@ -50,27 +52,77 @@ const icons = {
   ),
 };
 
-// Rodapé claro em "cartão de visita" (escolha R3, sem as manchas de aquarela),
-// a entrar com uma onda.
+// Rodapé claro (escolha R4 com fundo claro e o botão do R3, 2026-12-16): faixa
+// com 5 trabalhos que leva ao Instagram e, por baixo, o logótipo, o menu, o
+// estúdio e o contacto.
 export function SiteFooter() {
   const t = useTranslations("Footer");
+  const nav = useTranslations("Nav");
+  const alt = useTranslations("Works");
+  const strip = footerWorks
+    .map((id) => works.find((w) => w.id === id))
+    .filter((w) => w !== undefined);
 
   return (
     <footer className="relative mt-24 bg-papel text-tinta">
       <Wave color="papel" position="top" />
-      <div className="mx-auto grid max-w-5xl items-center gap-10 px-4 pt-14 pb-24 sm:px-6 md:grid-cols-[300px_1fr] md:gap-14 md:pb-16">
-        <LogoEmblem
-          tone="claro"
-          className="mx-auto w-60 md:mx-0 md:w-[300px]"
-          sizes="300px"
-          illustrationSizes="180px"
-        />
+      <div className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
+        <div className="mb-4 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+          <h2 className="font-serif text-2xl sm:text-[1.75rem]">
+            {t("instagramStrip")}
+          </h2>
+          <a
+            href={site.instagram.url}
+            className="flex items-center gap-2 text-[15px] underline-offset-4 hover:underline"
+          >
+            {icons.instagram}
+            {site.instagram.handle} →
+          </a>
+        </div>
+        <ul className="grid grid-cols-3 gap-2 sm:grid-cols-5">
+          {strip.map((w, i) => (
+            <li key={w.id} className={i > 2 ? "hidden sm:block" : undefined}>
+              <a
+                href={site.instagram.url}
+                className="group relative block aspect-square overflow-hidden bg-tinta/5"
+              >
+                <Image
+                  src={w.image}
+                  alt={alt(w.id)}
+                  fill
+                  sizes="(min-width: 640px) 230px, 33vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </a>
+            </li>
+          ))}
+        </ul>
 
-        <div className="flex flex-col gap-5 text-[15px]">
-          <p className="font-medium text-tinta/70">{site.artist}</p>
+        <div className="grid gap-10 py-14 text-[15px] text-tinta/70 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
+          <LogoEmblem
+            tone="claro"
+            className="w-56 self-start"
+            sizes="224px"
+            illustrationSizes="140px"
+          />
 
-          <div className="grid gap-5 sm:grid-cols-2">
-            <p className="flex gap-2.5 text-tinta/70">
+          <nav aria-label={t("menu")}>
+            <ul className="grid grid-cols-2 gap-x-6 gap-y-2.5 sm:flex sm:flex-col">
+              {sections.map((s) => (
+                <li key={s.id}>
+                  <a
+                    href={`#${s.id}`}
+                    className="text-tinta underline-offset-4 hover:underline"
+                  >
+                    {nav(s.key)}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <div className="flex flex-col gap-3">
+            <p className="flex gap-2.5">
               {icons.pin}
               <span>
                 <span className="sr-only">{t("studio")}: </span>
@@ -79,7 +131,7 @@ export function SiteFooter() {
                 {site.address.locality}, {site.address.region}
               </span>
             </p>
-            <p className="flex gap-2.5 text-tinta/70">
+            <p className="flex gap-2.5">
               {icons.clock}
               <span>
                 {t("hoursDays")}
@@ -87,9 +139,12 @@ export function SiteFooter() {
                 {t("hoursTime")}
               </span>
             </p>
+          </div>
+
+          <div className="flex flex-col gap-3">
             <a
               href={whatsappUrl()}
-              className="flex gap-2.5 underline-offset-4 hover:underline"
+              className="flex gap-2.5 text-tinta underline-offset-4 hover:underline"
             >
               {icons.whatsapp}
               <span>
@@ -99,7 +154,7 @@ export function SiteFooter() {
             </a>
             <a
               href={site.instagram.url}
-              className="flex gap-2.5 underline-offset-4 hover:underline"
+              className="flex gap-2.5 text-tinta underline-offset-4 hover:underline"
             >
               {icons.instagram}
               <span>
@@ -107,18 +162,17 @@ export function SiteFooter() {
                 {site.instagram.handle}
               </span>
             </a>
+            {/* O gradiente é o do "INK" do logótipo (a exceção de cor). */}
+            <a
+              href="#contacto"
+              className="mt-2 self-start bg-linear-to-r from-[#b8338c] to-[#7f3fb8] px-6 py-3 text-sm font-medium text-white transition-opacity hover:opacity-90"
+            >
+              {t("cta")}
+            </a>
           </div>
-
-          {/* O gradiente é o do "INK" do logótipo (a exceção de cor). */}
-          <a
-            href="#contacto"
-            className="self-start bg-linear-to-r from-[#b8338c] to-[#7f3fb8] px-6 py-3 text-sm font-medium text-white transition-opacity hover:opacity-90"
-          >
-            {t("cta")}
-          </a>
         </div>
       </div>
-      <p className="border-t border-tinta/15 px-4 py-4 text-center text-xs text-tinta/65">
+      <p className="border-t border-tinta/15 px-4 pt-4 pb-24 text-center text-xs text-tinta/65 md:pb-4">
         © {site.name} · {t("rights")}
       </p>
     </footer>
